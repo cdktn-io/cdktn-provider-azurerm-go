@@ -5,13 +5,21 @@ package storageobjectreplication
 
 
 type StorageObjectReplicationRules struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_object_replication#destination_container_name StorageObjectReplication#destination_container_name}.
+	// The destination Storage Container name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_object_replication#destination_container_name StorageObjectReplication#destination_container_name}
 	DestinationContainerName *string `field:"required" json:"destinationContainerName" yaml:"destinationContainerName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_object_replication#source_container_name StorageObjectReplication#source_container_name}.
+	// The source Storage Container name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_object_replication#source_container_name StorageObjectReplication#source_container_name}
 	SourceContainerName *string `field:"required" json:"sourceContainerName" yaml:"sourceContainerName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_object_replication#copy_blobs_created_after StorageObjectReplication#copy_blobs_created_after}.
+	// The time after which the Block Blobs created will be copies to the destination.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_object_replication#copy_blobs_created_after StorageObjectReplication#copy_blobs_created_after}
 	CopyBlobsCreatedAfter *string `field:"optional" json:"copyBlobsCreatedAfter" yaml:"copyBlobsCreatedAfter"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_object_replication#filter_out_blobs_with_prefix StorageObjectReplication#filter_out_blobs_with_prefix}.
+	// A list of filters prefixes, the blobs whose names begin with which will be replicated.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_object_replication#filter_out_blobs_with_prefix StorageObjectReplication#filter_out_blobs_with_prefix}
 	FilterOutBlobsWithPrefix *[]*string `field:"optional" json:"filterOutBlobsWithPrefix" yaml:"filterOutBlobsWithPrefix"`
 }
 

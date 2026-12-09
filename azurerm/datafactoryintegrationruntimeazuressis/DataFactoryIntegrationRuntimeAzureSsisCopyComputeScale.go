@@ -5,9 +5,13 @@ package datafactoryintegrationruntimeazuressis
 
 
 type DataFactoryIntegrationRuntimeAzureSsisCopyComputeScale struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_integration_runtime_azure_ssis#data_integration_unit DataFactoryIntegrationRuntimeAzureSsis#data_integration_unit}.
+	// The data integration unit number setting reserved for copy activity execution.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_integration_runtime_azure_ssis#data_integration_unit DataFactoryIntegrationRuntimeAzureSsis#data_integration_unit}
 	DataIntegrationUnit *float64 `field:"optional" json:"dataIntegrationUnit" yaml:"dataIntegrationUnit"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_integration_runtime_azure_ssis#time_to_live DataFactoryIntegrationRuntimeAzureSsis#time_to_live}.
+	// The time to live (in minutes) setting of integration runtime which will execute copy activity.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_integration_runtime_azure_ssis#time_to_live DataFactoryIntegrationRuntimeAzureSsis#time_to_live}
 	TimeToLive *float64 `field:"optional" json:"timeToLive" yaml:"timeToLive"`
 }
 

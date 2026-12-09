@@ -5,7 +5,9 @@ package customprovider
 
 
 type CustomProviderValidation struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/custom_provider#specification CustomProvider#specification}.
+	// The endpoint where the validation specification is located.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/custom_provider#specification CustomProvider#specification}
 	Specification *string `field:"required" json:"specification" yaml:"specification"`
 }
 

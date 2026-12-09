@@ -5,7 +5,11 @@ package batchpool
 
 
 type BatchPoolTaskSchedulingPolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#node_fill_type BatchPool#node_fill_type}.
+	// `Pack` means as many tasks as possible (taskSlotsPerNode) should be assigned to each node in the pool before any tasks are assigned to the next node in the pool.
+	//
+	// `Spread` means that tasks should be assigned evenly across all nodes in the pool.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#node_fill_type BatchPool#node_fill_type}
 	NodeFillType *string `field:"optional" json:"nodeFillType" yaml:"nodeFillType"`
 }
 

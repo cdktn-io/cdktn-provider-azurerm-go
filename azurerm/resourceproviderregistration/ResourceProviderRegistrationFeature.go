@@ -5,9 +5,13 @@ package resourceproviderregistration
 
 
 type ResourceProviderRegistrationFeature struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_provider_registration#name ResourceProviderRegistration#name}.
+	// The name of the feature to register.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_provider_registration#name ResourceProviderRegistration#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_provider_registration#registered ResourceProviderRegistration#registered}.
+	// Whether this feature should be Registered or Unregistered.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_provider_registration#registered ResourceProviderRegistration#registered}
 	Registered interface{} `field:"required" json:"registered" yaml:"registered"`
 }
 

@@ -5,13 +5,17 @@ package automationrunbook
 
 
 type AutomationRunbookDraftContentLink struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_runbook#uri AutomationRunbook#uri}.
+	// The URI of the runbook content.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#uri AutomationRunbook#uri}
 	Uri *string `field:"required" json:"uri" yaml:"uri"`
 	// hash block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_runbook#hash AutomationRunbook#hash}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#hash AutomationRunbook#hash}
 	Hash *AutomationRunbookDraftContentLinkHash `field:"optional" json:"hash" yaml:"hash"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_runbook#version AutomationRunbook#version}.
+	// The version of the content.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_runbook#version AutomationRunbook#version}
 	Version *string `field:"optional" json:"version" yaml:"version"`
 }
 

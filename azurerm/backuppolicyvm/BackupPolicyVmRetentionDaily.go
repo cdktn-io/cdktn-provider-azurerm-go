@@ -5,7 +5,9 @@ package backuppolicyvm
 
 
 type BackupPolicyVmRetentionDaily struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#count BackupPolicyVm#count}.
+	// The number of daily backups to keep.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#count BackupPolicyVm#count}
 	Count *float64 `field:"required" json:"count" yaml:"count"`
 }
 

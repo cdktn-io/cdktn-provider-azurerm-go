@@ -5,11 +5,17 @@ package hdinsightsparkcluster
 
 
 type HdinsightSparkClusterRolesZookeeperNodeScriptActions struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#name HdinsightSparkCluster#name}.
+	// The name of the script action.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#name HdinsightSparkCluster#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#uri HdinsightSparkCluster#uri}.
+	// The URI to the script.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#uri HdinsightSparkCluster#uri}
 	Uri *string `field:"required" json:"uri" yaml:"uri"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#parameters HdinsightSparkCluster#parameters}.
+	// The parameters for the script provided.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#parameters HdinsightSparkCluster#parameters}
 	Parameters *string `field:"optional" json:"parameters" yaml:"parameters"`
 }
 

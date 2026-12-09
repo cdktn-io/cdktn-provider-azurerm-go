@@ -5,9 +5,15 @@ package dataprotectionbackuppolicymysqlflexibleserver
 
 
 type DataProtectionBackupPolicyMysqlFlexibleServerRetentionRuleLifeCycle struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_policy_mysql_flexible_server#data_store_type DataProtectionBackupPolicyMysqlFlexibleServer#data_store_type}.
+	// The type of data store.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_policy_mysql_flexible_server#data_store_type DataProtectionBackupPolicyMysqlFlexibleServer#data_store_type}
 	DataStoreType *string `field:"required" json:"dataStoreType" yaml:"dataStoreType"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_policy_mysql_flexible_server#duration DataProtectionBackupPolicyMysqlFlexibleServer#duration}.
+	// The retention duration up to which the backups are to be retained in the data stores.
+	//
+	// It should follow `ISO 8601` duration format.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_policy_mysql_flexible_server#duration DataProtectionBackupPolicyMysqlFlexibleServer#duration}
 	Duration *string `field:"required" json:"duration" yaml:"duration"`
 }
 

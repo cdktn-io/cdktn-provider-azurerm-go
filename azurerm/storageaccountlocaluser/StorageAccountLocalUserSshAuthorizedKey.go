@@ -5,9 +5,13 @@ package storageaccountlocaluser
 
 
 type StorageAccountLocalUserSshAuthorizedKey struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#key StorageAccountLocalUser#key}.
+	// The public key value of this SSH authorized key.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#key StorageAccountLocalUser#key}
 	Key *string `field:"required" json:"key" yaml:"key"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#description StorageAccountLocalUser#description}.
+	// The description of this SSH authorized key.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#description StorageAccountLocalUser#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 }
 

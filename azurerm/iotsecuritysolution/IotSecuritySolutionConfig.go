@@ -22,48 +22,74 @@ type IotSecuritySolutionConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#display_name IotSecuritySolution#display_name}.
+	// The Display Name for this Iot Security Solution.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#display_name IotSecuritySolution#display_name}
 	DisplayName *string `field:"required" json:"displayName" yaml:"displayName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#iothub_ids IotSecuritySolution#iothub_ids}.
+	// The IoT Hub resource IDs to which this Iot Security Solution is applied.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#iothub_ids IotSecuritySolution#iothub_ids}
 	IothubIds *[]*string `field:"required" json:"iothubIds" yaml:"iothubIds"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#location IotSecuritySolution#location}.
+	// The Azure Region in which to provision the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#location IotSecuritySolution#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#name IotSecuritySolution#name}.
+	// The name of the Iot Security Solution.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#name IotSecuritySolution#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#resource_group_name IotSecuritySolution#resource_group_name}.
+	// The name of the resource group in which to create the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#resource_group_name IotSecuritySolution#resource_group_name}
 	ResourceGroupName *string `field:"required" json:"resourceGroupName" yaml:"resourceGroupName"`
 	// additional_workspace block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#additional_workspace IotSecuritySolution#additional_workspace}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#additional_workspace IotSecuritySolution#additional_workspace}
 	AdditionalWorkspace interface{} `field:"optional" json:"additionalWorkspace" yaml:"additionalWorkspace"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#disabled_data_sources IotSecuritySolution#disabled_data_sources}.
+	// A list of disabled data sources for the Iot Security Solution.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#disabled_data_sources IotSecuritySolution#disabled_data_sources}
 	DisabledDataSources *[]*string `field:"optional" json:"disabledDataSources" yaml:"disabledDataSources"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#enabled IotSecuritySolution#enabled}.
+	// Whether the Iot Security Solution is enabled.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#enabled IotSecuritySolution#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#events_to_export IotSecuritySolution#events_to_export}.
+	// A list of data which is to be exported to the analytic workspace.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#events_to_export IotSecuritySolution#events_to_export}
 	EventsToExport *[]*string `field:"optional" json:"eventsToExport" yaml:"eventsToExport"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#id IotSecuritySolution#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#id IotSecuritySolution#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#log_analytics_workspace_id IotSecuritySolution#log_analytics_workspace_id}.
+	// The Log Analytics Workspace ID to which the security data will be sent.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#log_analytics_workspace_id IotSecuritySolution#log_analytics_workspace_id}
 	LogAnalyticsWorkspaceId *string `field:"optional" json:"logAnalyticsWorkspaceId" yaml:"logAnalyticsWorkspaceId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#log_unmasked_ips_enabled IotSecuritySolution#log_unmasked_ips_enabled}.
+	// Whether IP addresses should be unmasked in the log.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#log_unmasked_ips_enabled IotSecuritySolution#log_unmasked_ips_enabled}
 	LogUnmaskedIpsEnabled interface{} `field:"optional" json:"logUnmaskedIpsEnabled" yaml:"logUnmaskedIpsEnabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#query_for_resources IotSecuritySolution#query_for_resources}.
+	// An Azure Resource Graph query used to set the resources monitored.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#query_for_resources IotSecuritySolution#query_for_resources}
 	QueryForResources *string `field:"optional" json:"queryForResources" yaml:"queryForResources"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#query_subscription_ids IotSecuritySolution#query_subscription_ids}.
+	// A list of subscription IDs on which the user defined resources query should be executed.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#query_subscription_ids IotSecuritySolution#query_subscription_ids}
 	QuerySubscriptionIds *[]*string `field:"optional" json:"querySubscriptionIds" yaml:"querySubscriptionIds"`
 	// recommendations block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#recommendations IotSecuritySolution#recommendations}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#recommendations IotSecuritySolution#recommendations}
 	Recommendations *IotSecuritySolutionRecommendations `field:"optional" json:"recommendations" yaml:"recommendations"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#tags IotSecuritySolution#tags}.
+	// A mapping of tags which should be assigned to the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#tags IotSecuritySolution#tags}
 	Tags *map[string]*string `field:"optional" json:"tags" yaml:"tags"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iot_security_solution#timeouts IotSecuritySolution#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iot_security_solution#timeouts IotSecuritySolution#timeouts}
 	Timeouts *IotSecuritySolutionTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

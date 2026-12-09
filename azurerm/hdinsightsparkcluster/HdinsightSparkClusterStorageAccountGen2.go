@@ -5,13 +5,21 @@ package hdinsightsparkcluster
 
 
 type HdinsightSparkClusterStorageAccountGen2 struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#filesystem_id HdinsightSparkCluster#filesystem_id}.
+	// The ID of the Gen2 Filesystem.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#filesystem_id HdinsightSparkCluster#filesystem_id}
 	FilesystemId *string `field:"required" json:"filesystemId" yaml:"filesystemId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#is_default HdinsightSparkCluster#is_default}.
+	// Whether this is the Default Storage Account for the HDInsight Hadoop Cluster.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#is_default HdinsightSparkCluster#is_default}
 	IsDefault interface{} `field:"required" json:"isDefault" yaml:"isDefault"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#storage_account_id HdinsightSparkCluster#storage_account_id}.
+	// The ID of the Storage Account.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#storage_account_id HdinsightSparkCluster#storage_account_id}
 	StorageAccountId *string `field:"required" json:"storageAccountId" yaml:"storageAccountId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_spark_cluster#user_assigned_identity_id HdinsightSparkCluster#user_assigned_identity_id}.
+	// The ID of User Assigned Identity to use for accessing the Gen2 filesystem.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_spark_cluster#user_assigned_identity_id HdinsightSparkCluster#user_assigned_identity_id}
 	UserAssignedIdentityId *string `field:"required" json:"userAssignedIdentityId" yaml:"userAssignedIdentityId"`
 }
 

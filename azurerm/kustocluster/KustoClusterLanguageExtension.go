@@ -5,9 +5,13 @@ package kustocluster
 
 
 type KustoClusterLanguageExtension struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#image KustoCluster#image}.
+	// The language extension image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#image KustoCluster#image}
 	Image *string `field:"required" json:"image" yaml:"image"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#name KustoCluster#name}.
+	// The name of the language extension.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#name KustoCluster#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

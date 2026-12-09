@@ -5,11 +5,17 @@ package cdnendpoint
 
 
 type CdnEndpointGlobalDeliveryRuleUrlRewriteAction struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#destination CdnEndpoint#destination}.
+	// This value must start with a `/` and can't be longer than 260 characters.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#destination CdnEndpoint#destination}
 	Destination *string `field:"required" json:"destination" yaml:"destination"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#source_pattern CdnEndpoint#source_pattern}.
+	// This value must start with a `/` and can't be longer than 260 characters.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#source_pattern CdnEndpoint#source_pattern}
 	SourcePattern *string `field:"required" json:"sourcePattern" yaml:"sourcePattern"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#preserve_unmatched_path CdnEndpoint#preserve_unmatched_path}.
+	// Whether preserve an unmatched path.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#preserve_unmatched_path CdnEndpoint#preserve_unmatched_path}
 	PreserveUnmatchedPath interface{} `field:"optional" json:"preserveUnmatchedPath" yaml:"preserveUnmatchedPath"`
 }
 

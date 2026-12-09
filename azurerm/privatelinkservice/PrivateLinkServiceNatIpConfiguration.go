@@ -5,15 +5,25 @@ package privatelinkservice
 
 
 type PrivateLinkServiceNatIpConfiguration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#name PrivateLinkService#name}.
+	// The name which should be used for the NAT IP Configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#name PrivateLinkService#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#primary PrivateLinkService#primary}.
+	// Whether this is the primary IP configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#primary PrivateLinkService#primary}
 	Primary interface{} `field:"required" json:"primary" yaml:"primary"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}.
+	// The ID of the Subnet which should be used for the Private Link Service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}
 	SubnetId *string `field:"required" json:"subnetId" yaml:"subnetId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}.
+	// A Private Static IP Address for this IP Configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}
 	PrivateIpAddress *string `field:"optional" json:"privateIpAddress" yaml:"privateIpAddress"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}.
+	// The version of the IP Protocol which should be used. At this time the only.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}
 	PrivateIpAddressVersion *string `field:"optional" json:"privateIpAddressVersion" yaml:"privateIpAddressVersion"`
 }
 

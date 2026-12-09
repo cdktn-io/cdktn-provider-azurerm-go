@@ -5,7 +5,9 @@ package cosmosdbsqlcontainer
 
 
 type CosmosdbSqlContainerIndexingPolicyIncludedPath struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_sql_container#path CosmosdbSqlContainer#path}.
+	// Path for which the indexing behaviour applies to.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_sql_container#path CosmosdbSqlContainer#path}
 	Path *string `field:"required" json:"path" yaml:"path"`
 }
 

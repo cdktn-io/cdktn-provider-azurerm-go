@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob}.
 type SearchServiceDatasourceBlob interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -629,7 +629,7 @@ func (j *jsiiProxy_SearchServiceDatasourceBlob) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob} Resource.
 func NewSearchServiceDatasourceBlob(scope constructs.Construct, id *string, config *SearchServiceDatasourceBlobConfig) SearchServiceDatasourceBlob {
 	_init_.Initialize()
 
@@ -647,7 +647,7 @@ func NewSearchServiceDatasourceBlob(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob azurerm_search_service_datasource_blob} Resource.
 func NewSearchServiceDatasourceBlob_Override(s SearchServiceDatasourceBlob, scope constructs.Construct, id *string, config *SearchServiceDatasourceBlobConfig) {
 	_init_.Initialize()
 

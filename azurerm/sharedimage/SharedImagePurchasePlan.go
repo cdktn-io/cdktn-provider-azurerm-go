@@ -5,11 +5,17 @@ package sharedimage
 
 
 type SharedImagePurchasePlan struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image#name SharedImage#name}.
+	// The Purchase Plan Name for this Shared Image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image#name SharedImage#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image#product SharedImage#product}.
+	// The Purchase Plan Product for this Gallery Image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image#product SharedImage#product}
 	Product *string `field:"optional" json:"product" yaml:"product"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image#publisher SharedImage#publisher}.
+	// The Purchase Plan Publisher for this Gallery Image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image#publisher SharedImage#publisher}
 	Publisher *string `field:"optional" json:"publisher" yaml:"publisher"`
 }
 

@@ -5,9 +5,13 @@ package mssqlfailovergroup
 
 
 type MssqlFailoverGroupReadWriteEndpointFailoverPolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_failover_group#mode MssqlFailoverGroup#mode}.
+	// The failover policy of the read-write endpoint for the failover group.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_failover_group#mode MssqlFailoverGroup#mode}
 	Mode *string `field:"required" json:"mode" yaml:"mode"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_failover_group#grace_minutes MssqlFailoverGroup#grace_minutes}.
+	// The grace period in minutes, before failover with data loss is attempted for the read-write endpoint.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_failover_group#grace_minutes MssqlFailoverGroup#grace_minutes}
 	GraceMinutes *float64 `field:"optional" json:"graceMinutes" yaml:"graceMinutes"`
 }
 

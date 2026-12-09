@@ -5,11 +5,17 @@ package springcloudservice
 
 
 type SpringCloudServiceMarketplace struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#plan SpringCloudService#plan}.
+	// The plan ID of the 3rd Party Artifact that is being procured.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#plan SpringCloudService#plan}
 	Plan *string `field:"required" json:"plan" yaml:"plan"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#product SpringCloudService#product}.
+	// The 3rd Party artifact that is being procured.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#product SpringCloudService#product}
 	Product *string `field:"required" json:"product" yaml:"product"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#publisher SpringCloudService#publisher}.
+	// The publisher ID of the 3rd Party Artifact that is being procured.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#publisher SpringCloudService#publisher}
 	Publisher *string `field:"required" json:"publisher" yaml:"publisher"`
 }
 

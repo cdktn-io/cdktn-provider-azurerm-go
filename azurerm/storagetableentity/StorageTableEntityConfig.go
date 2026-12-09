@@ -22,22 +22,30 @@ type StorageTableEntityConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#entity StorageTableEntity#entity}.
+	// A map of key/value pairs that describe the entity to be inserted/merged in to the Storage Table.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#entity StorageTableEntity#entity}
 	Entity *map[string]*string `field:"required" json:"entity" yaml:"entity"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#partition_key StorageTableEntity#partition_key}.
+	// The key for the partition where the entity will be inserted/merged.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#partition_key StorageTableEntity#partition_key}
 	PartitionKey *string `field:"required" json:"partitionKey" yaml:"partitionKey"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#row_key StorageTableEntity#row_key}.
+	// The key for the row where the entity will be inserted/merged.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#row_key StorageTableEntity#row_key}
 	RowKey *string `field:"required" json:"rowKey" yaml:"rowKey"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#storage_table_id StorageTableEntity#storage_table_id}.
+	// The ID of the Storage Table in which this entity will be placed.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#storage_table_id StorageTableEntity#storage_table_id}
 	StorageTableId *string `field:"required" json:"storageTableId" yaml:"storageTableId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#id StorageTableEntity#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#id StorageTableEntity#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_table_entity#timeouts StorageTableEntity#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_table_entity#timeouts StorageTableEntity#timeouts}
 	Timeouts *StorageTableEntityTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

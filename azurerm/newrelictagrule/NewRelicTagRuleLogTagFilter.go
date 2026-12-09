@@ -5,11 +5,17 @@ package newrelictagrule
 
 
 type NewRelicTagRuleLogTagFilter struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}.
+	// Valid actions for a filtering tag. Exclusion takes priority over inclusion.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}
 	Action *string `field:"required" json:"action" yaml:"action"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}.
+	// The name (also known as the key) of the tag.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}.
+	// The value of the tag.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

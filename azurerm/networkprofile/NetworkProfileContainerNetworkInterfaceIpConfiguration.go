@@ -5,9 +5,13 @@ package networkprofile
 
 
 type NetworkProfileContainerNetworkInterfaceIpConfiguration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_profile#name NetworkProfile#name}.
+	// The name of the IP Configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_profile#name NetworkProfile#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_profile#subnet_id NetworkProfile#subnet_id}.
+	// Reference to the subnet associated with the IP Configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_profile#subnet_id NetworkProfile#subnet_id}
 	SubnetId *string `field:"required" json:"subnetId" yaml:"subnetId"`
 }
 

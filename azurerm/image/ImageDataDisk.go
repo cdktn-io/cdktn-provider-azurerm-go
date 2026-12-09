@@ -5,21 +5,33 @@ package image
 
 
 type ImageDataDisk struct {
-	// The type of storage disk.
+	// The type of Storage Disk to use.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#storage_type Image#storage_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#storage_type Image#storage_type}
 	StorageType *string `field:"required" json:"storageType" yaml:"storageType"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#blob_uri Image#blob_uri}.
+	// The URI in Azure storage of the blob that you want to use to create the image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#blob_uri Image#blob_uri}
 	BlobUri *string `field:"optional" json:"blobUri" yaml:"blobUri"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#caching Image#caching}.
+	// The caching mode as `ReadWrite`, `ReadOnly`, or `None`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#caching Image#caching}
 	Caching *string `field:"optional" json:"caching" yaml:"caching"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}.
+	// The ID of the Disk Encryption Set which should be used to encrypt this disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}
 	DiskEncryptionSetId *string `field:"optional" json:"diskEncryptionSetId" yaml:"diskEncryptionSetId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#lun Image#lun}.
+	// The logical unit number of the data disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#lun Image#lun}
 	Lun *float64 `field:"optional" json:"lun" yaml:"lun"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#managed_disk_id Image#managed_disk_id}.
+	// The ID of the Managed Disk resource that you want to use to create the image.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#managed_disk_id Image#managed_disk_id}
 	ManagedDiskId *string `field:"optional" json:"managedDiskId" yaml:"managedDiskId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#size_gb Image#size_gb}.
+	// The size of the image to be created. The target size can't be smaller than the source size.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#size_gb Image#size_gb}
 	SizeGb *float64 `field:"optional" json:"sizeGb" yaml:"sizeGb"`
 }
 

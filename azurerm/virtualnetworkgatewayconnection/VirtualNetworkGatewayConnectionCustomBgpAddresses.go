@@ -5,9 +5,13 @@ package virtualnetworkgatewayconnection
 
 
 type VirtualNetworkGatewayConnectionCustomBgpAddresses struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}.
+	// Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (first one).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}
 	Primary *string `field:"required" json:"primary" yaml:"primary"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}.
+	// Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (second one).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}
 	Secondary *string `field:"optional" json:"secondary" yaml:"secondary"`
 }
 

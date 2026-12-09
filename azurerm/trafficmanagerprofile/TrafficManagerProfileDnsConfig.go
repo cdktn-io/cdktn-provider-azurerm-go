@@ -5,9 +5,11 @@ package trafficmanagerprofile
 
 
 type TrafficManagerProfileDnsConfig struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_profile#relative_name TrafficManagerProfile#relative_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_profile#relative_name TrafficManagerProfile#relative_name}.
 	RelativeName *string `field:"required" json:"relativeName" yaml:"relativeName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_profile#ttl TrafficManagerProfile#ttl}.
+	// The TTL value of the Profile used by Local DNS resolvers and clients.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_profile#ttl TrafficManagerProfile#ttl}
 	Ttl *float64 `field:"required" json:"ttl" yaml:"ttl"`
 }
 

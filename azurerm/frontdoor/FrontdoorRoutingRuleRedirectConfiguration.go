@@ -5,17 +5,31 @@ package frontdoor
 
 
 type FrontdoorRoutingRuleRedirectConfiguration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#redirect_protocol Frontdoor#redirect_protocol}.
+	// Protocol to use when redirecting.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_protocol Frontdoor#redirect_protocol}
 	RedirectProtocol *string `field:"required" json:"redirectProtocol" yaml:"redirectProtocol"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#redirect_type Frontdoor#redirect_type}.
+	// Status code for the redirect.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#redirect_type Frontdoor#redirect_type}
 	RedirectType *string `field:"required" json:"redirectType" yaml:"redirectType"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#custom_fragment Frontdoor#custom_fragment}.
+	// The destination fragment in the portion of URL after `#`.
+	//
+	// Set this to add a fragment to the redirect URL.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_fragment Frontdoor#custom_fragment}
 	CustomFragment *string `field:"optional" json:"customFragment" yaml:"customFragment"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#custom_host Frontdoor#custom_host}.
+	// Set this to change the URL for the redirection.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_host Frontdoor#custom_host}
 	CustomHost *string `field:"optional" json:"customHost" yaml:"customHost"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#custom_path Frontdoor#custom_path}.
+	// The path to retain as per the incoming request, or update in the URL for the redirection.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_path Frontdoor#custom_path}
 	CustomPath *string `field:"optional" json:"customPath" yaml:"customPath"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#custom_query_string Frontdoor#custom_query_string}.
+	// Replace any existing query string from the incoming request URL.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#custom_query_string Frontdoor#custom_query_string}
 	CustomQueryString *string `field:"optional" json:"customQueryString" yaml:"customQueryString"`
 }
 

@@ -5,7 +5,9 @@ package virtualnetwork
 
 
 type VirtualNetworkEncryption struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#enforcement VirtualNetwork#enforcement}.
+	// Whether the encrypted Virtual Network allows VM that does not support encryption.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#enforcement VirtualNetwork#enforcement}
 	Enforcement *string `field:"required" json:"enforcement" yaml:"enforcement"`
 }
 

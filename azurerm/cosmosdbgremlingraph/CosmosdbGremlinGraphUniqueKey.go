@@ -5,7 +5,9 @@ package cosmosdbgremlingraph
 
 
 type CosmosdbGremlinGraphUniqueKey struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_gremlin_graph#paths CosmosdbGremlinGraph#paths}.
+	// A list of paths to use for this unique key.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_gremlin_graph#paths CosmosdbGremlinGraph#paths}
 	Paths *[]*string `field:"required" json:"paths" yaml:"paths"`
 }
 

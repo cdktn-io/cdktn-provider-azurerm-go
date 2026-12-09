@@ -5,9 +5,15 @@ package monitordatacollectionrule
 
 
 type MonitorDataCollectionRuleDestinationsEventHubDirect struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#event_hub_id MonitorDataCollectionRule#event_hub_id}.
+	// The resource ID of the Event Hub.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#event_hub_id MonitorDataCollectionRule#event_hub_id}
 	EventHubId *string `field:"required" json:"eventHubId" yaml:"eventHubId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}.
+	// The name which should be used for this destination.
+	//
+	// This name should be unique across all destinations regardless of type within the Data Collection Rule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

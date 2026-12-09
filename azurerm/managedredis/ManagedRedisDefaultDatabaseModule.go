@@ -5,9 +5,13 @@ package managedredis
 
 
 type ManagedRedisDefaultDatabaseModule struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_redis#name ManagedRedis#name}.
+	// The name which should be used for this module.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_redis#name ManagedRedis#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_redis#args ManagedRedis#args}.
+	// Configuration options for the module (e.g. `ERROR_RATE 0.00 INITIAL_SIZE 400`).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_redis#args ManagedRedis#args}
 	Args *string `field:"optional" json:"args" yaml:"args"`
 }
 

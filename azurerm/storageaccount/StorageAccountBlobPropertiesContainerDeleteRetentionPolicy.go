@@ -5,7 +5,9 @@ package storageaccount
 
 
 type StorageAccountBlobPropertiesContainerDeleteRetentionPolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#days StorageAccount#days}.
+	// The number of days that the container should be retained, between `1` and `365` days.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#days StorageAccount#days}
 	Days *float64 `field:"optional" json:"days" yaml:"days"`
 }
 

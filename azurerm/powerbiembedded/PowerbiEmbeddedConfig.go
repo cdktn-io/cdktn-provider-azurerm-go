@@ -22,28 +22,42 @@ type PowerbiEmbeddedConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#administrators PowerbiEmbedded#administrators}.
+	// A set of administrator user identities, which manages the Power BI Embedded and must be a member user or a Service Principal in your AAD tenant.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#administrators PowerbiEmbedded#administrators}
 	Administrators *[]*string `field:"required" json:"administrators" yaml:"administrators"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#location PowerbiEmbedded#location}.
+	// The Azure Region in which to provision the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#location PowerbiEmbedded#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#name PowerbiEmbedded#name}.
+	// The name of the PowerBI Embedded.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#name PowerbiEmbedded#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#resource_group_name PowerbiEmbedded#resource_group_name}.
+	// The name of the resource group in which to create the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#resource_group_name PowerbiEmbedded#resource_group_name}
 	ResourceGroupName *string `field:"required" json:"resourceGroupName" yaml:"resourceGroupName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#sku_name PowerbiEmbedded#sku_name}.
+	// Sets the PowerBI Embedded's pricing level's SKU.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#sku_name PowerbiEmbedded#sku_name}
 	SkuName *string `field:"required" json:"skuName" yaml:"skuName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#id PowerbiEmbedded#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#id PowerbiEmbedded#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#mode PowerbiEmbedded#mode}.
+	// Sets the PowerBI Embedded's mode.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#mode PowerbiEmbedded#mode}
 	Mode *string `field:"optional" json:"mode" yaml:"mode"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#tags PowerbiEmbedded#tags}.
+	// A mapping of tags which should be assigned to the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#tags PowerbiEmbedded#tags}
 	Tags *map[string]*string `field:"optional" json:"tags" yaml:"tags"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/powerbi_embedded#timeouts PowerbiEmbedded#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/powerbi_embedded#timeouts PowerbiEmbedded#timeouts}
 	Timeouts *PowerbiEmbeddedTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

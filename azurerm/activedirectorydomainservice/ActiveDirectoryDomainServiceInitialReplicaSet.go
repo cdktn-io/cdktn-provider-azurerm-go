@@ -5,7 +5,9 @@ package activedirectorydomainservice
 
 
 type ActiveDirectoryDomainServiceInitialReplicaSet struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/active_directory_domain_service#subnet_id ActiveDirectoryDomainService#subnet_id}.
+	// The ID of the subnet in which to place the initial replica set.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/active_directory_domain_service#subnet_id ActiveDirectoryDomainService#subnet_id}
 	SubnetId *string `field:"required" json:"subnetId" yaml:"subnetId"`
 }
 

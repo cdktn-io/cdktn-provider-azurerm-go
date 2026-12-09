@@ -5,15 +5,25 @@ package springcloudapp
 
 
 type SpringCloudAppCustomPersistentDisk struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#mount_path SpringCloudApp#mount_path}.
+	// The mount path of the persistent disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#mount_path SpringCloudApp#mount_path}
 	MountPath *string `field:"required" json:"mountPath" yaml:"mountPath"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#share_name SpringCloudApp#share_name}.
+	// The share name of the Azure File share.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#share_name SpringCloudApp#share_name}
 	ShareName *string `field:"required" json:"shareName" yaml:"shareName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#storage_name SpringCloudApp#storage_name}.
+	// The name of the Spring Cloud Storage.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#storage_name SpringCloudApp#storage_name}
 	StorageName *string `field:"required" json:"storageName" yaml:"storageName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#mount_options SpringCloudApp#mount_options}.
+	// These are the mount options for a persistent disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#mount_options SpringCloudApp#mount_options}
 	MountOptions *[]*string `field:"optional" json:"mountOptions" yaml:"mountOptions"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#read_only_enabled SpringCloudApp#read_only_enabled}.
+	// Whether the persistent disk is a readOnly one.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#read_only_enabled SpringCloudApp#read_only_enabled}
 	ReadOnlyEnabled interface{} `field:"optional" json:"readOnlyEnabled" yaml:"readOnlyEnabled"`
 }
 

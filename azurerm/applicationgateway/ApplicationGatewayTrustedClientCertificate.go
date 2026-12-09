@@ -5,9 +5,13 @@ package applicationgateway
 
 
 type ApplicationGatewayTrustedClientCertificate struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#data ApplicationGateway#data}.
+	// The base-64 encoded certificate.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#data ApplicationGateway#data}
 	Data *string `field:"required" json:"data" yaml:"data"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#name ApplicationGateway#name}.
+	// The name of the Trusted Client Certificate that is unique within this Application Gateway.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#name ApplicationGateway#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

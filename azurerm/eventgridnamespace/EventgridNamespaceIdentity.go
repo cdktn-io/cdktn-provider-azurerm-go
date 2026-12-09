@@ -5,9 +5,13 @@ package eventgridnamespace
 
 
 type EventgridNamespaceIdentity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_namespace#type EventgridNamespace#type}.
+	// The type of Managed Service Identity to configure on this resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_namespace#type EventgridNamespace#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_namespace#identity_ids EventgridNamespace#identity_ids}.
+	// A set of User Assigned Managed Identity IDs to assign to this resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_namespace#identity_ids EventgridNamespace#identity_ids}
 	IdentityIds *[]*string `field:"optional" json:"identityIds" yaml:"identityIds"`
 }
 

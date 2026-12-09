@@ -5,7 +5,11 @@ package stackhcideploymentsetting
 
 
 type StackHciDeploymentSettingScaleUnitStorage struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#configuration_mode StackHciDeploymentSetting#configuration_mode}.
+	// The configuration mode of storage.
+	//
+	// If set to `Express` and your storage is configured as per best practices based on the number of nodes in the cluster.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#configuration_mode StackHciDeploymentSetting#configuration_mode}
 	ConfigurationMode *string `field:"required" json:"configurationMode" yaml:"configurationMode"`
 }
 

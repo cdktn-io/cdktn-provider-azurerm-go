@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix}.
 type PublicIpPrefix interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -34,6 +34,9 @@ type PublicIpPrefix interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	EdgeZone() *string
+	SetEdgeZone(val *string)
+	EdgeZoneInput() *string
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
 	// Experimental.
@@ -191,6 +194,7 @@ type PublicIpPrefix interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetCustomIpPrefixId()
+	ResetEdgeZone()
 	ResetId()
 	ResetIpVersion()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -294,6 +298,26 @@ func (j *jsiiProxy_PublicIpPrefix) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PublicIpPrefix) EdgeZone() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"edgeZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PublicIpPrefix) EdgeZoneInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"edgeZoneInput",
 		&returns,
 	)
 	return returns
@@ -640,7 +664,7 @@ func (j *jsiiProxy_PublicIpPrefix) ZonesInput() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix} Resource.
 func NewPublicIpPrefix(scope constructs.Construct, id *string, config *PublicIpPrefixConfig) PublicIpPrefix {
 	_init_.Initialize()
 
@@ -658,7 +682,7 @@ func NewPublicIpPrefix(scope constructs.Construct, id *string, config *PublicIpP
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/public_ip_prefix azurerm_public_ip_prefix} Resource.
 func NewPublicIpPrefix_Override(p PublicIpPrefix, scope constructs.Construct, id *string, config *PublicIpPrefixConfig) {
 	_init_.Initialize()
 
@@ -706,6 +730,17 @@ func (j *jsiiProxy_PublicIpPrefix)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PublicIpPrefix)SetEdgeZone(val *string) {
+	if err := j.validateSetEdgeZoneParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"edgeZone",
 		val,
 	)
 }
@@ -1253,6 +1288,14 @@ func (p *jsiiProxy_PublicIpPrefix) ResetCustomIpPrefixId() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetCustomIpPrefixId",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PublicIpPrefix) ResetEdgeZone() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetEdgeZone",
 		nil, // no parameters
 	)
 }

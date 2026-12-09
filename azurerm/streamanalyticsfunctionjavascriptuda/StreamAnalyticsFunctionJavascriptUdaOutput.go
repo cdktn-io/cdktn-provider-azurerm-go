@@ -5,7 +5,9 @@ package streamanalyticsfunctionjavascriptuda
 
 
 type StreamAnalyticsFunctionJavascriptUdaOutput struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_function_javascript_uda#type StreamAnalyticsFunctionJavascriptUda#type}.
+	// The output data type from this JavaScript Function.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_function_javascript_uda#type StreamAnalyticsFunctionJavascriptUda#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
 }
 

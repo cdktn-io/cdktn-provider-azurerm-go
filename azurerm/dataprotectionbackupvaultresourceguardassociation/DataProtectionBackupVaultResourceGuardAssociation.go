@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association}.
 type DataProtectionBackupVaultResourceGuardAssociation interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -438,7 +438,7 @@ func (j *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) TimeoutsIn
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource.
 func NewDataProtectionBackupVaultResourceGuardAssociation(scope constructs.Construct, id *string, config *DataProtectionBackupVaultResourceGuardAssociationConfig) DataProtectionBackupVaultResourceGuardAssociation {
 	_init_.Initialize()
 
@@ -456,7 +456,7 @@ func NewDataProtectionBackupVaultResourceGuardAssociation(scope constructs.Const
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault_resource_guard_association azurerm_data_protection_backup_vault_resource_guard_association} Resource.
 func NewDataProtectionBackupVaultResourceGuardAssociation_Override(d DataProtectionBackupVaultResourceGuardAssociation, scope constructs.Construct, id *string, config *DataProtectionBackupVaultResourceGuardAssociationConfig) {
 	_init_.Initialize()
 

@@ -5,11 +5,17 @@ package backuppolicyvm
 
 
 type BackupPolicyVmTieringPolicyArchivedRestorePoint struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#mode BackupPolicyVm#mode}.
+	// The tiering mode to control automatic tiering of recovery points.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#mode BackupPolicyVm#mode}
 	Mode *string `field:"required" json:"mode" yaml:"mode"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#duration BackupPolicyVm#duration}.
+	// The number of days/weeks/months/years to retain backups in current tier before tiering.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#duration BackupPolicyVm#duration}
 	Duration *float64 `field:"optional" json:"duration" yaml:"duration"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#duration_type BackupPolicyVm#duration_type}.
+	// The retention duration type.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#duration_type BackupPolicyVm#duration_type}
 	DurationType *string `field:"optional" json:"durationType" yaml:"durationType"`
 }
 

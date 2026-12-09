@@ -5,13 +5,21 @@ package containerconnectedregistry
 
 
 type ContainerConnectedRegistryNotification struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_connected_registry#action ContainerConnectedRegistry#action}.
+	// The action of the artifact that wants to be subscribed for the Connected Registry.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_connected_registry#action ContainerConnectedRegistry#action}
 	Action *string `field:"required" json:"action" yaml:"action"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_connected_registry#name ContainerConnectedRegistry#name}.
+	// The name of the artifact that wants to be subscribed for the Connected Registry.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_connected_registry#name ContainerConnectedRegistry#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_connected_registry#digest ContainerConnectedRegistry#digest}.
+	// The digest of the artifact that wants to be subscribed for the Connected Registry.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_connected_registry#digest ContainerConnectedRegistry#digest}
 	Digest *string `field:"optional" json:"digest" yaml:"digest"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_connected_registry#tag ContainerConnectedRegistry#tag}.
+	// The tag of the artifact that wants to be subscribed for the Connected Registry.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_connected_registry#tag ContainerConnectedRegistry#tag}
 	Tag *string `field:"optional" json:"tag" yaml:"tag"`
 }
 

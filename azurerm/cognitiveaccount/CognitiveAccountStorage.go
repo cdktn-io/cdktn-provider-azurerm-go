@@ -5,9 +5,13 @@ package cognitiveaccount
 
 
 type CognitiveAccountStorage struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_account#storage_account_id CognitiveAccount#storage_account_id}.
+	// Full resource ID of a Microsoft.Storage resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_account#storage_account_id CognitiveAccount#storage_account_id}
 	StorageAccountId *string `field:"required" json:"storageAccountId" yaml:"storageAccountId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_account#identity_client_id CognitiveAccount#identity_client_id}.
+	// The client ID of the Managed Identity associated with the storage resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_account#identity_client_id CognitiveAccount#identity_client_id}
 	IdentityClientId *string `field:"optional" json:"identityClientId" yaml:"identityClientId"`
 }
 

@@ -5,7 +5,9 @@ package monitoraaddiagnosticsetting
 
 
 type MonitorAadDiagnosticSettingEnabledLog struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_aad_diagnostic_setting#category MonitorAadDiagnosticSetting#category}.
+	// The log category for the Azure Active Directory Diagnostic.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_aad_diagnostic_setting#category MonitorAadDiagnosticSetting#category}
 	Category *string `field:"required" json:"category" yaml:"category"`
 }
 

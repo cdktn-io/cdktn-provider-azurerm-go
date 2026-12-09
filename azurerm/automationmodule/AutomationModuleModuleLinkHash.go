@@ -5,9 +5,13 @@ package automationmodule
 
 
 type AutomationModuleModuleLinkHash struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}.
+	// The algorithm used for the hash content.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}
 	Algorithm *string `field:"required" json:"algorithm" yaml:"algorithm"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#value AutomationModule#value}.
+	// The hash value of the content.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#value AutomationModule#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

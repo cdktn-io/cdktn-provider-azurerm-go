@@ -5,9 +5,13 @@ package vpngatewaynatrule
 
 
 type VpnGatewayNatRuleExternalMapping struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway_nat_rule#address_space VpnGatewayNatRule#address_space}.
+	// The string CIDR representing the address space for the VPN Gateway NAT Rule external mapping.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway_nat_rule#address_space VpnGatewayNatRule#address_space}
 	AddressSpace *string `field:"required" json:"addressSpace" yaml:"addressSpace"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway_nat_rule#port_range VpnGatewayNatRule#port_range}.
+	// The single port range for the VPN Gateway NAT Rule external mapping.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway_nat_rule#port_range VpnGatewayNatRule#port_range}
 	PortRange *string `field:"optional" json:"portRange" yaml:"portRange"`
 }
 

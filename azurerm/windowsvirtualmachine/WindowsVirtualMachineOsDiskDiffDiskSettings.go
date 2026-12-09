@@ -5,9 +5,13 @@ package windowsvirtualmachine
 
 
 type WindowsVirtualMachineOsDiskDiffDiskSettings struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}.
+	// The Ephemeral Disk Settings for the OS Disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}
 	Option *string `field:"required" json:"option" yaml:"option"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}.
+	// Where to store the Ephemeral Disk.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}
 	Placement *string `field:"optional" json:"placement" yaml:"placement"`
 }
 

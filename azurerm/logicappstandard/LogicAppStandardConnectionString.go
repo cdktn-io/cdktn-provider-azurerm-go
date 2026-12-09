@@ -5,11 +5,17 @@ package logicappstandard
 
 
 type LogicAppStandardConnectionString struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#name LogicAppStandard#name}.
+	// The name of the Connection String.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#name LogicAppStandard#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#type LogicAppStandard#type}.
+	// The type of the Connection String.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#type LogicAppStandard#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#value LogicAppStandard#value}.
+	// The value for the Connection String.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#value LogicAppStandard#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

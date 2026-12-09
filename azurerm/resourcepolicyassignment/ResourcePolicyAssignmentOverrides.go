@@ -5,11 +5,13 @@ package resourcepolicyassignment
 
 
 type ResourcePolicyAssignmentOverrides struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_policy_assignment#value ResourcePolicyAssignment#value}.
+	// The value to override the policy property. Possible values for `policyEffect` override are listed [policy effects](https://learn.microsoft.com/azure/governance/policy/concepts/effects).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_policy_assignment#value ResourcePolicyAssignment#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 	// selectors block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_policy_assignment#selectors ResourcePolicyAssignment#selectors}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_policy_assignment#selectors ResourcePolicyAssignment#selectors}
 	Selectors interface{} `field:"optional" json:"selectors" yaml:"selectors"`
 }
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action}.
 type CdnFrontdoorEdgeAction interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -462,7 +462,7 @@ func (j *jsiiProxy_CdnFrontdoorEdgeAction) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action} Resource.
 func NewCdnFrontdoorEdgeAction(scope constructs.Construct, id *string, config *CdnFrontdoorEdgeActionConfig) CdnFrontdoorEdgeAction {
 	_init_.Initialize()
 
@@ -480,7 +480,7 @@ func NewCdnFrontdoorEdgeAction(scope constructs.Construct, id *string, config *C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_edge_action azurerm_cdn_frontdoor_edge_action} Resource.
 func NewCdnFrontdoorEdgeAction_Override(c CdnFrontdoorEdgeAction, scope constructs.Construct, id *string, config *CdnFrontdoorEdgeActionConfig) {
 	_init_.Initialize()
 

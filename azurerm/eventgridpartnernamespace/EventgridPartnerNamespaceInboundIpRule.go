@@ -5,9 +5,13 @@ package eventgridpartnernamespace
 
 
 type EventgridPartnerNamespaceInboundIpRule struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_partner_namespace#ip_mask EventgridPartnerNamespace#ip_mask}.
+	// The IP mask (CIDR) to match on.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_partner_namespace#ip_mask EventgridPartnerNamespace#ip_mask}
 	IpMask *string `field:"required" json:"ipMask" yaml:"ipMask"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_partner_namespace#action EventgridPartnerNamespace#action}.
+	// The action to take when the rule is matched.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_partner_namespace#action EventgridPartnerNamespace#action}
 	Action *string `field:"optional" json:"action" yaml:"action"`
 }
 

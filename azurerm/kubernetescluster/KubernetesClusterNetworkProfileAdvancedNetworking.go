@@ -5,9 +5,15 @@ package kubernetescluster
 
 
 type KubernetesClusterNetworkProfileAdvancedNetworking struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#observability_enabled KubernetesCluster#observability_enabled}.
+	// Whether observability is enabled.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#observability_enabled KubernetesCluster#observability_enabled}
 	ObservabilityEnabled interface{} `field:"optional" json:"observabilityEnabled" yaml:"observabilityEnabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#security_enabled KubernetesCluster#security_enabled}.
+	// Whether security is enabled.
+	//
+	// This can only be enabled (set to `true`) when `network_plugin` is set to `azure` and `network_data_plane` is set to `cilium`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#security_enabled KubernetesCluster#security_enabled}
 	SecurityEnabled interface{} `field:"optional" json:"securityEnabled" yaml:"securityEnabled"`
 }
 

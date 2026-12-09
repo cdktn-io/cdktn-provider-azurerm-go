@@ -5,11 +5,19 @@ package monitorautoscalesetting
 
 
 type MonitorAutoscaleSettingProfileRuleMetricTriggerDimensions struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#name MonitorAutoscaleSetting#name}.
+	// The name of the dimension.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#name MonitorAutoscaleSetting#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#operator MonitorAutoscaleSetting#operator}.
+	// The dimension operator.
+	//
+	// `Equals` means being equal to any of the values. `NotEquals` means being not equal to any of the values.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#operator MonitorAutoscaleSetting#operator}
 	Operator *string `field:"required" json:"operator" yaml:"operator"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#values MonitorAutoscaleSetting#values}.
+	// A list of dimension values.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#values MonitorAutoscaleSetting#values}
 	Values *[]*string `field:"required" json:"values" yaml:"values"`
 }
 

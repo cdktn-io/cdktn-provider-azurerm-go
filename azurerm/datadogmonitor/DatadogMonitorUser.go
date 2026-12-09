@@ -5,11 +5,17 @@ package datadogmonitor
 
 
 type DatadogMonitorUser struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/datadog_monitor#email DatadogMonitor#email}.
+	// Email of the user used by Datadog for contacting them if needed.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/datadog_monitor#email DatadogMonitor#email}
 	Email *string `field:"required" json:"email" yaml:"email"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/datadog_monitor#name DatadogMonitor#name}.
+	// The name which should be used for this user_info.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/datadog_monitor#name DatadogMonitor#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/datadog_monitor#phone_number DatadogMonitor#phone_number}.
+	// Phone number of the user used by Datadog for contacting them if needed.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/datadog_monitor#phone_number DatadogMonitor#phone_number}
 	PhoneNumber *string `field:"optional" json:"phoneNumber" yaml:"phoneNumber"`
 }
 

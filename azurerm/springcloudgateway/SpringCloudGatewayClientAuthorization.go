@@ -5,9 +5,13 @@ package springcloudgateway
 
 
 type SpringCloudGatewayClientAuthorization struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#certificate_ids SpringCloudGateway#certificate_ids}.
+	// The Spring Cloud Certificate IDs of the Spring Cloud Gateway.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#certificate_ids SpringCloudGateway#certificate_ids}
 	CertificateIds *[]*string `field:"optional" json:"certificateIds" yaml:"certificateIds"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#verification_enabled SpringCloudGateway#verification_enabled}.
+	// Whether the client certificate verification is enabled.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#verification_enabled SpringCloudGateway#verification_enabled}
 	VerificationEnabled interface{} `field:"optional" json:"verificationEnabled" yaml:"verificationEnabled"`
 }
 

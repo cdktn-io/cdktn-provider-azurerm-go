@@ -5,9 +5,13 @@ package containerregistrytask
 
 
 type ContainerRegistryTaskIdentity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#type ContainerRegistryTask#type}.
+	// The type of Managed Service Identity to configure on this resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#type ContainerRegistryTask#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#identity_ids ContainerRegistryTask#identity_ids}.
+	// A set of User Assigned Managed Identity IDs to assign to this resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#identity_ids ContainerRegistryTask#identity_ids}
 	IdentityIds *[]*string `field:"optional" json:"identityIds" yaml:"identityIds"`
 }
 

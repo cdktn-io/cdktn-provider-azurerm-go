@@ -35,6 +35,7 @@ type DataAzurermDataFactoryGithubConfigurationOutputReference interface {
 	GitUrl() *string
 	InternalValue() *DataAzurermDataFactoryGithubConfiguration
 	SetInternalValue(val *DataAzurermDataFactoryGithubConfiguration)
+	LastCommitId() *string
 	RepositoryName() *string
 	RootFolder() *string
 	// Experimental.
@@ -159,6 +160,16 @@ func (j *jsiiProxy_DataAzurermDataFactoryGithubConfigurationOutputReference) Int
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataAzurermDataFactoryGithubConfigurationOutputReference) LastCommitId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastCommitId",
 		&returns,
 	)
 	return returns

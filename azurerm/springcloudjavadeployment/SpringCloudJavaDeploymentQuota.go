@@ -5,9 +5,13 @@ package springcloudjavadeployment
 
 
 type SpringCloudJavaDeploymentQuota struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_java_deployment#cpu SpringCloudJavaDeployment#cpu}.
+	// The required CPU of the Spring Cloud Deployment.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_java_deployment#cpu SpringCloudJavaDeployment#cpu}
 	Cpu *string `field:"optional" json:"cpu" yaml:"cpu"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_java_deployment#memory SpringCloudJavaDeployment#memory}.
+	// The required memory size of the Spring Cloud Deployment.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_java_deployment#memory SpringCloudJavaDeployment#memory}
 	Memory *string `field:"optional" json:"memory" yaml:"memory"`
 }
 

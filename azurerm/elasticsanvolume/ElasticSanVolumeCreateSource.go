@@ -5,9 +5,13 @@ package elasticsanvolume
 
 
 type ElasticSanVolumeCreateSource struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/elastic_san_volume#source_id ElasticSanVolume#source_id}.
+	// The ID of the source to create the Elastic SAN Volume from.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san_volume#source_id ElasticSanVolume#source_id}
 	SourceId *string `field:"required" json:"sourceId" yaml:"sourceId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/elastic_san_volume#source_type ElasticSanVolume#source_type}.
+	// The type of the source to create the Elastic SAN Volume from.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san_volume#source_type ElasticSanVolume#source_type}
 	SourceType *string `field:"required" json:"sourceType" yaml:"sourceType"`
 }
 

@@ -5,7 +5,9 @@ package keyvaultcertificate
 
 
 type KeyVaultCertificateCertificatePolicyIssuerParameters struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#name KeyVaultCertificate#name}.
+	// The name of the Certificate Issuer.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#name KeyVaultCertificate#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

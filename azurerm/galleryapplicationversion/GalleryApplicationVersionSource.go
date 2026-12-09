@@ -5,9 +5,13 @@ package galleryapplicationversion
 
 
 type GalleryApplicationVersionSource struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/gallery_application_version#media_link GalleryApplicationVersion#media_link}.
+	// The Storage Blob URI of the source application package.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/gallery_application_version#media_link GalleryApplicationVersion#media_link}
 	MediaLink *string `field:"required" json:"mediaLink" yaml:"mediaLink"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/gallery_application_version#default_configuration_link GalleryApplicationVersion#default_configuration_link}.
+	// The Storage Blob URI of the default configuration.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/gallery_application_version#default_configuration_link GalleryApplicationVersion#default_configuration_link}
 	DefaultConfigurationLink *string `field:"optional" json:"defaultConfigurationLink" yaml:"defaultConfigurationLink"`
 }
 

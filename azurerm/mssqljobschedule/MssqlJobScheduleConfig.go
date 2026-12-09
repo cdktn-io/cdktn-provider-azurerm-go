@@ -22,26 +22,38 @@ type MssqlJobScheduleConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#job_id MssqlJobSchedule#job_id}.
+	// The ID of the Elastic Job.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#job_id MssqlJobSchedule#job_id}
 	JobId *string `field:"required" json:"jobId" yaml:"jobId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#type MssqlJobSchedule#type}.
+	// The type of schedule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#type MssqlJobSchedule#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#enabled MssqlJobSchedule#enabled}.
+	// Whether the Elastic Job Schedule should be enabled.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#enabled MssqlJobSchedule#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#end_time MssqlJobSchedule#end_time}.
+	// The end time of the schedule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#end_time MssqlJobSchedule#end_time}
 	EndTime *string `field:"optional" json:"endTime" yaml:"endTime"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#id MssqlJobSchedule#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#id MssqlJobSchedule#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#interval MssqlJobSchedule#interval}.
+	// The interval between job executions.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#interval MssqlJobSchedule#interval}
 	Interval *string `field:"optional" json:"interval" yaml:"interval"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#start_time MssqlJobSchedule#start_time}.
+	// The start time of the schedule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#start_time MssqlJobSchedule#start_time}
 	StartTime *string `field:"optional" json:"startTime" yaml:"startTime"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_schedule#timeouts MssqlJobSchedule#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_schedule#timeouts MssqlJobSchedule#timeouts}
 	Timeouts *MssqlJobScheduleTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
 }
 

@@ -5,9 +5,13 @@ package fabriccapacity
 
 
 type FabricCapacitySku struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#name FabricCapacity#name}.
+	// The name of the SKU to use for the Fabric Capacity.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name FabricCapacity#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}.
+	// The tier of the SKU to use for the Fabric Capacity.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}
 	Tier *string `field:"required" json:"tier" yaml:"tier"`
 }
 

@@ -5,9 +5,13 @@ package networkconnectionmonitor
 
 
 type NetworkConnectionMonitorTestConfigurationHttpConfigurationRequestHeader struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}.
+	// The name of the HTTP header.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#name NetworkConnectionMonitor#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_connection_monitor#value NetworkConnectionMonitor#value}.
+	// The value of the HTTP header.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#value NetworkConnectionMonitor#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

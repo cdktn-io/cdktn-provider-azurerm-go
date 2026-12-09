@@ -5,9 +5,13 @@ package storageaccount
 
 
 type StorageAccountNetworkRulesPrivateLinkAccess struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#endpoint_resource_id StorageAccount#endpoint_resource_id}.
+	// The ID of the Azure resource that should be allowed access to the target Storage Account.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_resource_id StorageAccount#endpoint_resource_id}
 	EndpointResourceId *string `field:"required" json:"endpointResourceId" yaml:"endpointResourceId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#endpoint_tenant_id StorageAccount#endpoint_tenant_id}.
+	// The tenant ID of the resource of the resource access rule to be granted access.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#endpoint_tenant_id StorageAccount#endpoint_tenant_id}
 	EndpointTenantId *string `field:"optional" json:"endpointTenantId" yaml:"endpointTenantId"`
 }
 

@@ -5,11 +5,19 @@ package monitordatacollectionrule
 
 
 type MonitorDataCollectionRuleDestinationsStorageTableDirect struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}.
+	// The name which should be used for this destination.
+	//
+	// This name should be unique across all destinations regardless of type within the Data Collection Rule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#storage_account_id MonitorDataCollectionRule#storage_account_id}.
+	// The resource ID of the Storage Account.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#storage_account_id MonitorDataCollectionRule#storage_account_id}
 	StorageAccountId *string `field:"required" json:"storageAccountId" yaml:"storageAccountId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#table_name MonitorDataCollectionRule#table_name}.
+	// The Storage Table name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#table_name MonitorDataCollectionRule#table_name}
 	TableName *string `field:"required" json:"tableName" yaml:"tableName"`
 }
 

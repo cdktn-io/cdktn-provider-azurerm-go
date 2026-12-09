@@ -5,11 +5,21 @@ package monitordatacollectionrule
 
 
 type MonitorDataCollectionRuleDataSourcesIisLog struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}.
+	// The name which should be used for this data source.
+	//
+	// This name should be unique across all data sources regardless of type within the Data Collection Rule.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#name MonitorDataCollectionRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#streams MonitorDataCollectionRule#streams}.
+	// A list of streams that this data source will be sent to.
+	//
+	// A stream indicates what schema will be used for this data and usually what table in Log Analytics the data will be sent to.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#streams MonitorDataCollectionRule#streams}
 	Streams *[]*string `field:"required" json:"streams" yaml:"streams"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_data_collection_rule#log_directories MonitorDataCollectionRule#log_directories}.
+	// A list of absolute paths where the log files are located.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_data_collection_rule#log_directories MonitorDataCollectionRule#log_directories}
 	LogDirectories *[]*string `field:"optional" json:"logDirectories" yaml:"logDirectories"`
 }
 

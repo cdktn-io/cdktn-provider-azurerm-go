@@ -5,7 +5,9 @@ package sentinelalertrulescheduled
 
 
 type SentinelAlertRuleScheduledSentinelEntityMapping struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_alert_rule_scheduled#column_name SentinelAlertRuleScheduled#column_name}.
+	// The column name to be mapped to the identifier.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_alert_rule_scheduled#column_name SentinelAlertRuleScheduled#column_name}
 	ColumnName *string `field:"required" json:"columnName" yaml:"columnName"`
 }
 

@@ -5,9 +5,13 @@ package iothubdps
 
 
 type IothubDpsSku struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_dps#capacity IothubDps#capacity}.
+	// The number of provisioned IoT Device Provisioning Service units.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#capacity IothubDps#capacity}
 	Capacity *float64 `field:"required" json:"capacity" yaml:"capacity"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_dps#name IothubDps#name}.
+	// The name of the SKU. Currently can only be set to `S1`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name IothubDps#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

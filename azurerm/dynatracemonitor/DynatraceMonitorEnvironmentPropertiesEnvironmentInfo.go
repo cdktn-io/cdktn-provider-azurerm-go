@@ -5,7 +5,9 @@ package dynatracemonitor
 
 
 type DynatraceMonitorEnvironmentPropertiesEnvironmentInfo struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#environment_id DynatraceMonitor#environment_id}.
+	// The ID of the Dynatrace environment to be created.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#environment_id DynatraceMonitor#environment_id}
 	EnvironmentId *string `field:"required" json:"environmentId" yaml:"environmentId"`
 }
 

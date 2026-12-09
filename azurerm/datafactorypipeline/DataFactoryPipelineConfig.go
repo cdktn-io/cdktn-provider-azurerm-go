@@ -22,34 +22,54 @@ type DataFactoryPipelineConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#data_factory_id DataFactoryPipeline#data_factory_id}.
+	// The Data Factory ID in which to associate the Linked Service with.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#data_factory_id DataFactoryPipeline#data_factory_id}
 	DataFactoryId *string `field:"required" json:"dataFactoryId" yaml:"dataFactoryId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#name DataFactoryPipeline#name}.
+	// The name of the Data Factory Pipeline. See the [Microsoft documentation](https://learn.microsoft.com/azure/data-factory/naming-rules) for all restrictions.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#name DataFactoryPipeline#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#activities_json DataFactoryPipeline#activities_json}.
+	// A JSON object that contains the activities that will be associated with the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#activities_json DataFactoryPipeline#activities_json}
 	ActivitiesJson *string `field:"optional" json:"activitiesJson" yaml:"activitiesJson"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#annotations DataFactoryPipeline#annotations}.
+	// List of tags that can be used for describing the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#annotations DataFactoryPipeline#annotations}
 	Annotations *[]*string `field:"optional" json:"annotations" yaml:"annotations"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#concurrency DataFactoryPipeline#concurrency}.
+	// The max number of concurrent runs for the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#concurrency DataFactoryPipeline#concurrency}
 	Concurrency *float64 `field:"optional" json:"concurrency" yaml:"concurrency"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#description DataFactoryPipeline#description}.
+	// The description for the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#description DataFactoryPipeline#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#folder DataFactoryPipeline#folder}.
+	// The folder that this Pipeline is in. If not specified, the Pipeline will appear at the root level.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#folder DataFactoryPipeline#folder}
 	Folder *string `field:"optional" json:"folder" yaml:"folder"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#id DataFactoryPipeline#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#id DataFactoryPipeline#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#monitor_metrics_after_duration DataFactoryPipeline#monitor_metrics_after_duration}.
+	// The TimeSpan value after which an Azure Monitoring Metric is fired.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#monitor_metrics_after_duration DataFactoryPipeline#monitor_metrics_after_duration}
 	MonitorMetricsAfterDuration *string `field:"optional" json:"monitorMetricsAfterDuration" yaml:"monitorMetricsAfterDuration"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#parameters DataFactoryPipeline#parameters}.
+	// A map of parameters to associate with the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#parameters DataFactoryPipeline#parameters}
 	Parameters *map[string]*string `field:"optional" json:"parameters" yaml:"parameters"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#timeouts DataFactoryPipeline#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#timeouts DataFactoryPipeline#timeouts}
 	Timeouts *DataFactoryPipelineTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#variables DataFactoryPipeline#variables}.
+	// A map of variables to associate with the Data Factory Pipeline.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#variables DataFactoryPipeline#variables}
 	Variables *map[string]*string `field:"optional" json:"variables" yaml:"variables"`
 }
 

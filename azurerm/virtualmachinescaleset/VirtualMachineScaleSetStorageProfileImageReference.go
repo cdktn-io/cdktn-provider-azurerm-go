@@ -5,18 +5,28 @@ package virtualmachinescaleset
 
 
 type VirtualMachineScaleSetStorageProfileImageReference struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#id VirtualMachineScaleSet#id}.
+	// The ID of the (custom) image to use to create the Virtual Machine Scale Set, as in the [example below](#example-of-storage_profile_image_reference-with-id).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#id VirtualMachineScaleSet#id}
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#offer VirtualMachineScaleSet#offer}.
+	// The offer of the image used to create the Virtual Machines.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#offer VirtualMachineScaleSet#offer}
 	Offer *string `field:"optional" json:"offer" yaml:"offer"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#publisher VirtualMachineScaleSet#publisher}.
+	// The publisher of the image used to create the Virtual Machines.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#publisher VirtualMachineScaleSet#publisher}
 	Publisher *string `field:"optional" json:"publisher" yaml:"publisher"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#sku VirtualMachineScaleSet#sku}.
+	// The SKU of the image used to create the Virtual Machines.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#sku VirtualMachineScaleSet#sku}
 	Sku *string `field:"optional" json:"sku" yaml:"sku"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#version VirtualMachineScaleSet#version}.
+	// The version of the image used to create the Virtual Machines.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#version VirtualMachineScaleSet#version}
 	Version *string `field:"optional" json:"version" yaml:"version"`
 }
 

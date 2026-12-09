@@ -5,11 +5,17 @@ package datafactorydatasetmysql
 
 
 type DataFactoryDatasetMysqlSchemaColumn struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#name DataFactoryDatasetMysql#name}.
+	// The name of the column.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#name DataFactoryDatasetMysql#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#description DataFactoryDatasetMysql#description}.
+	// The description of the column.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#description DataFactoryDatasetMysql#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#type DataFactoryDatasetMysql#type}.
+	// Type of the column. These values are case sensitive.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#type DataFactoryDatasetMysql#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

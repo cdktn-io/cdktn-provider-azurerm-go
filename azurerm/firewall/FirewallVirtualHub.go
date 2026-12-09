@@ -5,9 +5,13 @@ package firewall
 
 
 type FirewallVirtualHub struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall#virtual_hub_id Firewall#virtual_hub_id}.
+	// The ID of the Virtual Hub where the Firewall resides in.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall#virtual_hub_id Firewall#virtual_hub_id}
 	VirtualHubId *string `field:"required" json:"virtualHubId" yaml:"virtualHubId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall#public_ip_count Firewall#public_ip_count}.
+	// The number of public IPs to assign to the Firewall.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall#public_ip_count Firewall#public_ip_count}
 	PublicIpCount *float64 `field:"optional" json:"publicIpCount" yaml:"publicIpCount"`
 }
 

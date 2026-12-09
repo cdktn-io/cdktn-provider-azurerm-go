@@ -5,9 +5,13 @@ package nginxconfiguration
 
 
 type NginxConfigurationConfigFile struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#content NginxConfiguration#content}.
+	// The base-64 encoded contents of this config file.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#content NginxConfiguration#content}
 	Content *string `field:"required" json:"content" yaml:"content"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}.
+	// The path of this config file.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}
 	VirtualPath *string `field:"required" json:"virtualPath" yaml:"virtualPath"`
 }
 

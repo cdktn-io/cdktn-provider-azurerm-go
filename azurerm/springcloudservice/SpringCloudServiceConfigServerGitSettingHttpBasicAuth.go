@@ -5,9 +5,13 @@ package springcloudservice
 
 
 type SpringCloudServiceConfigServerGitSettingHttpBasicAuth struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#password SpringCloudService#password}.
+	// The password used to access the Git repository server, required when the Git repository server supports HTTP Basic Authentication.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#password SpringCloudService#password}
 	Password *string `field:"required" json:"password" yaml:"password"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#username SpringCloudService#username}.
+	// The username that's used to access the Git repository server, required when the Git repository server supports HTTP Basic Authentication.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#username SpringCloudService#username}
 	Username *string `field:"required" json:"username" yaml:"username"`
 }
 

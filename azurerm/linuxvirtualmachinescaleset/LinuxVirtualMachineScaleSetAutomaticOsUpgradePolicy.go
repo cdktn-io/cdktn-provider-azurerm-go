@@ -5,9 +5,13 @@ package linuxvirtualmachinescaleset
 
 
 type LinuxVirtualMachineScaleSetAutomaticOsUpgradePolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine_scale_set#automatic_os_upgrade_enabled LinuxVirtualMachineScaleSet#automatic_os_upgrade_enabled}.
+	// Whether to automatically apply OS upgrades in a rolling fashion when a newer version of the OS image becomes available.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine_scale_set#automatic_os_upgrade_enabled LinuxVirtualMachineScaleSet#automatic_os_upgrade_enabled}
 	AutomaticOsUpgradeEnabled interface{} `field:"required" json:"automaticOsUpgradeEnabled" yaml:"automaticOsUpgradeEnabled"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine_scale_set#automatic_rollback_enabled LinuxVirtualMachineScaleSet#automatic_rollback_enabled}.
+	// Whether automatic rollbacks are enabled.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine_scale_set#automatic_rollback_enabled LinuxVirtualMachineScaleSet#automatic_rollback_enabled}
 	AutomaticRollbackEnabled interface{} `field:"required" json:"automaticRollbackEnabled" yaml:"automaticRollbackEnabled"`
 }
 

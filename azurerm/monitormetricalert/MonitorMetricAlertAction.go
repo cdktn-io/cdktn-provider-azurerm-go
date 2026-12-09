@@ -5,9 +5,15 @@ package monitormetricalert
 
 
 type MonitorMetricAlertAction struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_metric_alert#action_group_id MonitorMetricAlert#action_group_id}.
+	// The ID of the Action Group can be sourced from [the `azurerm_monitor_action_group` resource](./monitor_action_group.html).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_metric_alert#action_group_id MonitorMetricAlert#action_group_id}
 	ActionGroupId *string `field:"required" json:"actionGroupId" yaml:"actionGroupId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_metric_alert#webhook_properties MonitorMetricAlert#webhook_properties}.
+	// The map of custom string properties to include with the post operation.
+	//
+	// These data are appended to the webhook payload.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_metric_alert#webhook_properties MonitorMetricAlert#webhook_properties}
 	WebhookProperties *map[string]*string `field:"optional" json:"webhookProperties" yaml:"webhookProperties"`
 }
 

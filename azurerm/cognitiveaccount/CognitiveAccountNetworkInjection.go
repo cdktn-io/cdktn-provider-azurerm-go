@@ -5,9 +5,13 @@ package cognitiveaccount
 
 
 type CognitiveAccountNetworkInjection struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_account#scenario CognitiveAccount#scenario}.
+	// What features network injection applies to.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_account#scenario CognitiveAccount#scenario}
 	Scenario *string `field:"required" json:"scenario" yaml:"scenario"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_account#subnet_id CognitiveAccount#subnet_id}.
+	// The ID of the subnet which the Agent Client is injected into.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_account#subnet_id CognitiveAccount#subnet_id}
 	SubnetId *string `field:"required" json:"subnetId" yaml:"subnetId"`
 }
 

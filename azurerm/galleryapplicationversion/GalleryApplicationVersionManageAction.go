@@ -5,11 +5,17 @@ package galleryapplicationversion
 
 
 type GalleryApplicationVersionManageAction struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/gallery_application_version#install GalleryApplicationVersion#install}.
+	// The command to install the Gallery Application.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/gallery_application_version#install GalleryApplicationVersion#install}
 	Install *string `field:"required" json:"install" yaml:"install"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/gallery_application_version#remove GalleryApplicationVersion#remove}.
+	// The command to remove the Gallery Application.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/gallery_application_version#remove GalleryApplicationVersion#remove}
 	Remove *string `field:"required" json:"remove" yaml:"remove"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/gallery_application_version#update GalleryApplicationVersion#update}.
+	// The command to update the Gallery Application.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/gallery_application_version#update GalleryApplicationVersion#update}
 	Update *string `field:"optional" json:"update" yaml:"update"`
 }
 

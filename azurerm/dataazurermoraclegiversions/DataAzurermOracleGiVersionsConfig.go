@@ -22,24 +22,28 @@ type DataAzurermOracleGiVersionsConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#location DataAzurermOracleGiVersions#location}.
+	// The Azure Region in which to provision the resource.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#location DataAzurermOracleGiVersions#location}
 	Location *string `field:"required" json:"location" yaml:"location"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#id DataAzurermOracleGiVersions#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#id DataAzurermOracleGiVersions#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 	Id *string `field:"optional" json:"id" yaml:"id"`
-	// Filter the versions by system shape.
+	// The model name of the Cloud Exadata Infrastructure resource.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#shape DataAzurermOracleGiVersions#shape}
+	// This is used to filter out the available GI versions compatible with the given model.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#shape DataAzurermOracleGiVersions#shape}
 	Shape *string `field:"optional" json:"shape" yaml:"shape"`
 	// timeouts block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#timeouts DataAzurermOracleGiVersions#timeouts}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#timeouts DataAzurermOracleGiVersions#timeouts}
 	Timeouts *DataAzurermOracleGiVersionsTimeouts `field:"optional" json:"timeouts" yaml:"timeouts"`
-	// Filter the versions by zone.
+	// The Azure zone for the Cloud Exadata Infrastructure, used to filter the available GI versions within a given zone.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#zone DataAzurermOracleGiVersions#zone}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#zone DataAzurermOracleGiVersions#zone}
 	Zone *string `field:"optional" json:"zone" yaml:"zone"`
 }
 

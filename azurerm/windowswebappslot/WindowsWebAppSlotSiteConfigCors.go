@@ -7,11 +7,11 @@ package windowswebappslot
 type WindowsWebAppSlotSiteConfigCors struct {
 	// A list of origins that should be allowed to make cross-origin calls.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_web_app_slot#allowed_origins WindowsWebAppSlot#allowed_origins}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_web_app_slot#allowed_origins WindowsWebAppSlot#allowed_origins}
 	AllowedOrigins *[]*string `field:"optional" json:"allowedOrigins" yaml:"allowedOrigins"`
-	// Are credentials allowed in CORS requests?
+	// Whether credentials are allowed in CORS requests.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_web_app_slot#support_credentials WindowsWebAppSlot#support_credentials}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_web_app_slot#support_credentials WindowsWebAppSlot#support_credentials}
 	SupportCredentials interface{} `field:"optional" json:"supportCredentials" yaml:"supportCredentials"`
 }
 

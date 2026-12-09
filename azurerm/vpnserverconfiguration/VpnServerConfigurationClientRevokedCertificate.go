@@ -5,9 +5,13 @@ package vpnserverconfiguration
 
 
 type VpnServerConfigurationClientRevokedCertificate struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#name VpnServerConfiguration#name}.
+	// A name used to uniquely identify this certificate.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#name VpnServerConfiguration#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#thumbprint VpnServerConfiguration#thumbprint}.
+	// The Thumbprint of the Certificate.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#thumbprint VpnServerConfiguration#thumbprint}
 	Thumbprint *string `field:"required" json:"thumbprint" yaml:"thumbprint"`
 }
 

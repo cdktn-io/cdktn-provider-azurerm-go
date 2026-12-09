@@ -5,13 +5,21 @@ package automationconnectiontype
 
 
 type AutomationConnectionTypeField struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_connection_type#name AutomationConnectionType#name}.
+	// The name which should be used for this connection field definition.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_connection_type#name AutomationConnectionType#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_connection_type#type AutomationConnectionType#type}.
+	// The type of the connection field definition.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_connection_type#type AutomationConnectionType#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_connection_type#is_encrypted AutomationConnectionType#is_encrypted}.
+	// Whether to set the isEncrypted flag of the connection field definition.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_connection_type#is_encrypted AutomationConnectionType#is_encrypted}
 	IsEncrypted interface{} `field:"optional" json:"isEncrypted" yaml:"isEncrypted"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_connection_type#is_optional AutomationConnectionType#is_optional}.
+	// Whether to set the isOptional flag of the connection field definition.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_connection_type#is_optional AutomationConnectionType#is_optional}
 	IsOptional interface{} `field:"optional" json:"isOptional" yaml:"isOptional"`
 }
 

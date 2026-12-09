@@ -7,9 +7,11 @@ package linuxvirtualmachine
 type LinuxVirtualMachineSecret struct {
 	// certificate block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine#certificate LinuxVirtualMachine#certificate}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine#certificate LinuxVirtualMachine#certificate}
 	Certificate interface{} `field:"required" json:"certificate" yaml:"certificate"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine#key_vault_id LinuxVirtualMachine#key_vault_id}.
+	// The ID of the Key Vault.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine#key_vault_id LinuxVirtualMachine#key_vault_id}
 	KeyVaultId *string `field:"required" json:"keyVaultId" yaml:"keyVaultId"`
 }
 

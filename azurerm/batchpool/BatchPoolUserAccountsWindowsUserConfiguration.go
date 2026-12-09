@@ -5,7 +5,9 @@ package batchpool
 
 
 type BatchPoolUserAccountsWindowsUserConfiguration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}.
+	// The login mode for the user.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}
 	LoginMode *string `field:"required" json:"loginMode" yaml:"loginMode"`
 }
 

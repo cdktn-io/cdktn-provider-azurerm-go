@@ -5,9 +5,15 @@ package redhatopenshiftcluster
 
 
 type RedhatOpenshiftClusterIdentity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/redhat_openshift_cluster#identity_ids RedhatOpenshiftCluster#identity_ids}.
+	// A set of User Assigned Managed Identity IDs to assign to the cluster.
+	//
+	// Exactly one cluster identity is required for now.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redhat_openshift_cluster#identity_ids RedhatOpenshiftCluster#identity_ids}
 	IdentityIds *[]*string `field:"required" json:"identityIds" yaml:"identityIds"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/redhat_openshift_cluster#type RedhatOpenshiftCluster#type}.
+	// The type of Managed Service Identity assigned to the cluster.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/redhat_openshift_cluster#type RedhatOpenshiftCluster#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
 }
 

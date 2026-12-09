@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster}.
 type HorizondbCluster interface {
 	cdktn.TerraformResource
 	AdministratorLogin() *string
@@ -749,7 +749,7 @@ func (j *jsiiProxy_HorizondbCluster) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster} Resource.
 func NewHorizondbCluster(scope constructs.Construct, id *string, config *HorizondbClusterConfig) HorizondbCluster {
 	_init_.Initialize()
 
@@ -767,7 +767,7 @@ func NewHorizondbCluster(scope constructs.Construct, id *string, config *Horizon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster azurerm_horizondb_cluster} Resource.
 func NewHorizondbCluster_Override(h HorizondbCluster, scope constructs.Construct, id *string, config *HorizondbClusterConfig) {
 	_init_.Initialize()
 

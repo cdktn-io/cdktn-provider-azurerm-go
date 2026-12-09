@@ -7,9 +7,11 @@ package networkconnectionmonitor
 type NetworkConnectionMonitorEndpointFilter struct {
 	// item block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_connection_monitor#item NetworkConnectionMonitor#item}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#item NetworkConnectionMonitor#item}
 	Item interface{} `field:"optional" json:"item" yaml:"item"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_connection_monitor#type NetworkConnectionMonitor#type}.
+	// The behaviour type of this endpoint filter. Currently the only.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_connection_monitor#type NetworkConnectionMonitor#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

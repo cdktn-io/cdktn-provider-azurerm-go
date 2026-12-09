@@ -5,11 +5,23 @@ package kubernetescluster
 
 
 type KubernetesClusterKubeletIdentity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#client_id KubernetesCluster#client_id}.
+	// The Client ID of the user-defined Managed Identity to be assigned to the Kubelets.
+	//
+	// If not specified a Managed Identity is created automatically.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#client_id KubernetesCluster#client_id}
 	ClientId *string `field:"optional" json:"clientId" yaml:"clientId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#object_id KubernetesCluster#object_id}.
+	// The Object ID of the user-defined Managed Identity assigned to the Kubelets.
+	//
+	// If not specified a Managed Identity is created automatically.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#object_id KubernetesCluster#object_id}
 	ObjectId *string `field:"optional" json:"objectId" yaml:"objectId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#user_assigned_identity_id KubernetesCluster#user_assigned_identity_id}.
+	// The ID of the User Assigned Identity assigned to the Kubelets.
+	//
+	// If not specified a Managed Identity is created automatically.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#user_assigned_identity_id KubernetesCluster#user_assigned_identity_id}
 	UserAssignedIdentityId *string `field:"optional" json:"userAssignedIdentityId" yaml:"userAssignedIdentityId"`
 }
 

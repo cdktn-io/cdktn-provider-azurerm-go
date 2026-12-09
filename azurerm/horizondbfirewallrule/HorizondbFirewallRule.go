@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule}.
 type HorizondbFirewallRule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -484,7 +484,7 @@ func (j *jsiiProxy_HorizondbFirewallRule) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule} Resource.
 func NewHorizondbFirewallRule(scope constructs.Construct, id *string, config *HorizondbFirewallRuleConfig) HorizondbFirewallRule {
 	_init_.Initialize()
 
@@ -502,7 +502,7 @@ func NewHorizondbFirewallRule(scope constructs.Construct, id *string, config *Ho
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_firewall_rule azurerm_horizondb_firewall_rule} Resource.
 func NewHorizondbFirewallRule_Override(h HorizondbFirewallRule, scope constructs.Construct, id *string, config *HorizondbFirewallRuleConfig) {
 	_init_.Initialize()
 

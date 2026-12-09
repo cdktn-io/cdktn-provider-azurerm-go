@@ -5,15 +5,21 @@ package batchpool
 
 
 type BatchPoolStartTaskContainerRegistry struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}.
-	RegistryServer *string `field:"required" json:"registryServer" yaml:"registryServer"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#password BatchPool#password}.
-	Password *string `field:"optional" json:"password" yaml:"password"`
-	// The User Assigned Identity to use for Container Registry access.
+	// The container registry URL.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}
+	RegistryServer *string `field:"required" json:"registryServer" yaml:"registryServer"`
+	// The password to log into the registry server.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+	Password *string `field:"optional" json:"password" yaml:"password"`
+	// The reference to the User Assigned Identity to use to access an Azure Container Registry instead of username and password.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
 	UserAssignedIdentityId *string `field:"optional" json:"userAssignedIdentityId" yaml:"userAssignedIdentityId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#user_name BatchPool#user_name}.
+	// The user name to log into the registry server.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}
 	UserName *string `field:"optional" json:"userName" yaml:"userName"`
 }
 

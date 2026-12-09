@@ -5,7 +5,9 @@ package containergroup
 
 
 type ContainerGroupContainerSecurity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#privilege_enabled ContainerGroup#privilege_enabled}.
+	// Whether the container's permission is elevated to privileged.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#privilege_enabled ContainerGroup#privilege_enabled}
 	PrivilegeEnabled interface{} `field:"required" json:"privilegeEnabled" yaml:"privilegeEnabled"`
 }
 

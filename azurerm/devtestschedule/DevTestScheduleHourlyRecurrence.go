@@ -5,7 +5,9 @@ package devtestschedule
 
 
 type DevTestScheduleHourlyRecurrence struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}.
+	// Minutes of the hour the schedule will run.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}
 	Minute *float64 `field:"required" json:"minute" yaml:"minute"`
 }
 

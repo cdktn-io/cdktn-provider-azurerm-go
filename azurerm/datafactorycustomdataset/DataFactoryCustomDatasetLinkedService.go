@@ -5,9 +5,13 @@ package datafactorycustomdataset
 
 
 type DataFactoryCustomDatasetLinkedService struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_custom_dataset#name DataFactoryCustomDataset#name}.
+	// The name of the Data Factory Linked Service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_custom_dataset#name DataFactoryCustomDataset#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_custom_dataset#parameters DataFactoryCustomDataset#parameters}.
+	// A map of parameters to associate with the Data Factory Linked Service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_custom_dataset#parameters DataFactoryCustomDataset#parameters}
 	Parameters *map[string]*string `field:"optional" json:"parameters" yaml:"parameters"`
 }
 

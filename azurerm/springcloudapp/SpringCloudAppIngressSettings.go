@@ -5,15 +5,25 @@ package springcloudapp
 
 
 type SpringCloudAppIngressSettings struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#backend_protocol SpringCloudApp#backend_protocol}.
+	// How ingress should communicate with this app backend service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#backend_protocol SpringCloudApp#backend_protocol}
 	BackendProtocol *string `field:"optional" json:"backendProtocol" yaml:"backendProtocol"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#read_timeout_in_seconds SpringCloudApp#read_timeout_in_seconds}.
+	// The ingress read time out in seconds.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#read_timeout_in_seconds SpringCloudApp#read_timeout_in_seconds}
 	ReadTimeoutInSeconds *float64 `field:"optional" json:"readTimeoutInSeconds" yaml:"readTimeoutInSeconds"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#send_timeout_in_seconds SpringCloudApp#send_timeout_in_seconds}.
+	// The ingress send time out in seconds.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#send_timeout_in_seconds SpringCloudApp#send_timeout_in_seconds}
 	SendTimeoutInSeconds *float64 `field:"optional" json:"sendTimeoutInSeconds" yaml:"sendTimeoutInSeconds"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#session_affinity SpringCloudApp#session_affinity}.
+	// The type of the affinity, set this to `Cookie` to enable session affinity.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#session_affinity SpringCloudApp#session_affinity}
 	SessionAffinity *string `field:"optional" json:"sessionAffinity" yaml:"sessionAffinity"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_app#session_cookie_max_age SpringCloudApp#session_cookie_max_age}.
+	// The time in seconds until the cookie expires.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_app#session_cookie_max_age SpringCloudApp#session_cookie_max_age}
 	SessionCookieMaxAge *float64 `field:"optional" json:"sessionCookieMaxAge" yaml:"sessionCookieMaxAge"`
 }
 

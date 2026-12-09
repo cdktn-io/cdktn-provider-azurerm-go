@@ -5,7 +5,9 @@ package devtestschedule
 
 
 type DevTestScheduleDailyRecurrence struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}.
+	// The time each day when the schedule takes effect.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}
 	Time *string `field:"required" json:"time" yaml:"time"`
 }
 

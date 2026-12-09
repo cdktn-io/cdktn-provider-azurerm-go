@@ -5,7 +5,9 @@ package nginxdeployment
 
 
 type NginxDeploymentWebApplicationFirewall struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}.
+	// Whether WAF is enabled/disabled for this NGINX Deployment.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}
 	ActivationStateEnabled interface{} `field:"required" json:"activationStateEnabled" yaml:"activationStateEnabled"`
 }
 

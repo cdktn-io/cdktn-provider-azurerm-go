@@ -5,9 +5,13 @@ package networkmanagerroutingrule
 
 
 type NetworkManagerRoutingRuleNextHop struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#type NetworkManagerRoutingRule#type}.
+	// The type of next hop.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#type NetworkManagerRoutingRule#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#address NetworkManagerRoutingRule#address}.
+	// The address of the next hop.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#address NetworkManagerRoutingRule#address}
 	Address *string `field:"optional" json:"address" yaml:"address"`
 }
 

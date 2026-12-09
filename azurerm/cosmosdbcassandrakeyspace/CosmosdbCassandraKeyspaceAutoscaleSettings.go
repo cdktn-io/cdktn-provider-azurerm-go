@@ -5,7 +5,9 @@ package cosmosdbcassandrakeyspace
 
 
 type CosmosdbCassandraKeyspaceAutoscaleSettings struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_cassandra_keyspace#max_throughput CosmosdbCassandraKeyspace#max_throughput}.
+	// The maximum throughput (RU/s).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_cassandra_keyspace#max_throughput CosmosdbCassandraKeyspace#max_throughput}
 	MaxThroughput *float64 `field:"optional" json:"maxThroughput" yaml:"maxThroughput"`
 }
 

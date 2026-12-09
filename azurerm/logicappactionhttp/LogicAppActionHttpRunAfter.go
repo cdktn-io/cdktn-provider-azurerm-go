@@ -5,9 +5,13 @@ package logicappactionhttp
 
 
 type LogicAppActionHttpRunAfter struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_http#action_name LogicAppActionHttp#action_name}.
+	// The name of the precedent HTTP Action.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_http#action_name LogicAppActionHttp#action_name}
 	ActionName *string `field:"required" json:"actionName" yaml:"actionName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_http#action_result LogicAppActionHttp#action_result}.
+	// The expected result of the precedent HTTP Action, only after which the current HTTP Action will be triggered.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_http#action_result LogicAppActionHttp#action_result}
 	ActionResult *string `field:"required" json:"actionResult" yaml:"actionResult"`
 }
 

@@ -5,7 +5,11 @@ package cosmosdbgremlingraph
 
 
 type CosmosdbGremlinGraphIndexPolicySpatialIndex struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_gremlin_graph#path CosmosdbGremlinGraph#path}.
+	// Path for which the indexing behaviour applies to.
+	//
+	// According to the service design, all spatial types including `LineString`, `MultiPolygon`, `Point`, and `Polygon` will be applied to the path.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_gremlin_graph#path CosmosdbGremlinGraph#path}
 	Path *string `field:"required" json:"path" yaml:"path"`
 }
 

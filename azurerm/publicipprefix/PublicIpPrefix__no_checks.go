@@ -115,6 +115,10 @@ func (j *jsiiProxy_PublicIpPrefix) validateSetCustomIpPrefixIdParameters(val *st
 	return nil
 }
 
+func (j *jsiiProxy_PublicIpPrefix) validateSetEdgeZoneParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PublicIpPrefix) validateSetIdParameters(val *string) error {
 	return nil
 }

@@ -5,9 +5,13 @@ package automanageconfiguration
 
 
 type AutomanageConfigurationBackupRetentionPolicyDailyScheduleRetentionDuration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automanage_configuration#count AutomanageConfiguration#count}.
+	// The count of the retention duration of the backup policy.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automanage_configuration#count AutomanageConfiguration#count}
 	Count *float64 `field:"optional" json:"count" yaml:"count"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automanage_configuration#duration_type AutomanageConfiguration#duration_type}.
+	// The duration type of the retention duration of the backup policy.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automanage_configuration#duration_type AutomanageConfiguration#duration_type}
 	DurationType *string `field:"optional" json:"durationType" yaml:"durationType"`
 }
 

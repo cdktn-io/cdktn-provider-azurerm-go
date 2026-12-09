@@ -41,6 +41,9 @@ type DataFactoryGithubConfigurationOutputReference interface {
 	GitUrlInput() *string
 	InternalValue() *DataFactoryGithubConfiguration
 	SetInternalValue(val *DataFactoryGithubConfiguration)
+	LastCommitId() *string
+	SetLastCommitId(val *string)
+	LastCommitIdInput() *string
 	PublishingEnabled() interface{}
 	SetPublishingEnabled(val interface{})
 	PublishingEnabledInput() interface{}
@@ -83,6 +86,7 @@ type DataFactoryGithubConfigurationOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetGitUrl()
+	ResetLastCommitId()
 	ResetPublishingEnabled()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -204,6 +208,26 @@ func (j *jsiiProxy_DataFactoryGithubConfigurationOutputReference) InternalValue(
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataFactoryGithubConfigurationOutputReference) LastCommitId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastCommitId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataFactoryGithubConfigurationOutputReference) LastCommitIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"lastCommitIdInput",
 		&returns,
 	)
 	return returns
@@ -379,6 +403,17 @@ func (j *jsiiProxy_DataFactoryGithubConfigurationOutputReference)SetInternalValu
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataFactoryGithubConfigurationOutputReference)SetLastCommitId(val *string) {
+	if err := j.validateSetLastCommitIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"lastCommitId",
 		val,
 	)
 }
@@ -628,6 +663,14 @@ func (d *jsiiProxy_DataFactoryGithubConfigurationOutputReference) ResetGitUrl() 
 	_jsii_.InvokeVoid(
 		d,
 		"resetGitUrl",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataFactoryGithubConfigurationOutputReference) ResetLastCommitId() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLastCommitId",
 		nil, // no parameters
 	)
 }

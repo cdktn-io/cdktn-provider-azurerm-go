@@ -5,9 +5,13 @@ package springcloudgateway
 
 
 type SpringCloudGatewayLocalResponseCachePerRoute struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}.
+	// The maximum size of cache (10MB, 900KB, 1GB...) to determine if the cache needs to evict some entries.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}
 	Size *string `field:"optional" json:"size" yaml:"size"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}.
+	// The time before a cached entry is expired (300s, 5m, 1h...).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}
 	TimeToLive *string `field:"optional" json:"timeToLive" yaml:"timeToLive"`
 }
 

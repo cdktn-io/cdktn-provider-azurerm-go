@@ -5,7 +5,9 @@ package appserviceconnection
 
 
 type AppServiceConnectionSecretStore struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}.
+	// The Key Vault ID to store secret.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}
 	KeyVaultId *string `field:"required" json:"keyVaultId" yaml:"keyVaultId"`
 }
 

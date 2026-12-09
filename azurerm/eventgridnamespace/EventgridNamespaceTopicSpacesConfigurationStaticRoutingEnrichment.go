@@ -5,9 +5,13 @@ package eventgridnamespace
 
 
 type EventgridNamespaceTopicSpacesConfigurationStaticRoutingEnrichment struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_namespace#key EventgridNamespace#key}.
+	// The enrichment key.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_namespace#key EventgridNamespace#key}
 	Key *string `field:"required" json:"key" yaml:"key"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_namespace#value EventgridNamespace#value}.
+	// The enrichment value.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_namespace#value EventgridNamespace#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

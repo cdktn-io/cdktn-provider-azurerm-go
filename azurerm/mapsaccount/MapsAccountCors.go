@@ -5,7 +5,9 @@ package mapsaccount
 
 
 type MapsAccountCors struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/maps_account#allowed_origins MapsAccount#allowed_origins}.
+	// A list of origins that should be allowed to make cross-origin calls.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/maps_account#allowed_origins MapsAccount#allowed_origins}
 	AllowedOrigins *[]*string `field:"required" json:"allowedOrigins" yaml:"allowedOrigins"`
 }
 

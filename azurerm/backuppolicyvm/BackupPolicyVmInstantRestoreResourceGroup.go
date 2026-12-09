@@ -5,9 +5,13 @@ package backuppolicyvm
 
 
 type BackupPolicyVmInstantRestoreResourceGroup struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#prefix BackupPolicyVm#prefix}.
+	// The prefix for the `instant_restore_resource_group` name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#prefix BackupPolicyVm#prefix}
 	Prefix *string `field:"required" json:"prefix" yaml:"prefix"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/backup_policy_vm#suffix BackupPolicyVm#suffix}.
+	// The suffix for the `instant_restore_resource_group` name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/backup_policy_vm#suffix BackupPolicyVm#suffix}
 	Suffix *string `field:"optional" json:"suffix" yaml:"suffix"`
 }
 

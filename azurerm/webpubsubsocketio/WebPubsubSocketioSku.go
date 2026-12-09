@@ -5,9 +5,13 @@ package webpubsubsocketio
 
 
 type WebPubsubSocketioSku struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}.
+	// The SKU to use for this Web PubSub Service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}.
+	// The number of units associated with this Web PubSub Service.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}
 	Capacity *float64 `field:"optional" json:"capacity" yaml:"capacity"`
 }
 

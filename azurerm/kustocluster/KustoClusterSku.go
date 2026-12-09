@@ -5,9 +5,13 @@ package kustocluster
 
 
 type KustoClusterSku struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#name KustoCluster#name}.
+	// The name of the SKU.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#name KustoCluster#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#capacity KustoCluster#capacity}.
+	// The node count for the cluster. Boundaries depend on the SKU name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#capacity KustoCluster#capacity}
 	Capacity *float64 `field:"optional" json:"capacity" yaml:"capacity"`
 }
 

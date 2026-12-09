@@ -5,9 +5,13 @@ package mongoclusteruser
 
 
 type MongoClusterUserRole struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster_user#database MongoClusterUser#database}.
+	// The name of the database to which the role will be applied.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster_user#database MongoClusterUser#database}
 	Database *string `field:"required" json:"database" yaml:"database"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster_user#name MongoClusterUser#name}.
+	// The role name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster_user#name MongoClusterUser#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

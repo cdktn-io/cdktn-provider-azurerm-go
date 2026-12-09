@@ -5,13 +5,21 @@ package hdinsighthbasecluster
 
 
 type HdinsightHbaseClusterMetastoresHive struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#database_name HdinsightHbaseCluster#database_name}.
+	// The external metastore's existing SQL database.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#database_name HdinsightHbaseCluster#database_name}
 	DatabaseName *string `field:"required" json:"databaseName" yaml:"databaseName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#password HdinsightHbaseCluster#password}.
+	// The external metastore's existing SQL server admin password.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#password HdinsightHbaseCluster#password}
 	Password *string `field:"required" json:"password" yaml:"password"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#server HdinsightHbaseCluster#server}.
+	// The fully-qualified domain name (FQDN) of the SQL server to use for the metastore.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#server HdinsightHbaseCluster#server}
 	Server *string `field:"required" json:"server" yaml:"server"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#username HdinsightHbaseCluster#username}.
+	// The external metastore's existing SQL server admin username.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#username HdinsightHbaseCluster#username}
 	Username *string `field:"required" json:"username" yaml:"username"`
 }
 

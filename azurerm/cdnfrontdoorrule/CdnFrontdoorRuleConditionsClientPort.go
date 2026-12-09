@@ -5,9 +5,13 @@ package cdnfrontdoorrule
 
 
 type CdnFrontdoorRuleConditionsClientPort struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_rule#operator CdnFrontdoorRule#operator}.
+	// A condition operator.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_rule#operator CdnFrontdoorRule#operator}
 	Operator *string `field:"required" json:"operator" yaml:"operator"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_rule#values CdnFrontdoorRule#values}.
+	// The values to match. If multiple values are specified, they are evaluated using `OR` logic.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_rule#values CdnFrontdoorRule#values}
 	Values *[]*string `field:"optional" json:"values" yaml:"values"`
 }
 

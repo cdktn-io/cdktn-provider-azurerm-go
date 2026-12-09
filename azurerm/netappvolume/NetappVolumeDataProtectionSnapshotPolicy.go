@@ -5,7 +5,9 @@ package netappvolume
 
 
 type NetappVolumeDataProtectionSnapshotPolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#snapshot_policy_id NetappVolume#snapshot_policy_id}.
+	// Resource ID of the snapshot policy to apply to the volume.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#snapshot_policy_id NetappVolume#snapshot_policy_id}
 	SnapshotPolicyId *string `field:"required" json:"snapshotPolicyId" yaml:"snapshotPolicyId"`
 }
 

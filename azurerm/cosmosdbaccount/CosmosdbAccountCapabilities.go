@@ -5,7 +5,9 @@ package cosmosdbaccount
 
 
 type CosmosdbAccountCapabilities struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_account#name CosmosdbAccount#name}.
+	// The name of the capability.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_account#name CosmosdbAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

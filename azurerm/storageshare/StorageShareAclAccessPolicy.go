@@ -5,11 +5,17 @@ package storageshare
 
 
 type StorageShareAclAccessPolicy struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#permissions StorageShare#permissions}.
+	// The permissions which should be associated with this Shared Identifier.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#permissions StorageShare#permissions}
 	Permissions *string `field:"required" json:"permissions" yaml:"permissions"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#expiry StorageShare#expiry}.
+	// The time at which this Access Policy should be valid until, in RFC3339 format.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#expiry StorageShare#expiry}
 	Expiry *string `field:"optional" json:"expiry" yaml:"expiry"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#start StorageShare#start}.
+	// The time at which this Access Policy should be valid from, in RFC3339 format.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#start StorageShare#start}
 	Start *string `field:"optional" json:"start" yaml:"start"`
 }
 

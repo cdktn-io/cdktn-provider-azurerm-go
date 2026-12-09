@@ -5,9 +5,13 @@ package batchpool
 
 
 type BatchPoolStartTaskUserIdentityAutoUser struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}.
+	// The elevation level of the user identity under which the start task runs.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}
 	ElevationLevel *string `field:"optional" json:"elevationLevel" yaml:"elevationLevel"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#scope BatchPool#scope}.
+	// The scope of the user identity under which the start task runs.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#scope BatchPool#scope}
 	Scope *string `field:"optional" json:"scope" yaml:"scope"`
 }
 

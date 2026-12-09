@@ -5,7 +5,9 @@ package dashboardgrafana
 
 
 type DashboardGrafanaAzureMonitorWorkspaceIntegrations struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}.
+	// The resource ID of the connected Azure Monitor Workspace.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}
 	ResourceId *string `field:"required" json:"resourceId" yaml:"resourceId"`
 }
 

@@ -5,11 +5,17 @@ package containerregistrytask
 
 
 type ContainerRegistryTaskPlatform struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#os ContainerRegistryTask#os}.
+	// The operating system type required for the task.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#os ContainerRegistryTask#os}
 	Os *string `field:"required" json:"os" yaml:"os"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#architecture ContainerRegistryTask#architecture}.
+	// The OS architecture.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#architecture ContainerRegistryTask#architecture}
 	Architecture *string `field:"optional" json:"architecture" yaml:"architecture"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#variant ContainerRegistryTask#variant}.
+	// The variant of the CPU.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#variant ContainerRegistryTask#variant}
 	Variant *string `field:"optional" json:"variant" yaml:"variant"`
 }
 
