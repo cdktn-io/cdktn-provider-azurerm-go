@@ -7,6 +7,10 @@ package mysqlflexibleserveractivedirectoryadministrator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MysqlFlexibleServerActiveDirectoryAdministrator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MysqlFlexibleServerActiveDirectoryAdministrator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MysqlFlexibleServerActiveDirectoryAdministrator) validateGetS
 }
 
 func (m *jsiiProxy_MysqlFlexibleServerActiveDirectoryAdministrator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MysqlFlexibleServerActiveDirectoryAdministrator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

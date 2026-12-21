@@ -7,6 +7,10 @@ package paloaltovirtualnetworkappliance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoVirtualNetworkAppliance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoVirtualNetworkAppliance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoVirtualNetworkAppliance) validateGetStringMapAttribut
 }
 
 func (p *jsiiProxy_PaloAltoVirtualNetworkAppliance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoVirtualNetworkAppliance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

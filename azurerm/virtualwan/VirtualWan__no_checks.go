@@ -7,6 +7,10 @@ package virtualwan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualWan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualWan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualWan) validateGetStringMapAttributeParameters(terraform
 }
 
 func (v *jsiiProxy_VirtualWan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualWan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package iotcentralapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IotcentralApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IotcentralApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IotcentralApplication) validateGetStringMapAttributeParameter
 }
 
 func (i *jsiiProxy_IotcentralApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IotcentralApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

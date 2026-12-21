@@ -7,6 +7,10 @@ package devcenterprojectenvironmenttype
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevCenterProjectEnvironmentType) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevCenterProjectEnvironmentType) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevCenterProjectEnvironmentType) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DevCenterProjectEnvironmentType) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevCenterProjectEnvironmentType) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

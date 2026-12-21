@@ -7,6 +7,10 @@ package logicappintegrationaccountagreement
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppIntegrationAccountAgreement) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppIntegrationAccountAgreement) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppIntegrationAccountAgreement) validateGetStringMapAttr
 }
 
 func (l *jsiiProxy_LogicAppIntegrationAccountAgreement) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppIntegrationAccountAgreement) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

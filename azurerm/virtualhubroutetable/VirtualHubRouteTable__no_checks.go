@@ -7,6 +7,10 @@ package virtualhubroutetable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualHubRouteTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualHubRouteTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualHubRouteTable) validateGetStringMapAttributeParameters
 }
 
 func (v *jsiiProxy_VirtualHubRouteTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualHubRouteTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

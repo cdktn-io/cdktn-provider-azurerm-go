@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.dataAzurermAppServiceEnvironmentV3.DataAzurermAppServiceEnvironmentV3",
 		reflect.TypeOf((*DataAzurermAppServiceEnvironmentV3)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "allowNewPrivateEndpointConnections", GoGetter: "AllowNewPrivateEndpointConnections"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -39,6 +40,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "inboundNetworkDependencies", GoGetter: "InboundNetworkDependencies"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "internalInboundIpAddresses", GoGetter: "InternalInboundIpAddresses"},
 			_jsii_.MemberProperty{JsiiProperty: "internalLoadBalancingMode", GoGetter: "InternalLoadBalancingMode"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},

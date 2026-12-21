@@ -7,6 +7,10 @@ package databoxedgedevice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataboxEdgeDevice) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataboxEdgeDevice) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataboxEdgeDevice) validateGetStringMapAttributeParameters(te
 }
 
 func (d *jsiiProxy_DataboxEdgeDevice) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataboxEdgeDevice) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

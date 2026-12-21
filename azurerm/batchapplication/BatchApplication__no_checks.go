@@ -7,6 +7,10 @@ package batchapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BatchApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BatchApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BatchApplication) validateGetStringMapAttributeParameters(ter
 }
 
 func (b *jsiiProxy_BatchApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BatchApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

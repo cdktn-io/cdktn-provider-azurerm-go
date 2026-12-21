@@ -7,6 +7,10 @@ package datadogmonitorssoconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatadogMonitorSsoConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatadogMonitorSsoConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatadogMonitorSsoConfiguration) validateGetStringMapAttribute
 }
 
 func (d *jsiiProxy_DatadogMonitorSsoConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatadogMonitorSsoConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

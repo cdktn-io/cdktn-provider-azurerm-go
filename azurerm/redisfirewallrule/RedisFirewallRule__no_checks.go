@@ -7,6 +7,10 @@ package redisfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RedisFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RedisFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RedisFirewallRule) validateGetStringMapAttributeParameters(te
 }
 
 func (r *jsiiProxy_RedisFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RedisFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

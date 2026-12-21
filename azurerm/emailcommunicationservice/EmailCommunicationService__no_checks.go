@@ -7,6 +7,10 @@ package emailcommunicationservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EmailCommunicationService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EmailCommunicationService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EmailCommunicationService) validateGetStringMapAttributeParam
 }
 
 func (e *jsiiProxy_EmailCommunicationService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EmailCommunicationService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

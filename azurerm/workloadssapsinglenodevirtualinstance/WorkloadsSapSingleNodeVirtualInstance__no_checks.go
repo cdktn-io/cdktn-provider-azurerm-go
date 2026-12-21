@@ -7,6 +7,10 @@ package workloadssapsinglenodevirtualinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkloadsSapSingleNodeVirtualInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkloadsSapSingleNodeVirtualInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkloadsSapSingleNodeVirtualInstance) validateGetStringMapAt
 }
 
 func (w *jsiiProxy_WorkloadsSapSingleNodeVirtualInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkloadsSapSingleNodeVirtualInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

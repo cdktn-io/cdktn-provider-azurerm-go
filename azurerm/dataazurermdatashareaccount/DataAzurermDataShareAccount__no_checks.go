@@ -7,6 +7,10 @@ package dataazurermdatashareaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDataShareAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDataShareAccount) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDataShareAccount) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataAzurermDataShareAccount) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDataShareAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

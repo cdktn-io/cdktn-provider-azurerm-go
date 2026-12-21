@@ -7,6 +7,10 @@ package storageaccountlocaluser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageAccountLocalUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageAccountLocalUser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageAccountLocalUser) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_StorageAccountLocalUser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageAccountLocalUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

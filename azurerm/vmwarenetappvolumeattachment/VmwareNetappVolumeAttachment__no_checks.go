@@ -7,6 +7,10 @@ package vmwarenetappvolumeattachment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VmwareNetappVolumeAttachment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VmwareNetappVolumeAttachment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VmwareNetappVolumeAttachment) validateGetStringMapAttributePa
 }
 
 func (v *jsiiProxy_VmwareNetappVolumeAttachment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VmwareNetappVolumeAttachment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

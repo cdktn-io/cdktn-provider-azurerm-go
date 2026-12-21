@@ -7,6 +7,10 @@ package networkmanagerstaticmember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerStaticMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerStaticMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerStaticMember) validateGetStringMapAttributePara
 }
 
 func (n *jsiiProxy_NetworkManagerStaticMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerStaticMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

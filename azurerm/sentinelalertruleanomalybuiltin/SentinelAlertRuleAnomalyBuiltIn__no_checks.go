@@ -7,6 +7,10 @@ package sentinelalertruleanomalybuiltin
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelAlertRuleAnomalyBuiltIn) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelAlertRuleAnomalyBuiltIn) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelAlertRuleAnomalyBuiltIn) validateGetStringMapAttribut
 }
 
 func (s *jsiiProxy_SentinelAlertRuleAnomalyBuiltIn) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelAlertRuleAnomalyBuiltIn) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

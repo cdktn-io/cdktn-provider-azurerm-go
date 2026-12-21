@@ -7,6 +7,10 @@ package mssqlmanagedinstancesecurityalertpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlManagedInstanceSecurityAlertPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlManagedInstanceSecurityAlertPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlManagedInstanceSecurityAlertPolicy) validateGetStringMap
 }
 
 func (m *jsiiProxy_MssqlManagedInstanceSecurityAlertPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlManagedInstanceSecurityAlertPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

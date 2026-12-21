@@ -7,6 +7,10 @@ package apimanagementidentityprovideraadb2c
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementIdentityProviderAadb2C) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementIdentityProviderAadb2C) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementIdentityProviderAadb2C) validateGetStringMapAttr
 }
 
 func (a *jsiiProxy_ApiManagementIdentityProviderAadb2C) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementIdentityProviderAadb2C) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

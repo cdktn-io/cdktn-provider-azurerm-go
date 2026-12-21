@@ -7,6 +7,10 @@ package trafficmanagerprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TrafficManagerProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TrafficManagerProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TrafficManagerProfile) validateGetStringMapAttributeParameter
 }
 
 func (t *jsiiProxy_TrafficManagerProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TrafficManagerProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

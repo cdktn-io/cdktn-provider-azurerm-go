@@ -7,6 +7,10 @@ package servicebusqueueauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicebusQueueAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicebusQueueAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicebusQueueAuthorizationRule) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_ServicebusQueueAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicebusQueueAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

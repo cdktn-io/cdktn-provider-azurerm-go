@@ -7,6 +7,10 @@ package systemcentervirtualmachinemanageravailabilityset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SystemCenterVirtualMachineManagerAvailabilitySet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SystemCenterVirtualMachineManagerAvailabilitySet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SystemCenterVirtualMachineManagerAvailabilitySet) validateGet
 }
 
 func (s *jsiiProxy_SystemCenterVirtualMachineManagerAvailabilitySet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SystemCenterVirtualMachineManagerAvailabilitySet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

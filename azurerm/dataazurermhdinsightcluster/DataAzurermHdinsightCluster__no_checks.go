@@ -7,6 +7,10 @@ package dataazurermhdinsightcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermHdinsightCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermHdinsightCluster) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermHdinsightCluster) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataAzurermHdinsightCluster) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermHdinsightCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

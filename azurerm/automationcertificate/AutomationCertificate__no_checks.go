@@ -7,6 +7,10 @@ package automationcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationCertificate) validateGetStringMapAttributeParameter
 }
 
 func (a *jsiiProxy_AutomationCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

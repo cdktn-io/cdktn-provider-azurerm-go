@@ -7,6 +7,10 @@ package sentineldataconnectormicrosoftdefenderadvancedthreatprotection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorMicrosoftDefenderAdvancedThreatProtection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorMicrosoftDefenderAdvancedThreatProtection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorMicrosoftDefenderAdvancedThreatProtectio
 }
 
 func (s *jsiiProxy_SentinelDataConnectorMicrosoftDefenderAdvancedThreatProtection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorMicrosoftDefenderAdvancedThreatProtection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

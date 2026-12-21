@@ -15,6 +15,7 @@ func init() {
 		reflect.TypeOf((*DataAzurermKubernetesCluster)(nil)).Elem(),
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "aciConnectorLinux", GoGetter: "AciConnectorLinux"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "agentPoolProfile", GoGetter: "AgentPoolProfile"},
 			_jsii_.MemberProperty{JsiiProperty: "apiServerAuthorizedIpRanges", GoGetter: "ApiServerAuthorizedIpRanges"},
@@ -47,6 +48,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "identity", GoGetter: "Identity"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "ingressApplicationGateway", GoGetter: "IngressApplicationGateway"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "keyManagementService", GoGetter: "KeyManagementService"},
 			_jsii_.MemberProperty{JsiiProperty: "keyVaultSecretsProvider", GoGetter: "KeyVaultSecretsProvider"},

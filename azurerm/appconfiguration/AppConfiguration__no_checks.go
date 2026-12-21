@@ -7,6 +7,10 @@ package appconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppConfiguration) validateGetStringMapAttributeParameters(ter
 }
 
 func (a *jsiiProxy_AppConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

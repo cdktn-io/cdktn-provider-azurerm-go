@@ -7,6 +7,10 @@ package datasharedatasetkustocluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataShareDatasetKustoCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataShareDatasetKustoCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataShareDatasetKustoCluster) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataShareDatasetKustoCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataShareDatasetKustoCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

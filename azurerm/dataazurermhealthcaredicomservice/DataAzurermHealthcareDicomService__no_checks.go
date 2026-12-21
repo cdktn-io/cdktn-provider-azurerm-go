@@ -7,6 +7,10 @@ package dataazurermhealthcaredicomservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermHealthcareDicomService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermHealthcareDicomService) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermHealthcareDicomService) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermHealthcareDicomService) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermHealthcareDicomService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

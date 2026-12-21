@@ -7,6 +7,10 @@ package dataazurermsentinelalertrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermSentinelAlertRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermSentinelAlertRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermSentinelAlertRule) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataAzurermSentinelAlertRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermSentinelAlertRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

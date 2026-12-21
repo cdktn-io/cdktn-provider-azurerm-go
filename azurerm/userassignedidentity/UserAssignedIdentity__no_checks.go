@@ -7,6 +7,10 @@ package userassignedidentity
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserAssignedIdentity) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserAssignedIdentity) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserAssignedIdentity) validateGetStringMapAttributeParameters
 }
 
 func (u *jsiiProxy_UserAssignedIdentity) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserAssignedIdentity) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

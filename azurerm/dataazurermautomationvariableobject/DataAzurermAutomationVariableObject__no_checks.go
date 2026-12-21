@@ -7,6 +7,10 @@ package dataazurermautomationvariableobject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermAutomationVariableObject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermAutomationVariableObject) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermAutomationVariableObject) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataAzurermAutomationVariableObject) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermAutomationVariableObject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

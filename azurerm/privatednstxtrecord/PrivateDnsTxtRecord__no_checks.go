@@ -7,6 +7,10 @@ package privatednstxtrecord
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateDnsTxtRecord) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateDnsTxtRecord) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateDnsTxtRecord) validateGetStringMapAttributeParameters(
 }
 
 func (p *jsiiProxy_PrivateDnsTxtRecord) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateDnsTxtRecord) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

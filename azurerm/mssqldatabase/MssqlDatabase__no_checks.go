@@ -7,6 +7,10 @@ package mssqldatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlDatabase) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlDatabase) validateGetStringMapAttributeParameters(terraf
 }
 
 func (m *jsiiProxy_MssqlDatabase) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

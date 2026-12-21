@@ -7,6 +7,10 @@ package dataazurermoracleadbsnationalcharactersets
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermOracleAdbsNationalCharacterSets) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermOracleAdbsNationalCharacterSets) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermOracleAdbsNationalCharacterSets) validateGetString
 }
 
 func (d *jsiiProxy_DataAzurermOracleAdbsNationalCharacterSets) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermOracleAdbsNationalCharacterSets) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

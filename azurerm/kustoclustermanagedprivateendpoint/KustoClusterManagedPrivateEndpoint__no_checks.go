@@ -7,6 +7,10 @@ package kustoclustermanagedprivateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoClusterManagedPrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoClusterManagedPrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoClusterManagedPrivateEndpoint) validateGetStringMapAttri
 }
 
 func (k *jsiiProxy_KustoClusterManagedPrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoClusterManagedPrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

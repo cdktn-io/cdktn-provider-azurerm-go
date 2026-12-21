@@ -7,6 +7,10 @@ package logicappworkflow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppWorkflow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppWorkflow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppWorkflow) validateGetStringMapAttributeParameters(ter
 }
 
 func (l *jsiiProxy_LogicAppWorkflow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppWorkflow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

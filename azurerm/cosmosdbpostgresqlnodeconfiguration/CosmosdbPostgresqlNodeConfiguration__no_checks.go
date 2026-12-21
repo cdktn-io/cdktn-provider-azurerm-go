@@ -7,6 +7,10 @@ package cosmosdbpostgresqlnodeconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbPostgresqlNodeConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbPostgresqlNodeConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbPostgresqlNodeConfiguration) validateGetStringMapAttr
 }
 
 func (c *jsiiProxy_CosmosdbPostgresqlNodeConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbPostgresqlNodeConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

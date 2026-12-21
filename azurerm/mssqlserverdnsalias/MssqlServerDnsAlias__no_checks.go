@@ -7,6 +7,10 @@ package mssqlserverdnsalias
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlServerDnsAlias) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlServerDnsAlias) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlServerDnsAlias) validateGetStringMapAttributeParameters(
 }
 
 func (m *jsiiProxy_MssqlServerDnsAlias) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlServerDnsAlias) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataazurermmonitordiagnosticcategories
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermMonitorDiagnosticCategories) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermMonitorDiagnosticCategories) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermMonitorDiagnosticCategories) validateGetStringAttr
 }
 
 func (d *jsiiProxy_DataAzurermMonitorDiagnosticCategories) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermMonitorDiagnosticCategories) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

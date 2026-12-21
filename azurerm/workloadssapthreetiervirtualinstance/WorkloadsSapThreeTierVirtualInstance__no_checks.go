@@ -7,6 +7,10 @@ package workloadssapthreetiervirtualinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkloadsSapThreeTierVirtualInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkloadsSapThreeTierVirtualInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkloadsSapThreeTierVirtualInstance) validateGetStringMapAtt
 }
 
 func (w *jsiiProxy_WorkloadsSapThreeTierVirtualInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkloadsSapThreeTierVirtualInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

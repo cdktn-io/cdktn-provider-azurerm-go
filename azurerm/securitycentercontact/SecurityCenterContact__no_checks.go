@@ -7,6 +7,10 @@ package securitycentercontact
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityCenterContact) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityCenterContact) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityCenterContact) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_SecurityCenterContact) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityCenterContact) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

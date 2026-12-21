@@ -7,6 +7,10 @@ package keyvaultmanagedstorageaccountsastokendefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultManagedStorageAccountSasTokenDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultManagedStorageAccountSasTokenDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultManagedStorageAccountSasTokenDefinition) validateGetS
 }
 
 func (k *jsiiProxy_KeyVaultManagedStorageAccountSasTokenDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultManagedStorageAccountSasTokenDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

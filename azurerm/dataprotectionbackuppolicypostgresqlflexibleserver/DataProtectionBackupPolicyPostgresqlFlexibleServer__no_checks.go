@@ -7,6 +7,10 @@ package dataprotectionbackuppolicypostgresqlflexibleserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupPolicyPostgresqlFlexibleServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupPolicyPostgresqlFlexibleServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupPolicyPostgresqlFlexibleServer) validateG
 }
 
 func (d *jsiiProxy_DataProtectionBackupPolicyPostgresqlFlexibleServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupPolicyPostgresqlFlexibleServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

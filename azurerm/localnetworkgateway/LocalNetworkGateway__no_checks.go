@@ -7,6 +7,10 @@ package localnetworkgateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LocalNetworkGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LocalNetworkGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LocalNetworkGateway) validateGetStringMapAttributeParameters(
 }
 
 func (l *jsiiProxy_LocalNetworkGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LocalNetworkGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

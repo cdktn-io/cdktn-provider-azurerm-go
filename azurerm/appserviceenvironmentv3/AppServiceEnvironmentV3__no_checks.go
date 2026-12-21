@@ -7,6 +7,10 @@ package appserviceenvironmentv3
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppServiceEnvironmentV3) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppServiceEnvironmentV3) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppServiceEnvironmentV3) validateGetStringMapAttributeParamet
 }
 
 func (a *jsiiProxy_AppServiceEnvironmentV3) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppServiceEnvironmentV3) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

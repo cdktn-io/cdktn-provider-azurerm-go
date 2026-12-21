@@ -7,6 +7,10 @@ package managementgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagementGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagementGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagementGroup) validateGetStringMapAttributeParameters(terr
 }
 
 func (m *jsiiProxy_ManagementGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagementGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

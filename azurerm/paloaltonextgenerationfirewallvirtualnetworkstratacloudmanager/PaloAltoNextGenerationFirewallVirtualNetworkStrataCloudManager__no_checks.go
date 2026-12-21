@@ -7,6 +7,10 @@ package paloaltonextgenerationfirewallvirtualnetworkstratacloudmanager
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkStrataCloudManager) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkStrataCloudManager) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkStrataCloudManage
 }
 
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkStrataCloudManager) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkStrataCloudManager) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

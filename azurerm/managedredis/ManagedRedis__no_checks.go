@@ -7,6 +7,10 @@ package managedredis
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedRedis) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedRedis) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedRedis) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (m *jsiiProxy_ManagedRedis) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedRedis) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

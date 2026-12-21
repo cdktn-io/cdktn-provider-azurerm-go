@@ -7,6 +7,10 @@ package dataazurermproximityplacementgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermProximityPlacementGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermProximityPlacementGroup) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermProximityPlacementGroup) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataAzurermProximityPlacementGroup) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermProximityPlacementGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -78,6 +78,9 @@ type NetworkSecurityPerimeter interface {
 	TerraformResourceType() *string
 	Timeouts() NetworkSecurityPerimeterTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -105,6 +108,9 @@ type NetworkSecurityPerimeter interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -740,6 +746,17 @@ func NetworkSecurityPerimeter_TfResourceType() *string {
 	return returns
 }
 
+func (n *jsiiProxy_NetworkSecurityPerimeter) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := n.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (n *jsiiProxy_NetworkSecurityPerimeter) AddMoveTarget(moveTarget *string) {
 	if err := n.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -928,6 +945,22 @@ func (n *jsiiProxy_NetworkSecurityPerimeter) ImportFrom(id *string, provider cdk
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (n *jsiiProxy_NetworkSecurityPerimeter) InstanceFqn(key interface{}) *string {
+	if err := n.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		n,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (n *jsiiProxy_NetworkSecurityPerimeter) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

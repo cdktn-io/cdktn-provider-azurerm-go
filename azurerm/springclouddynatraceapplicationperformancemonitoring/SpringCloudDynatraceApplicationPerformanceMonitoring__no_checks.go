@@ -7,6 +7,10 @@ package springclouddynatraceapplicationperformancemonitoring
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudDynatraceApplicationPerformanceMonitoring) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudDynatraceApplicationPerformanceMonitoring) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudDynatraceApplicationPerformanceMonitoring) validat
 }
 
 func (s *jsiiProxy_SpringCloudDynatraceApplicationPerformanceMonitoring) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudDynatraceApplicationPerformanceMonitoring) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datafactorylinkedservicesftp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceSftp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceSftp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceSftp) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceSftp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceSftp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

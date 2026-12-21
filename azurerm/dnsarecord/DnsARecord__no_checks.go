@@ -7,6 +7,10 @@ package dnsarecord
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DnsARecord) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DnsARecord) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DnsARecord) validateGetStringMapAttributeParameters(terraform
 }
 
 func (d *jsiiProxy_DnsARecord) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DnsARecord) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

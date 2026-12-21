@@ -7,6 +7,10 @@ package keyvaultmanagedhardwaresecuritymodule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModule) validateGetStringMapAt
 }
 
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

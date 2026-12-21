@@ -7,6 +7,10 @@ package apimanagementemailtemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementEmailTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementEmailTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementEmailTemplate) validateGetStringMapAttributePara
 }
 
 func (a *jsiiProxy_ApiManagementEmailTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementEmailTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

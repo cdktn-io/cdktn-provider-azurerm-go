@@ -7,6 +7,10 @@ package dataazurermnetappsnapshotpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNetappSnapshotPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNetappSnapshotPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNetappSnapshotPolicy) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataAzurermNetappSnapshotPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNetappSnapshotPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

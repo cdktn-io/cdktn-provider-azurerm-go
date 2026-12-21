@@ -7,6 +7,10 @@ package netappbackuppolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappBackupPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappBackupPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappBackupPolicy) validateGetStringMapAttributeParameters(t
 }
 
 func (n *jsiiProxy_NetappBackupPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappBackupPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

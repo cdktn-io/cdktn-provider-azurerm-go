@@ -7,6 +7,10 @@ package datafactorydatasetpostgresql
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryDatasetPostgresql) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryDatasetPostgresql) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryDatasetPostgresql) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataFactoryDatasetPostgresql) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryDatasetPostgresql) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

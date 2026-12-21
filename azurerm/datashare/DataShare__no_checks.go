@@ -7,6 +7,10 @@ package datashare
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataShare) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataShare) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataShare) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (d *jsiiProxy_DataShare) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataShare) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

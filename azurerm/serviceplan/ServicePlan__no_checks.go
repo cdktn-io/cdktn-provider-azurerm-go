@@ -7,6 +7,10 @@ package serviceplan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicePlan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicePlan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicePlan) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (s *jsiiProxy_ServicePlan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicePlan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

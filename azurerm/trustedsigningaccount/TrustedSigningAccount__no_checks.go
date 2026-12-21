@@ -7,6 +7,10 @@ package trustedsigningaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TrustedSigningAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TrustedSigningAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TrustedSigningAccount) validateGetStringMapAttributeParameter
 }
 
 func (t *jsiiProxy_TrustedSigningAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TrustedSigningAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

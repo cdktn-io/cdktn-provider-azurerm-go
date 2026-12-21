@@ -7,6 +7,10 @@ package proximityplacementgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ProximityPlacementGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ProximityPlacementGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ProximityPlacementGroup) validateGetStringMapAttributeParamet
 }
 
 func (p *jsiiProxy_ProximityPlacementGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ProximityPlacementGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

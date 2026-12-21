@@ -7,6 +7,10 @@ package ephemeralazurermkeyvaultcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EphemeralAzurermKeyVaultCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EphemeralAzurermKeyVaultCertificate) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }

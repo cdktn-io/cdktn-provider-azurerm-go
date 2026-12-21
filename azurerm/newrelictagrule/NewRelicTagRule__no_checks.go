@@ -7,6 +7,10 @@ package newrelictagrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NewRelicTagRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NewRelicTagRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NewRelicTagRule) validateGetStringMapAttributeParameters(terr
 }
 
 func (n *jsiiProxy_NewRelicTagRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NewRelicTagRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

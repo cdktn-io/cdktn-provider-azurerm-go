@@ -7,6 +7,10 @@ package eventgridpartnerregistration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventgridPartnerRegistration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventgridPartnerRegistration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventgridPartnerRegistration) validateGetStringMapAttributePa
 }
 
 func (e *jsiiProxy_EventgridPartnerRegistration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventgridPartnerRegistration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

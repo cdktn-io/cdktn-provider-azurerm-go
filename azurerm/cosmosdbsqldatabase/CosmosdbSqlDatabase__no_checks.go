@@ -7,6 +7,10 @@ package cosmosdbsqldatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbSqlDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbSqlDatabase) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbSqlDatabase) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_CosmosdbSqlDatabase) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbSqlDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

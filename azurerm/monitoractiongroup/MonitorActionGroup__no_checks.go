@@ -7,6 +7,10 @@ package monitoractiongroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorActionGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorActionGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorActionGroup) validateGetStringMapAttributeParameters(t
 }
 
 func (m *jsiiProxy_MonitorActionGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorActionGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

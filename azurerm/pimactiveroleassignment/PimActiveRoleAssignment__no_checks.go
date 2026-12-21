@@ -7,6 +7,10 @@ package pimactiveroleassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PimActiveRoleAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PimActiveRoleAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PimActiveRoleAssignment) validateGetStringMapAttributeParamet
 }
 
 func (p *jsiiProxy_PimActiveRoleAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PimActiveRoleAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

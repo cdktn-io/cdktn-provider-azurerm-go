@@ -7,6 +7,10 @@ package powerbiembedded
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PowerbiEmbedded) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PowerbiEmbedded) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PowerbiEmbedded) validateGetStringMapAttributeParameters(terr
 }
 
 func (p *jsiiProxy_PowerbiEmbedded) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerbiEmbedded) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

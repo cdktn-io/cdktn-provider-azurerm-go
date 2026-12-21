@@ -7,6 +7,10 @@ package siterecoveryhypervnetworkmapping
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SiteRecoveryHypervNetworkMapping) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SiteRecoveryHypervNetworkMapping) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SiteRecoveryHypervNetworkMapping) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SiteRecoveryHypervNetworkMapping) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SiteRecoveryHypervNetworkMapping) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

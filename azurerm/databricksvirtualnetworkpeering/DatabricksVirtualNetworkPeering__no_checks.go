@@ -7,6 +7,10 @@ package databricksvirtualnetworkpeering
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabricksVirtualNetworkPeering) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabricksVirtualNetworkPeering) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabricksVirtualNetworkPeering) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DatabricksVirtualNetworkPeering) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabricksVirtualNetworkPeering) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

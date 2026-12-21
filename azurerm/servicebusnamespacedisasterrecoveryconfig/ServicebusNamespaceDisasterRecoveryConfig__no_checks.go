@@ -7,6 +7,10 @@ package servicebusnamespacedisasterrecoveryconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicebusNamespaceDisasterRecoveryConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicebusNamespaceDisasterRecoveryConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicebusNamespaceDisasterRecoveryConfig) validateGetStringM
 }
 
 func (s *jsiiProxy_ServicebusNamespaceDisasterRecoveryConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicebusNamespaceDisasterRecoveryConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

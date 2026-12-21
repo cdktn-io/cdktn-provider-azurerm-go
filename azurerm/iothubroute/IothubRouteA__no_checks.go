@@ -7,6 +7,10 @@ package iothubroute
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubRouteA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubRouteA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubRouteA) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (i *jsiiProxy_IothubRouteA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubRouteA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

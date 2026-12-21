@@ -7,6 +7,10 @@ package notificationhubauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NotificationHubAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NotificationHubAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NotificationHubAuthorizationRule) validateGetStringMapAttribu
 }
 
 func (n *jsiiProxy_NotificationHubAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NotificationHubAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

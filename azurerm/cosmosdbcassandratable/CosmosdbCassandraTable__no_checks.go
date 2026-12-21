@@ -7,6 +7,10 @@ package cosmosdbcassandratable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbCassandraTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbCassandraTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbCassandraTable) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_CosmosdbCassandraTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbCassandraTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

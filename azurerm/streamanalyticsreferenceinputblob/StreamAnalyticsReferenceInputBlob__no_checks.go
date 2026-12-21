@@ -7,6 +7,10 @@ package streamanalyticsreferenceinputblob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsReferenceInputBlob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsReferenceInputBlob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsReferenceInputBlob) validateGetStringMapAttrib
 }
 
 func (s *jsiiProxy_StreamAnalyticsReferenceInputBlob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsReferenceInputBlob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

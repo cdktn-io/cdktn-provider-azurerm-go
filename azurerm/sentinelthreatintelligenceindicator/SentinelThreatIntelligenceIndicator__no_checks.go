@@ -7,6 +7,10 @@ package sentinelthreatintelligenceindicator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelThreatIntelligenceIndicator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelThreatIntelligenceIndicator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelThreatIntelligenceIndicator) validateGetStringMapAttr
 }
 
 func (s *jsiiProxy_SentinelThreatIntelligenceIndicator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelThreatIntelligenceIndicator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

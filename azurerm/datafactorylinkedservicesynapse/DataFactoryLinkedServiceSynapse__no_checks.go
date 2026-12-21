@@ -7,6 +7,10 @@ package datafactorylinkedservicesynapse
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceSynapse) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceSynapse) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceSynapse) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceSynapse) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceSynapse) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

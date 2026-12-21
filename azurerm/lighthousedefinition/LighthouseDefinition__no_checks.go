@@ -7,6 +7,10 @@ package lighthousedefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LighthouseDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LighthouseDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LighthouseDefinition) validateGetStringMapAttributeParameters
 }
 
 func (l *jsiiProxy_LighthouseDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LighthouseDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

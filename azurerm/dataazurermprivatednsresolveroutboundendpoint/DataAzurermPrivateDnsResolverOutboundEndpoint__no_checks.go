@@ -7,6 +7,10 @@ package dataazurermprivatednsresolveroutboundendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermPrivateDnsResolverOutboundEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermPrivateDnsResolverOutboundEndpoint) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermPrivateDnsResolverOutboundEndpoint) validateGetStr
 }
 
 func (d *jsiiProxy_DataAzurermPrivateDnsResolverOutboundEndpoint) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermPrivateDnsResolverOutboundEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

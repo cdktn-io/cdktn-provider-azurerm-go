@@ -7,6 +7,10 @@ package streamanalyticsoutputservicebusqueue
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsOutputServicebusQueue) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsOutputServicebusQueue) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsOutputServicebusQueue) validateGetStringMapAtt
 }
 
 func (s *jsiiProxy_StreamAnalyticsOutputServicebusQueue) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsOutputServicebusQueue) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

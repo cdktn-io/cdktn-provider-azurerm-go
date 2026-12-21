@@ -7,6 +7,10 @@ package containerregistrytokenpassword
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerRegistryTokenPassword) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerRegistryTokenPassword) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerRegistryTokenPassword) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_ContainerRegistryTokenPassword) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerRegistryTokenPassword) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

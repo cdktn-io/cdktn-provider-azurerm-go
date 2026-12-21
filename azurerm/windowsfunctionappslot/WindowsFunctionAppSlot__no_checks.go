@@ -7,6 +7,10 @@ package windowsfunctionappslot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WindowsFunctionAppSlot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WindowsFunctionAppSlot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WindowsFunctionAppSlot) validateGetStringMapAttributeParamete
 }
 
 func (w *jsiiProxy_WindowsFunctionAppSlot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WindowsFunctionAppSlot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

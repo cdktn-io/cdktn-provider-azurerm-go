@@ -7,6 +7,10 @@ package sentineldataconnectormicrosoftcloudappsecurity
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorMicrosoftCloudAppSecurity) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorMicrosoftCloudAppSecurity) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorMicrosoftCloudAppSecurity) validateGetSt
 }
 
 func (s *jsiiProxy_SentinelDataConnectorMicrosoftCloudAppSecurity) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorMicrosoftCloudAppSecurity) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

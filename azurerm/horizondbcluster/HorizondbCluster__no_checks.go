@@ -7,6 +7,10 @@ package horizondbcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HorizondbCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HorizondbCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HorizondbCluster) validateGetStringMapAttributeParameters(ter
 }
 
 func (h *jsiiProxy_HorizondbCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HorizondbCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

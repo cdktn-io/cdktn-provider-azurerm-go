@@ -7,6 +7,10 @@ package routetable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RouteTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RouteTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RouteTable) validateGetStringMapAttributeParameters(terraform
 }
 
 func (r *jsiiProxy_RouteTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RouteTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

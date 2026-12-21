@@ -7,6 +7,10 @@ package privatednszone
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateDnsZone) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateDnsZone) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateDnsZone) validateGetStringMapAttributeParameters(terra
 }
 
 func (p *jsiiProxy_PrivateDnsZone) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateDnsZone) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

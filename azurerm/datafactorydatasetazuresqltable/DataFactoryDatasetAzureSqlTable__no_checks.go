@@ -7,6 +7,10 @@ package datafactorydatasetazuresqltable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryDatasetAzureSqlTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryDatasetAzureSqlTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryDatasetAzureSqlTable) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DataFactoryDatasetAzureSqlTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryDatasetAzureSqlTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

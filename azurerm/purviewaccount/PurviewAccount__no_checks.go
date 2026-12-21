@@ -7,6 +7,10 @@ package purviewaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PurviewAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PurviewAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PurviewAccount) validateGetStringMapAttributeParameters(terra
 }
 
 func (p *jsiiProxy_PurviewAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PurviewAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

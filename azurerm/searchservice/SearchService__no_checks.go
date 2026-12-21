@@ -7,6 +7,10 @@ package searchservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SearchService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SearchService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SearchService) validateGetStringMapAttributeParameters(terraf
 }
 
 func (s *jsiiProxy_SearchService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SearchService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

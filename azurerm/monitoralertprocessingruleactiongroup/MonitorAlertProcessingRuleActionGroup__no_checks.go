@@ -7,6 +7,10 @@ package monitoralertprocessingruleactiongroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorAlertProcessingRuleActionGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorAlertProcessingRuleActionGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorAlertProcessingRuleActionGroup) validateGetStringMapAt
 }
 
 func (m *jsiiProxy_MonitorAlertProcessingRuleActionGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorAlertProcessingRuleActionGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

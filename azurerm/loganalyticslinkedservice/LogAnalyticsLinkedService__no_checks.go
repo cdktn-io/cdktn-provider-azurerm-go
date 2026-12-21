@@ -7,6 +7,10 @@ package loganalyticslinkedservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsLinkedService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsLinkedService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsLinkedService) validateGetStringMapAttributeParam
 }
 
 func (l *jsiiProxy_LogAnalyticsLinkedService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsLinkedService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

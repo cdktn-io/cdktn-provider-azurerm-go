@@ -7,6 +7,10 @@ package datafactoryintegrationruntimeazuressis
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzureSsis) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzureSsis) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzureSsis) validateGetStringMapA
 }
 
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzureSsis) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzureSsis) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package netappvolume
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappVolume) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappVolume) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappVolume) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (n *jsiiProxy_NetappVolume) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappVolume) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

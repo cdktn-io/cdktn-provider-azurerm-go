@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.dataAzurermApiManagementApi.DataAzurermApiManagementApi",
 		reflect.TypeOf((*DataAzurermApiManagementApi)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "apiManagementName", GoGetter: "ApiManagementName"},
 			_jsii_.MemberProperty{JsiiProperty: "apiManagementNameInput", GoGetter: "ApiManagementNameInput"},
@@ -37,6 +38,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isCurrent", GoGetter: "IsCurrent"},
 			_jsii_.MemberProperty{JsiiProperty: "isOnline", GoGetter: "IsOnline"},

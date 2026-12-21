@@ -7,6 +7,10 @@ package dataazurermstreamanalyticsjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermStreamAnalyticsJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermStreamAnalyticsJob) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermStreamAnalyticsJob) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataAzurermStreamAnalyticsJob) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermStreamAnalyticsJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package lbprobe
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LbProbe) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LbProbe) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LbProbe) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (l *jsiiProxy_LbProbe) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LbProbe) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

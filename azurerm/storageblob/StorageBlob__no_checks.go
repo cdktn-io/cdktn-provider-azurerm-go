@@ -7,6 +7,10 @@ package storageblob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageBlob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageBlob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageBlob) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (s *jsiiProxy_StorageBlob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageBlob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

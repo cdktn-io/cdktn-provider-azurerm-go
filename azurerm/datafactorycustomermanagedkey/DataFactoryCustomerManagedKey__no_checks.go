@@ -7,6 +7,10 @@ package datafactorycustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryCustomerManagedKey) validateGetStringMapAttributeP
 }
 
 func (d *jsiiProxy_DataFactoryCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

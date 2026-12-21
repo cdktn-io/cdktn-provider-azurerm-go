@@ -7,6 +7,10 @@ package botchannelsms
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelSms) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelSms) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelSms) validateGetStringMapAttributeParameters(terraf
 }
 
 func (b *jsiiProxy_BotChannelSms) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelSms) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

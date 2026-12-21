@@ -7,6 +7,10 @@ package hdinsightkafkacluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HdinsightKafkaCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HdinsightKafkaCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HdinsightKafkaCluster) validateGetStringMapAttributeParameter
 }
 
 func (h *jsiiProxy_HdinsightKafkaCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HdinsightKafkaCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

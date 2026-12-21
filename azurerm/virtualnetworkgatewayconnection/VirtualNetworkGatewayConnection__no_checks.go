@@ -7,6 +7,10 @@ package virtualnetworkgatewayconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualNetworkGatewayConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualNetworkGatewayConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualNetworkGatewayConnection) validateGetStringMapAttribut
 }
 
 func (v *jsiiProxy_VirtualNetworkGatewayConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualNetworkGatewayConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

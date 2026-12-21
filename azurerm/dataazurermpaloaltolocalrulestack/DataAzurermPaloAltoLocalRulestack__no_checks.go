@@ -7,6 +7,10 @@ package dataazurermpaloaltolocalrulestack
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermPaloAltoLocalRulestack) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermPaloAltoLocalRulestack) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermPaloAltoLocalRulestack) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermPaloAltoLocalRulestack) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermPaloAltoLocalRulestack) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

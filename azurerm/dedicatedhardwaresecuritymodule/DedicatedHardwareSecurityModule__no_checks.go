@@ -7,6 +7,10 @@ package dedicatedhardwaresecuritymodule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DedicatedHardwareSecurityModule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DedicatedHardwareSecurityModule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DedicatedHardwareSecurityModule) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DedicatedHardwareSecurityModule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DedicatedHardwareSecurityModule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datafactorylinkedserviceazuresqldatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceAzureSqlDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceAzureSqlDatabase) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceAzureSqlDatabase) validateGetStringMa
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceAzureSqlDatabase) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceAzureSqlDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

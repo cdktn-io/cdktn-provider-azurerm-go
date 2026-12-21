@@ -7,6 +7,10 @@ package kubernetesfluxconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesFluxConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesFluxConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesFluxConfiguration) validateGetStringMapAttributePar
 }
 
 func (k *jsiiProxy_KubernetesFluxConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesFluxConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

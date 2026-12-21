@@ -7,6 +7,10 @@ package linuxvirtualmachine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LinuxVirtualMachine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LinuxVirtualMachine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LinuxVirtualMachine) validateGetStringMapAttributeParameters(
 }
 
 func (l *jsiiProxy_LinuxVirtualMachine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LinuxVirtualMachine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

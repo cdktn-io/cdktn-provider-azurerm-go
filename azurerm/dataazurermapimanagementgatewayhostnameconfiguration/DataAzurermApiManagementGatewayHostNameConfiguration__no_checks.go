@@ -7,6 +7,10 @@ package dataazurermapimanagementgatewayhostnameconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermApiManagementGatewayHostNameConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermApiManagementGatewayHostNameConfiguration) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermApiManagementGatewayHostNameConfiguration) validat
 }
 
 func (d *jsiiProxy_DataAzurermApiManagementGatewayHostNameConfiguration) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermApiManagementGatewayHostNameConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

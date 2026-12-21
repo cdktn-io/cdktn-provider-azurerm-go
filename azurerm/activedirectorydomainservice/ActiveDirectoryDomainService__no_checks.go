@@ -7,6 +7,10 @@ package activedirectorydomainservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ActiveDirectoryDomainService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActiveDirectoryDomainService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ActiveDirectoryDomainService) validateGetStringMapAttributePa
 }
 
 func (a *jsiiProxy_ActiveDirectoryDomainService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActiveDirectoryDomainService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

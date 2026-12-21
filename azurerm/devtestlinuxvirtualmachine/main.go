@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.devTestLinuxVirtualMachine.DevTestLinuxVirtualMachine",
 		reflect.TypeOf((*DevTestLinuxVirtualMachine)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "allowClaim", GoGetter: "AllowClaim"},
@@ -46,6 +47,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "inboundNatRule", GoGetter: "InboundNatRule"},
 			_jsii_.MemberProperty{JsiiProperty: "inboundNatRuleInput", GoGetter: "InboundNatRuleInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "labName", GoGetter: "LabName"},
 			_jsii_.MemberProperty{JsiiProperty: "labNameInput", GoGetter: "LabNameInput"},

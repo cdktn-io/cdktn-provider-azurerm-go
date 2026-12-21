@@ -7,6 +7,10 @@ package cosmosdbpostgresqlcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbPostgresqlCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbPostgresqlCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbPostgresqlCluster) validateGetStringMapAttributeParam
 }
 
 func (c *jsiiProxy_CosmosdbPostgresqlCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbPostgresqlCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

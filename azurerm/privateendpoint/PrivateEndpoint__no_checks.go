@@ -7,6 +7,10 @@ package privateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateEndpoint) validateGetStringMapAttributeParameters(terr
 }
 
 func (p *jsiiProxy_PrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

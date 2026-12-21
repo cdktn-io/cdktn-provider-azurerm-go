@@ -7,6 +7,10 @@ package dataazurermeventhubauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermEventhubAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermEventhubAuthorizationRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermEventhubAuthorizationRule) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermEventhubAuthorizationRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermEventhubAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

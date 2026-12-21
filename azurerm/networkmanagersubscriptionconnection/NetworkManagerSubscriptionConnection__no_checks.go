@@ -7,6 +7,10 @@ package networkmanagersubscriptionconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerSubscriptionConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerSubscriptionConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerSubscriptionConnection) validateGetStringMapAtt
 }
 
 func (n *jsiiProxy_NetworkManagerSubscriptionConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerSubscriptionConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

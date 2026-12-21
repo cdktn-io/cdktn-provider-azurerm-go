@@ -7,6 +7,10 @@ package trafficmanagerexternalendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TrafficManagerExternalEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TrafficManagerExternalEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TrafficManagerExternalEndpoint) validateGetStringMapAttribute
 }
 
 func (t *jsiiProxy_TrafficManagerExternalEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TrafficManagerExternalEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

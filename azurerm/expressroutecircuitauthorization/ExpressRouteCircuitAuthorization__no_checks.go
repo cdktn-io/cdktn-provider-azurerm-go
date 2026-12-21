@@ -7,6 +7,10 @@ package expressroutecircuitauthorization
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ExpressRouteCircuitAuthorization) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ExpressRouteCircuitAuthorization) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ExpressRouteCircuitAuthorization) validateGetStringMapAttribu
 }
 
 func (e *jsiiProxy_ExpressRouteCircuitAuthorization) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ExpressRouteCircuitAuthorization) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

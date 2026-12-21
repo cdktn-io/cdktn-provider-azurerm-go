@@ -7,6 +7,10 @@ package virtualdesktopscalingplan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualDesktopScalingPlan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualDesktopScalingPlan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualDesktopScalingPlan) validateGetStringMapAttributeParam
 }
 
 func (v *jsiiProxy_VirtualDesktopScalingPlan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualDesktopScalingPlan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

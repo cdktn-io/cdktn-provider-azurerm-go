@@ -7,6 +7,10 @@ package sharedimageversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SharedImageVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SharedImageVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SharedImageVersion) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_SharedImageVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SharedImageVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

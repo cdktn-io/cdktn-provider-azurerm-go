@@ -7,6 +7,10 @@ package dataazurermmonitordatacollectionrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermMonitorDataCollectionRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermMonitorDataCollectionRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermMonitorDataCollectionRule) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermMonitorDataCollectionRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermMonitorDataCollectionRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

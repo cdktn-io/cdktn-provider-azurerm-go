@@ -7,6 +7,10 @@ package eventhubnamespaceschemagroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventhubNamespaceSchemaGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventhubNamespaceSchemaGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventhubNamespaceSchemaGroup) validateGetStringMapAttributePa
 }
 
 func (e *jsiiProxy_EventhubNamespaceSchemaGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventhubNamespaceSchemaGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

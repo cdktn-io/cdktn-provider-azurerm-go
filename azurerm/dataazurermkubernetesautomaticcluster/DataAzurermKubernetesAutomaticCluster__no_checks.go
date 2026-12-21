@@ -7,6 +7,10 @@ package dataazurermkubernetesautomaticcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermKubernetesAutomaticCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermKubernetesAutomaticCluster) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermKubernetesAutomaticCluster) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataAzurermKubernetesAutomaticCluster) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermKubernetesAutomaticCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

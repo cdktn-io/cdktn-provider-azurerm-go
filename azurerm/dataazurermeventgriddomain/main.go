@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.dataAzurermEventgridDomain.DataAzurermEventgridDomain",
 		reflect.TypeOf((*DataAzurermEventgridDomain)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
 			_jsii_.MemberProperty{JsiiProperty: "constructNodeMetadata", GoGetter: "ConstructNodeMetadata"},
@@ -39,6 +40,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "inputMappingDefaultValues", GoGetter: "InputMappingDefaultValues"},
 			_jsii_.MemberProperty{JsiiProperty: "inputMappingFields", GoGetter: "InputMappingFields"},
 			_jsii_.MemberProperty{JsiiProperty: "inputSchema", GoGetter: "InputSchema"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "location", GoGetter: "Location"},

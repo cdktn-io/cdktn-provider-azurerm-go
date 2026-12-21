@@ -7,6 +7,10 @@ package storageblobinventorypolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageBlobInventoryPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageBlobInventoryPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageBlobInventoryPolicy) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_StorageBlobInventoryPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageBlobInventoryPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

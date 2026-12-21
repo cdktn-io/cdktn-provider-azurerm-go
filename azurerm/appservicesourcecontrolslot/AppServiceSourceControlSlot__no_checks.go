@@ -7,6 +7,10 @@ package appservicesourcecontrolslot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppServiceSourceControlSlot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppServiceSourceControlSlot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppServiceSourceControlSlot) validateGetStringMapAttributePar
 }
 
 func (a *jsiiProxy_AppServiceSourceControlSlot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppServiceSourceControlSlot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

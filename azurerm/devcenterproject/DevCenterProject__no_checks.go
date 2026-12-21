@@ -7,6 +7,10 @@ package devcenterproject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevCenterProject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevCenterProject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevCenterProject) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DevCenterProject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevCenterProject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

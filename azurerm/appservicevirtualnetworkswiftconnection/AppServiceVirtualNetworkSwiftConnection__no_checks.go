@@ -7,6 +7,10 @@ package appservicevirtualnetworkswiftconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppServiceVirtualNetworkSwiftConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppServiceVirtualNetworkSwiftConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppServiceVirtualNetworkSwiftConnection) validateGetStringMap
 }
 
 func (a *jsiiProxy_AppServiceVirtualNetworkSwiftConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppServiceVirtualNetworkSwiftConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

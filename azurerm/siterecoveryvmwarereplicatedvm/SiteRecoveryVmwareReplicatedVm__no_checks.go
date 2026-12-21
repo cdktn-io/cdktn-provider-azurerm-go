@@ -7,6 +7,10 @@ package siterecoveryvmwarereplicatedvm
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SiteRecoveryVmwareReplicatedVm) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SiteRecoveryVmwareReplicatedVm) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SiteRecoveryVmwareReplicatedVm) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SiteRecoveryVmwareReplicatedVm) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SiteRecoveryVmwareReplicatedVm) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

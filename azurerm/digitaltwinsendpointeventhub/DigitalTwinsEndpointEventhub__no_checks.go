@@ -7,6 +7,10 @@ package digitaltwinsendpointeventhub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DigitalTwinsEndpointEventhub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DigitalTwinsEndpointEventhub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DigitalTwinsEndpointEventhub) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DigitalTwinsEndpointEventhub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DigitalTwinsEndpointEventhub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

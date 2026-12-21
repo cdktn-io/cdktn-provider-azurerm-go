@@ -7,6 +7,10 @@ package dataazurermlbrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermLbRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermLbRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermLbRule) validateGetStringAttributeParameters(terra
 }
 
 func (d *jsiiProxy_DataAzurermLbRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermLbRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

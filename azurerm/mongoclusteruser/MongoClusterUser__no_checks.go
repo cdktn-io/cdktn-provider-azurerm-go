@@ -7,6 +7,10 @@ package mongoclusteruser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MongoClusterUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MongoClusterUser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MongoClusterUser) validateGetStringMapAttributeParameters(ter
 }
 
 func (m *jsiiProxy_MongoClusterUser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MongoClusterUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

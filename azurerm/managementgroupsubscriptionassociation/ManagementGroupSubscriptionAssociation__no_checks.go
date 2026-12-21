@@ -7,6 +7,10 @@ package managementgroupsubscriptionassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagementGroupSubscriptionAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagementGroupSubscriptionAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagementGroupSubscriptionAssociation) validateGetStringMapA
 }
 
 func (m *jsiiProxy_ManagementGroupSubscriptionAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagementGroupSubscriptionAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

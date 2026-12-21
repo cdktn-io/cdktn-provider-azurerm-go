@@ -7,6 +7,10 @@ package webpubsubcustomdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebPubsubCustomDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebPubsubCustomDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebPubsubCustomDomain) validateGetStringMapAttributeParameter
 }
 
 func (w *jsiiProxy_WebPubsubCustomDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebPubsubCustomDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

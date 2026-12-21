@@ -7,6 +7,10 @@ package cdnfrontdoorcustomdomainassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CdnFrontdoorCustomDomainAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CdnFrontdoorCustomDomainAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CdnFrontdoorCustomDomainAssociation) validateGetStringMapAttr
 }
 
 func (c *jsiiProxy_CdnFrontdoorCustomDomainAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CdnFrontdoorCustomDomainAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

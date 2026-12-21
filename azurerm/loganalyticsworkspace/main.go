@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.logAnalyticsWorkspace.LogAnalyticsWorkspace",
 		reflect.TypeOf((*LogAnalyticsWorkspace)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "allowResourceOnlyPermissions", GoGetter: "AllowResourceOnlyPermissions"},
@@ -49,6 +50,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "immediateDataPurgeOn30DaysEnabled", GoGetter: "ImmediateDataPurgeOn30DaysEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "immediateDataPurgeOn30DaysEnabledInput", GoGetter: "ImmediateDataPurgeOn30DaysEnabledInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "internetIngestionAccessType", GoGetter: "InternetIngestionAccessType"},
 			_jsii_.MemberProperty{JsiiProperty: "internetIngestionAccessTypeInput", GoGetter: "InternetIngestionAccessTypeInput"},
 			_jsii_.MemberProperty{JsiiProperty: "internetQueryAccessType", GoGetter: "InternetQueryAccessType"},

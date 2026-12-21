@@ -7,6 +7,10 @@ package cosmosdbsqlroledefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbSqlRoleDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbSqlRoleDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbSqlRoleDefinition) validateGetStringMapAttributeParam
 }
 
 func (c *jsiiProxy_CosmosdbSqlRoleDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbSqlRoleDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package horizondbfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HorizondbFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HorizondbFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HorizondbFirewallRule) validateGetStringMapAttributeParameter
 }
 
 func (h *jsiiProxy_HorizondbFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HorizondbFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

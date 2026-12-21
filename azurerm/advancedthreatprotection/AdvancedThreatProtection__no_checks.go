@@ -7,6 +7,10 @@ package advancedthreatprotection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AdvancedThreatProtection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AdvancedThreatProtection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AdvancedThreatProtection) validateGetStringMapAttributeParame
 }
 
 func (a *jsiiProxy_AdvancedThreatProtection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AdvancedThreatProtection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

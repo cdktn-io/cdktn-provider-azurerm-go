@@ -7,6 +7,10 @@ package datafactorylinkedservicekusto
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceKusto) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceKusto) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceKusto) validateGetStringMapAttributeP
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceKusto) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceKusto) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

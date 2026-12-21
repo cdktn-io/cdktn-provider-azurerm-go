@@ -7,6 +7,10 @@ package backupprotectedfileshare
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BackupProtectedFileShare) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BackupProtectedFileShare) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BackupProtectedFileShare) validateGetStringMapAttributeParame
 }
 
 func (b *jsiiProxy_BackupProtectedFileShare) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BackupProtectedFileShare) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

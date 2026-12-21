@@ -7,6 +7,10 @@ package maintenanceassignmentvirtualmachine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MaintenanceAssignmentVirtualMachine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MaintenanceAssignmentVirtualMachine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MaintenanceAssignmentVirtualMachine) validateGetStringMapAttr
 }
 
 func (m *jsiiProxy_MaintenanceAssignmentVirtualMachine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MaintenanceAssignmentVirtualMachine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package apiconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiConnection) validateGetStringMapAttributeParameters(terraf
 }
 
 func (a *jsiiProxy_ApiConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

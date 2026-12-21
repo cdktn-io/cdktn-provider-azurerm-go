@@ -7,6 +7,10 @@ package apimanagementproducttag
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementProductTag) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementProductTag) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementProductTag) validateGetStringMapAttributeParamet
 }
 
 func (a *jsiiProxy_ApiManagementProductTag) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementProductTag) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

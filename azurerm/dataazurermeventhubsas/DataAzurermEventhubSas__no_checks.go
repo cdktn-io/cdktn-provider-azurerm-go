@@ -7,6 +7,10 @@ package dataazurermeventhubsas
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermEventhubSas) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermEventhubSas) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermEventhubSas) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataAzurermEventhubSas) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermEventhubSas) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package managedapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedApplication) validateGetStringMapAttributeParameters(t
 }
 
 func (m *jsiiProxy_ManagedApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

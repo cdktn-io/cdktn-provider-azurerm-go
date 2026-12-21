@@ -7,6 +7,10 @@ package cdnendpointcustomdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CdnEndpointCustomDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CdnEndpointCustomDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CdnEndpointCustomDomain) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_CdnEndpointCustomDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CdnEndpointCustomDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datafactoryflowletdataflow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryFlowletDataFlow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryFlowletDataFlow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryFlowletDataFlow) validateGetStringMapAttributePara
 }
 
 func (d *jsiiProxy_DataFactoryFlowletDataFlow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryFlowletDataFlow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

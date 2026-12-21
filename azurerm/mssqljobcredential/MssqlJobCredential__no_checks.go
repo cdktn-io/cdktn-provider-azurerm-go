@@ -7,6 +7,10 @@ package mssqljobcredential
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlJobCredential) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlJobCredential) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlJobCredential) validateGetStringMapAttributeParameters(t
 }
 
 func (m *jsiiProxy_MssqlJobCredential) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlJobCredential) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

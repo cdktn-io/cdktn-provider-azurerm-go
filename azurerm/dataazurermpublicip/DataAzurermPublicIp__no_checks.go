@@ -7,6 +7,10 @@ package dataazurermpublicip
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermPublicIp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermPublicIp) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermPublicIp) validateGetStringAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DataAzurermPublicIp) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermPublicIp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

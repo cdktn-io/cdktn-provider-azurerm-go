@@ -7,6 +7,10 @@ package virtualmachineautomanageconfigurationassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineAutomanageConfigurationAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineAutomanageConfigurationAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineAutomanageConfigurationAssignment) validateGetS
 }
 
 func (v *jsiiProxy_VirtualMachineAutomanageConfigurationAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineAutomanageConfigurationAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package databasemigrationproject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabaseMigrationProject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabaseMigrationProject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabaseMigrationProject) validateGetStringMapAttributeParame
 }
 
 func (d *jsiiProxy_DatabaseMigrationProject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabaseMigrationProject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

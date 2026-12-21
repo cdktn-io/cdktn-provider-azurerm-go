@@ -7,6 +7,10 @@ package loganalyticsquerypack
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsQueryPack) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsQueryPack) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsQueryPack) validateGetStringMapAttributeParameter
 }
 
 func (l *jsiiProxy_LogAnalyticsQueryPack) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsQueryPack) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

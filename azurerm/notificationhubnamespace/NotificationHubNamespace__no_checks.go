@@ -7,6 +7,10 @@ package notificationhubnamespace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NotificationHubNamespace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NotificationHubNamespace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NotificationHubNamespace) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NotificationHubNamespace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NotificationHubNamespace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

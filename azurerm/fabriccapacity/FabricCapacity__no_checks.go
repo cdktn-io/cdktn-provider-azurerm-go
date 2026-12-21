@@ -7,6 +7,10 @@ package fabriccapacity
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FabricCapacity) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FabricCapacity) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FabricCapacity) validateGetStringMapAttributeParameters(terra
 }
 
 func (f *jsiiProxy_FabricCapacity) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FabricCapacity) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

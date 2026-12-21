@@ -7,6 +7,10 @@ package kubernetesclusterdeploymentsafeguard
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesClusterDeploymentSafeguard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesClusterDeploymentSafeguard) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesClusterDeploymentSafeguard) validateGetStringMapAtt
 }
 
 func (k *jsiiProxy_KubernetesClusterDeploymentSafeguard) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesClusterDeploymentSafeguard) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

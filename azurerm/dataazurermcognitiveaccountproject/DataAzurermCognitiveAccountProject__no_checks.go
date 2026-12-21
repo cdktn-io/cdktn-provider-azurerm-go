@@ -7,6 +7,10 @@ package dataazurermcognitiveaccountproject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermCognitiveAccountProject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermCognitiveAccountProject) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermCognitiveAccountProject) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataAzurermCognitiveAccountProject) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermCognitiveAccountProject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package synapseworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseWorkspace) validateGetStringMapAttributeParameters(ter
 }
 
 func (s *jsiiProxy_SynapseWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

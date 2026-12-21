@@ -7,6 +7,10 @@ package virtualdesktophostpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualDesktopHostPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualDesktopHostPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualDesktopHostPool) validateGetStringMapAttributeParamete
 }
 
 func (v *jsiiProxy_VirtualDesktopHostPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualDesktopHostPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

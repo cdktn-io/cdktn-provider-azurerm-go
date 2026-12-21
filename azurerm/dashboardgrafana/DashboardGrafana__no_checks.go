@@ -7,6 +7,10 @@ package dashboardgrafana
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DashboardGrafana) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardGrafana) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DashboardGrafana) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DashboardGrafana) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardGrafana) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

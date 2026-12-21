@@ -7,6 +7,10 @@ package customprovider
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CustomProvider) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CustomProvider) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CustomProvider) validateGetStringMapAttributeParameters(terra
 }
 
 func (c *jsiiProxy_CustomProvider) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CustomProvider) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

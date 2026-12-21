@@ -7,6 +7,10 @@ package springcloudbuildpackbinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudBuildPackBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudBuildPackBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudBuildPackBinding) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SpringCloudBuildPackBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudBuildPackBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package eventhubcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventhubCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventhubCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventhubCluster) validateGetStringMapAttributeParameters(terr
 }
 
 func (e *jsiiProxy_EventhubCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventhubCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

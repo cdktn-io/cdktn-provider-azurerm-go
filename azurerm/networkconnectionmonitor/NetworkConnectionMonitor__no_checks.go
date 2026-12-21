@@ -7,6 +7,10 @@ package networkconnectionmonitor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectionMonitor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectionMonitor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectionMonitor) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NetworkConnectionMonitor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectionMonitor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

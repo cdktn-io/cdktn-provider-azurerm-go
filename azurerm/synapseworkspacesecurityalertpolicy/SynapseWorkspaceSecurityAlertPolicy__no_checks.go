@@ -7,6 +7,10 @@ package synapseworkspacesecurityalertpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseWorkspaceSecurityAlertPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseWorkspaceSecurityAlertPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseWorkspaceSecurityAlertPolicy) validateGetStringMapAttr
 }
 
 func (s *jsiiProxy_SynapseWorkspaceSecurityAlertPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseWorkspaceSecurityAlertPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

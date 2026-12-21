@@ -7,6 +7,10 @@ package dataazurermnetworkmanageripampool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNetworkManagerIpamPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNetworkManagerIpamPool) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNetworkManagerIpamPool) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermNetworkManagerIpamPool) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNetworkManagerIpamPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package logicappintegrationaccountbatchconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppIntegrationAccountBatchConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppIntegrationAccountBatchConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppIntegrationAccountBatchConfiguration) validateGetStri
 }
 
 func (l *jsiiProxy_LogicAppIntegrationAccountBatchConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppIntegrationAccountBatchConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

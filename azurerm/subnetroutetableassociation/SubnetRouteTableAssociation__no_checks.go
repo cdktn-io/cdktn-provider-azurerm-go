@@ -7,6 +7,10 @@ package subnetroutetableassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SubnetRouteTableAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SubnetRouteTableAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SubnetRouteTableAssociation) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SubnetRouteTableAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SubnetRouteTableAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

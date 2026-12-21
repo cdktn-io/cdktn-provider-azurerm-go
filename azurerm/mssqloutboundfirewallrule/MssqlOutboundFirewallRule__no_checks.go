@@ -7,6 +7,10 @@ package mssqloutboundfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlOutboundFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlOutboundFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlOutboundFirewallRule) validateGetStringMapAttributeParam
 }
 
 func (m *jsiiProxy_MssqlOutboundFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlOutboundFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package paloaltonextgenerationfirewallvirtualhublocalrulestack
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualHubLocalRulestack) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualHubLocalRulestack) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualHubLocalRulestack) valid
 }
 
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualHubLocalRulestack) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualHubLocalRulestack) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

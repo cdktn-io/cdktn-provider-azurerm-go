@@ -7,6 +7,10 @@ package securitycentersubscriptionpricing
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityCenterSubscriptionPricing) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityCenterSubscriptionPricing) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityCenterSubscriptionPricing) validateGetStringMapAttrib
 }
 
 func (s *jsiiProxy_SecurityCenterSubscriptionPricing) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityCenterSubscriptionPricing) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

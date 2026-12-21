@@ -7,6 +7,10 @@ package dedicatedhostgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DedicatedHostGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DedicatedHostGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DedicatedHostGroup) validateGetStringMapAttributeParameters(t
 }
 
 func (d *jsiiProxy_DedicatedHostGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DedicatedHostGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

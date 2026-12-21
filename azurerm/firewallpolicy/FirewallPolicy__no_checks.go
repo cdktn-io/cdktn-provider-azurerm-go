@@ -7,6 +7,10 @@ package firewallpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirewallPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirewallPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirewallPolicy) validateGetStringMapAttributeParameters(terra
 }
 
 func (f *jsiiProxy_FirewallPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirewallPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

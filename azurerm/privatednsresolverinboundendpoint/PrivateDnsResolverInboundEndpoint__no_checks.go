@@ -7,6 +7,10 @@ package privatednsresolverinboundendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateDnsResolverInboundEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateDnsResolverInboundEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateDnsResolverInboundEndpoint) validateGetStringMapAttrib
 }
 
 func (p *jsiiProxy_PrivateDnsResolverInboundEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateDnsResolverInboundEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

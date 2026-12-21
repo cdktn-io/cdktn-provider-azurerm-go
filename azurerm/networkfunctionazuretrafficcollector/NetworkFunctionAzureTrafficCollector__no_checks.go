@@ -7,6 +7,10 @@ package networkfunctionazuretrafficcollector
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkFunctionAzureTrafficCollector) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkFunctionAzureTrafficCollector) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkFunctionAzureTrafficCollector) validateGetStringMapAtt
 }
 
 func (n *jsiiProxy_NetworkFunctionAzureTrafficCollector) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkFunctionAzureTrafficCollector) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

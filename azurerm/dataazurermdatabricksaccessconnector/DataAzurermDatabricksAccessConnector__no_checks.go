@@ -7,6 +7,10 @@ package dataazurermdatabricksaccessconnector
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDatabricksAccessConnector) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDatabricksAccessConnector) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDatabricksAccessConnector) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermDatabricksAccessConnector) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDatabricksAccessConnector) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

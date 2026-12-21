@@ -7,6 +7,10 @@ package manageddisk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedDisk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedDisk) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedDisk) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (m *jsiiProxy_ManagedDisk) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedDisk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -65,6 +65,9 @@ type EphemeralAzurermKeyVaultSecret interface {
 	Version() *string
 	SetVersion(val *string)
 	VersionInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -555,6 +558,17 @@ func EphemeralAzurermKeyVaultSecret_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (e *jsiiProxy_EphemeralAzurermKeyVaultSecret) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := e.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		e,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (e *jsiiProxy_EphemeralAzurermKeyVaultSecret) AddOverride(path *string, value interface{}) {

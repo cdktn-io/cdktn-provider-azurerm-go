@@ -7,6 +7,10 @@ package mssqlmanagedinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlManagedInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlManagedInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlManagedInstance) validateGetStringMapAttributeParameters
 }
 
 func (m *jsiiProxy_MssqlManagedInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlManagedInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

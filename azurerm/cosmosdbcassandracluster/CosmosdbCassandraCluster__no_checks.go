@@ -7,6 +7,10 @@ package cosmosdbcassandracluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbCassandraCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbCassandraCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbCassandraCluster) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_CosmosdbCassandraCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbCassandraCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

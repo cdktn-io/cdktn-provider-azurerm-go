@@ -7,6 +7,10 @@ package cognitiveaccountproject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CognitiveAccountProject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CognitiveAccountProject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CognitiveAccountProject) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_CognitiveAccountProject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CognitiveAccountProject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

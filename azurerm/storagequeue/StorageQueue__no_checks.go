@@ -7,6 +7,10 @@ package storagequeue
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageQueue) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageQueue) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageQueue) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (s *jsiiProxy_StorageQueue) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageQueue) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

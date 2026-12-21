@@ -7,6 +7,10 @@ package servicebusnamespaceauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicebusNamespaceAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicebusNamespaceAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicebusNamespaceAuthorizationRule) validateGetStringMapAtt
 }
 
 func (s *jsiiProxy_ServicebusNamespaceAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicebusNamespaceAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

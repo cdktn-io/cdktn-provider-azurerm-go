@@ -7,6 +7,10 @@ package networkwatcher
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkWatcher) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkWatcher) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkWatcher) validateGetStringMapAttributeParameters(terra
 }
 
 func (n *jsiiProxy_NetworkWatcher) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkWatcher) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package springcloudjavadeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudJavaDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudJavaDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudJavaDeployment) validateGetStringMapAttributeParam
 }
 
 func (s *jsiiProxy_SpringCloudJavaDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudJavaDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

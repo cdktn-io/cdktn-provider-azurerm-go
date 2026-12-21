@@ -7,6 +7,10 @@ package cosmosdbpostgresqlrole
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbPostgresqlRole) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbPostgresqlRole) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbPostgresqlRole) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_CosmosdbPostgresqlRole) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbPostgresqlRole) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

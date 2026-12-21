@@ -7,6 +7,10 @@ package datafactorylinkedservicesqlserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) validateGetStringMapAttrib
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

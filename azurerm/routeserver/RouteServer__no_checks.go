@@ -7,6 +7,10 @@ package routeserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RouteServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RouteServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RouteServer) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (r *jsiiProxy_RouteServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RouteServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

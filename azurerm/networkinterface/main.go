@@ -16,6 +16,7 @@ func init() {
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "acceleratedNetworkingEnabled", GoGetter: "AcceleratedNetworkingEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "acceleratedNetworkingEnabledInput", GoGetter: "AcceleratedNetworkingEnabledInput"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "appliedDnsServers", GoGetter: "AppliedDnsServers"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "internalDnsNameLabel", GoGetter: "InternalDnsNameLabel"},
 			_jsii_.MemberProperty{JsiiProperty: "internalDnsNameLabelInput", GoGetter: "InternalDnsNameLabelInput"},
 			_jsii_.MemberProperty{JsiiProperty: "internalDomainNameSuffix", GoGetter: "InternalDomainNameSuffix"},

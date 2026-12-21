@@ -7,6 +7,10 @@ package networkinterfacenatruleassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkInterfaceNatRuleAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkInterfaceNatRuleAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkInterfaceNatRuleAssociation) validateGetStringMapAttri
 }
 
 func (n *jsiiProxy_NetworkInterfaceNatRuleAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkInterfaceNatRuleAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

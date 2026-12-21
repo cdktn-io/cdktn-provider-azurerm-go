@@ -7,6 +7,10 @@ package newrelicmonitor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NewRelicMonitor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NewRelicMonitor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NewRelicMonitor) validateGetStringMapAttributeParameters(terr
 }
 
 func (n *jsiiProxy_NewRelicMonitor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NewRelicMonitor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

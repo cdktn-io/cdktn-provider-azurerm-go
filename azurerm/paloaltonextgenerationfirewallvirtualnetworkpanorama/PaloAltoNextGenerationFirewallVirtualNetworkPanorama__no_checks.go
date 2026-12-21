@@ -7,6 +7,10 @@ package paloaltonextgenerationfirewallvirtualnetworkpanorama
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkPanorama) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkPanorama) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkPanorama) validat
 }
 
 func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkPanorama) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoNextGenerationFirewallVirtualNetworkPanorama) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

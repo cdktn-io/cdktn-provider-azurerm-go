@@ -7,6 +7,10 @@ package automationsourcecontrol
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationSourceControl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationSourceControl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationSourceControl) validateGetStringMapAttributeParamet
 }
 
 func (a *jsiiProxy_AutomationSourceControl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationSourceControl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

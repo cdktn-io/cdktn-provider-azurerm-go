@@ -7,6 +7,10 @@ package kustoeventhubdataconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoEventhubDataConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoEventhubDataConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoEventhubDataConnection) validateGetStringMapAttributePar
 }
 
 func (k *jsiiProxy_KustoEventhubDataConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoEventhubDataConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

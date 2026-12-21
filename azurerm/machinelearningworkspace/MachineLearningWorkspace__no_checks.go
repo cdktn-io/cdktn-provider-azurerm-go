@@ -7,6 +7,10 @@ package machinelearningworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningWorkspace) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MachineLearningWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

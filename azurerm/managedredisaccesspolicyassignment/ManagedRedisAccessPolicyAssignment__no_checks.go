@@ -7,6 +7,10 @@ package managedredisaccesspolicyassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedRedisAccessPolicyAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedRedisAccessPolicyAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedRedisAccessPolicyAssignment) validateGetStringMapAttri
 }
 
 func (m *jsiiProxy_ManagedRedisAccessPolicyAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedRedisAccessPolicyAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

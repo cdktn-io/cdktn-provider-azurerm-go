@@ -7,6 +7,10 @@ package dataazurermeventgridpartnerregistration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermEventgridPartnerRegistration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermEventgridPartnerRegistration) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermEventgridPartnerRegistration) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataAzurermEventgridPartnerRegistration) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermEventgridPartnerRegistration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

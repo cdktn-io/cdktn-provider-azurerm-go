@@ -7,6 +7,10 @@ package dataazurermadvisorrecommendations
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermAdvisorRecommendations) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermAdvisorRecommendations) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermAdvisorRecommendations) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermAdvisorRecommendations) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermAdvisorRecommendations) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package managementgrouppolicyremediation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagementGroupPolicyRemediation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagementGroupPolicyRemediation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagementGroupPolicyRemediation) validateGetStringMapAttribu
 }
 
 func (m *jsiiProxy_ManagementGroupPolicyRemediation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagementGroupPolicyRemediation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

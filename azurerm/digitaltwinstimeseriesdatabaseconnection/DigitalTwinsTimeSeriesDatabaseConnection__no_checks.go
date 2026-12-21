@@ -7,6 +7,10 @@ package digitaltwinstimeseriesdatabaseconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DigitalTwinsTimeSeriesDatabaseConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DigitalTwinsTimeSeriesDatabaseConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DigitalTwinsTimeSeriesDatabaseConnection) validateGetStringMa
 }
 
 func (d *jsiiProxy_DigitalTwinsTimeSeriesDatabaseConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DigitalTwinsTimeSeriesDatabaseConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

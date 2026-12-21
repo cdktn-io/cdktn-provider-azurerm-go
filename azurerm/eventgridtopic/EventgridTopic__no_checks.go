@@ -7,6 +7,10 @@ package eventgridtopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventgridTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventgridTopic) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventgridTopic) validateGetStringMapAttributeParameters(terra
 }
 
 func (e *jsiiProxy_EventgridTopic) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventgridTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

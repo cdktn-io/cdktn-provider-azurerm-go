@@ -7,6 +7,10 @@ package iothubendpointcosmosdbaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubEndpointCosmosdbAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubEndpointCosmosdbAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubEndpointCosmosdbAccount) validateGetStringMapAttributeP
 }
 
 func (i *jsiiProxy_IothubEndpointCosmosdbAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubEndpointCosmosdbAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

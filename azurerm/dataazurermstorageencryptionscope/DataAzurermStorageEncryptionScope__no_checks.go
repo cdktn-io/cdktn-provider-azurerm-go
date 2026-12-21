@@ -7,6 +7,10 @@ package dataazurermstorageencryptionscope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermStorageEncryptionScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermStorageEncryptionScope) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermStorageEncryptionScope) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermStorageEncryptionScope) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermStorageEncryptionScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

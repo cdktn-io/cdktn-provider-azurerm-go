@@ -7,6 +7,10 @@ package cosmosdbgremlindatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbGremlinDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbGremlinDatabase) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbGremlinDatabase) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_CosmosdbGremlinDatabase) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbGremlinDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

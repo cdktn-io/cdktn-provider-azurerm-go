@@ -7,6 +7,10 @@ package apimanagementcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementCertificateA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementCertificateA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementCertificateA) validateGetStringMapAttributeParam
 }
 
 func (a *jsiiProxy_ApiManagementCertificateA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementCertificateA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

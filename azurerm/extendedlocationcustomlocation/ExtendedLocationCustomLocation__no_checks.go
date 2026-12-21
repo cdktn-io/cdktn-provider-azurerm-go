@@ -7,6 +7,10 @@ package extendedlocationcustomlocation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ExtendedLocationCustomLocation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ExtendedLocationCustomLocation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ExtendedLocationCustomLocation) validateGetStringMapAttribute
 }
 
 func (e *jsiiProxy_ExtendedLocationCustomLocation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ExtendedLocationCustomLocation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

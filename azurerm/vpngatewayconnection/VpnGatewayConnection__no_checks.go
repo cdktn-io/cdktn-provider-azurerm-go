@@ -7,6 +7,10 @@ package vpngatewayconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VpnGatewayConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VpnGatewayConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VpnGatewayConnection) validateGetStringMapAttributeParameters
 }
 
 func (v *jsiiProxy_VpnGatewayConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VpnGatewayConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

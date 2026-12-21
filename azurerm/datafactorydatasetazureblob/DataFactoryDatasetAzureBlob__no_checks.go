@@ -7,6 +7,10 @@ package datafactorydatasetazureblob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryDatasetAzureBlob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryDatasetAzureBlob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryDatasetAzureBlob) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DataFactoryDatasetAzureBlob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryDatasetAzureBlob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -80,6 +80,9 @@ type DataAzurermServicebusQueue interface {
 	TerraformResourceType() *string
 	Timeouts() DataAzurermServicebusQueueTimeoutsOutputReference
 	TimeoutsInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -100,6 +103,9 @@ type DataAzurermServicebusQueue interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -744,6 +750,17 @@ func DataAzurermServicebusQueue_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataAzurermServicebusQueue) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataAzurermServicebusQueue) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -893,6 +910,22 @@ func (d *jsiiProxy_DataAzurermServicebusQueue) GetStringMapAttribute(terraformAt
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataAzurermServicebusQueue) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

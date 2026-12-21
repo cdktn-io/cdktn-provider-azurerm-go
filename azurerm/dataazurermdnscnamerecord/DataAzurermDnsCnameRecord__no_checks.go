@@ -7,6 +7,10 @@ package dataazurermdnscnamerecord
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDnsCnameRecord) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDnsCnameRecord) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDnsCnameRecord) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataAzurermDnsCnameRecord) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDnsCnameRecord) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

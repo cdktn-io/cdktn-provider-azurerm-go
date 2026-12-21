@@ -7,6 +7,10 @@ package netappvolumegrouporacle
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappVolumeGroupOracle) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappVolumeGroupOracle) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappVolumeGroupOracle) validateGetStringMapAttributeParamet
 }
 
 func (n *jsiiProxy_NetappVolumeGroupOracle) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappVolumeGroupOracle) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

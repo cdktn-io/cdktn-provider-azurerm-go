@@ -7,6 +7,10 @@ package dataprotectionbackuppolicymysqlflexibleserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupPolicyMysqlFlexibleServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupPolicyMysqlFlexibleServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupPolicyMysqlFlexibleServer) validateGetStr
 }
 
 func (d *jsiiProxy_DataProtectionBackupPolicyMysqlFlexibleServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupPolicyMysqlFlexibleServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

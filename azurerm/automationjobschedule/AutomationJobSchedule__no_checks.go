@@ -7,6 +7,10 @@ package automationjobschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationJobSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationJobSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationJobSchedule) validateGetStringMapAttributeParameter
 }
 
 func (a *jsiiProxy_AutomationJobSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationJobSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package postgresqlflexibleserverconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresqlFlexibleServerConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresqlFlexibleServerConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresqlFlexibleServerConfiguration) validateGetStringMapAt
 }
 
 func (p *jsiiProxy_PostgresqlFlexibleServerConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresqlFlexibleServerConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

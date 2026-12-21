@@ -7,6 +7,10 @@ package virtualhubconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualHubConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualHubConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualHubConnection) validateGetStringMapAttributeParameters
 }
 
 func (v *jsiiProxy_VirtualHubConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualHubConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

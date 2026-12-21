@@ -7,6 +7,10 @@ package keyvaultmanagedhardwaresecuritymodulekeyrotationpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleKeyRotationPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleKeyRotationPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleKeyRotationPolicy) valid
 }
 
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleKeyRotationPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleKeyRotationPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataazurermsynapseworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermSynapseWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermSynapseWorkspace) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermSynapseWorkspace) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataAzurermSynapseWorkspace) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermSynapseWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

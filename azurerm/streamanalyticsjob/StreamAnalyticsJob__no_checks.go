@@ -7,6 +7,10 @@ package streamanalyticsjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsJob) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_StreamAnalyticsJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

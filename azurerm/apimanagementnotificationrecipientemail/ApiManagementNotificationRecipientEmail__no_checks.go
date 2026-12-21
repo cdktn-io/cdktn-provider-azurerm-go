@@ -7,6 +7,10 @@ package apimanagementnotificationrecipientemail
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementNotificationRecipientEmail) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementNotificationRecipientEmail) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementNotificationRecipientEmail) validateGetStringMap
 }
 
 func (a *jsiiProxy_ApiManagementNotificationRecipientEmail) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementNotificationRecipientEmail) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

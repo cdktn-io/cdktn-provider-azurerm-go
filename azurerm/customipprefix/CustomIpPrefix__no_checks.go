@@ -7,6 +7,10 @@ package customipprefix
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CustomIpPrefix) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CustomIpPrefix) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CustomIpPrefix) validateGetStringMapAttributeParameters(terra
 }
 
 func (c *jsiiProxy_CustomIpPrefix) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CustomIpPrefix) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

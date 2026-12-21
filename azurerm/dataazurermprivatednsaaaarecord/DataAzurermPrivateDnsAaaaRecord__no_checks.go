@@ -7,6 +7,10 @@ package dataazurermprivatednsaaaarecord
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermPrivateDnsAaaaRecord) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermPrivateDnsAaaaRecord) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermPrivateDnsAaaaRecord) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataAzurermPrivateDnsAaaaRecord) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermPrivateDnsAaaaRecord) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

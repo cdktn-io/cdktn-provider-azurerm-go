@@ -82,6 +82,9 @@ type LbBackendAddressPoolAddress interface {
 	VirtualNetworkId() *string
 	SetVirtualNetworkId(val *string)
 	VirtualNetworkIdInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -109,6 +112,9 @@ type LbBackendAddressPoolAddress interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -787,6 +793,17 @@ func LbBackendAddressPoolAddress_TfResourceType() *string {
 	return returns
 }
 
+func (l *jsiiProxy_LbBackendAddressPoolAddress) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := l.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (l *jsiiProxy_LbBackendAddressPoolAddress) AddMoveTarget(moveTarget *string) {
 	if err := l.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -975,6 +992,22 @@ func (l *jsiiProxy_LbBackendAddressPoolAddress) ImportFrom(id *string, provider 
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (l *jsiiProxy_LbBackendAddressPoolAddress) InstanceFqn(key interface{}) *string {
+	if err := l.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		l,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (l *jsiiProxy_LbBackendAddressPoolAddress) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

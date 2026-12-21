@@ -7,6 +7,10 @@ package dataazurermdatabricksworkspaceprivateendpointconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDatabricksWorkspacePrivateEndpointConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDatabricksWorkspacePrivateEndpointConnection) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDatabricksWorkspacePrivateEndpointConnection) vali
 }
 
 func (d *jsiiProxy_DataAzurermDatabricksWorkspacePrivateEndpointConnection) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDatabricksWorkspacePrivateEndpointConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

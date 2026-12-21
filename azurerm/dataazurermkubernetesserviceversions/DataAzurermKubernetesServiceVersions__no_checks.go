@@ -7,6 +7,10 @@ package dataazurermkubernetesserviceversions
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermKubernetesServiceVersions) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermKubernetesServiceVersions) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermKubernetesServiceVersions) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermKubernetesServiceVersions) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermKubernetesServiceVersions) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

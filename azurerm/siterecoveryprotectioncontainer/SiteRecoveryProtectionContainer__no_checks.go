@@ -7,6 +7,10 @@ package siterecoveryprotectioncontainer
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SiteRecoveryProtectionContainer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SiteRecoveryProtectionContainer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SiteRecoveryProtectionContainer) validateGetStringMapAttribut
 }
 
 func (s *jsiiProxy_SiteRecoveryProtectionContainer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SiteRecoveryProtectionContainer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

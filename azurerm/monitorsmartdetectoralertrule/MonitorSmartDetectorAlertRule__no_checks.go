@@ -7,6 +7,10 @@ package monitorsmartdetectoralertrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorSmartDetectorAlertRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorSmartDetectorAlertRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorSmartDetectorAlertRule) validateGetStringMapAttributeP
 }
 
 func (m *jsiiProxy_MonitorSmartDetectorAlertRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorSmartDetectorAlertRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

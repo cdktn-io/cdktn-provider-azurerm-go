@@ -7,6 +7,10 @@ package postgresqlflexibleserveractivedirectoryadministrator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresqlFlexibleServerActiveDirectoryAdministrator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresqlFlexibleServerActiveDirectoryAdministrator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresqlFlexibleServerActiveDirectoryAdministrator) validat
 }
 
 func (p *jsiiProxy_PostgresqlFlexibleServerActiveDirectoryAdministrator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresqlFlexibleServerActiveDirectoryAdministrator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

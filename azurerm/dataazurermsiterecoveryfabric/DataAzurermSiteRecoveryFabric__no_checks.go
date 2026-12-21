@@ -7,6 +7,10 @@ package dataazurermsiterecoveryfabric
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermSiteRecoveryFabric) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermSiteRecoveryFabric) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermSiteRecoveryFabric) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataAzurermSiteRecoveryFabric) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermSiteRecoveryFabric) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

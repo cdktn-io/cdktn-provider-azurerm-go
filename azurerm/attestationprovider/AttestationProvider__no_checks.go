@@ -7,6 +7,10 @@ package attestationprovider
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AttestationProvider) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AttestationProvider) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AttestationProvider) validateGetStringMapAttributeParameters(
 }
 
 func (a *jsiiProxy_AttestationProvider) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AttestationProvider) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

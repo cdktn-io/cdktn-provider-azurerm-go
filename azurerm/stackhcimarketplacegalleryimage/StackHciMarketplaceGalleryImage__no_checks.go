@@ -7,6 +7,10 @@ package stackhcimarketplacegalleryimage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StackHciMarketplaceGalleryImage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StackHciMarketplaceGalleryImage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StackHciMarketplaceGalleryImage) validateGetStringMapAttribut
 }
 
 func (s *jsiiProxy_StackHciMarketplaceGalleryImage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StackHciMarketplaceGalleryImage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

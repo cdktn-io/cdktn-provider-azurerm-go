@@ -7,6 +7,10 @@ package subscriptioncostmanagementview
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SubscriptionCostManagementView) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SubscriptionCostManagementView) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SubscriptionCostManagementView) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SubscriptionCostManagementView) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SubscriptionCostManagementView) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

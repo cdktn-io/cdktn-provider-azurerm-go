@@ -7,6 +7,10 @@ package virtualdesktopworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualDesktopWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualDesktopWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualDesktopWorkspace) validateGetStringMapAttributeParamet
 }
 
 func (v *jsiiProxy_VirtualDesktopWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualDesktopWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

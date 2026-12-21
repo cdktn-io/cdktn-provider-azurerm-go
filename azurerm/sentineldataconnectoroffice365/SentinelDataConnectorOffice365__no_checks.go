@@ -7,6 +7,10 @@ package sentineldataconnectoroffice365
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorOffice365) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorOffice365) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorOffice365) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SentinelDataConnectorOffice365) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorOffice365) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

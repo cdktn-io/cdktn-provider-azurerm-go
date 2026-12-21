@@ -7,6 +7,10 @@ package applicationinsightswebtest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationInsightsWebTest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationInsightsWebTest) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationInsightsWebTest) validateGetStringMapAttributePara
 }
 
 func (a *jsiiProxy_ApplicationInsightsWebTest) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationInsightsWebTest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

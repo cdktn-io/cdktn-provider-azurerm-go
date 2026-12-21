@@ -7,6 +7,10 @@ package kustoscript
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoScript) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoScript) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoScript) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (k *jsiiProxy_KustoScript) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoScript) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

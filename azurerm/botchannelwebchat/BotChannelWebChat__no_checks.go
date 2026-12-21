@@ -7,6 +7,10 @@ package botchannelwebchat
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelWebChat) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelWebChat) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelWebChat) validateGetStringMapAttributeParameters(te
 }
 
 func (b *jsiiProxy_BotChannelWebChat) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelWebChat) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package webpubsubcustomcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebPubsubCustomCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebPubsubCustomCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebPubsubCustomCertificate) validateGetStringMapAttributePara
 }
 
 func (w *jsiiProxy_WebPubsubCustomCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebPubsubCustomCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

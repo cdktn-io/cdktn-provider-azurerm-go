@@ -7,6 +7,10 @@ package dataazurermnotificationhubnamespace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNotificationHubNamespace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNotificationHubNamespace) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNotificationHubNamespace) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataAzurermNotificationHubNamespace) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNotificationHubNamespace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

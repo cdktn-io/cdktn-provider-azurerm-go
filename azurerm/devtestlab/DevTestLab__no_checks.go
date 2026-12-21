@@ -7,6 +7,10 @@ package devtestlab
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevTestLab) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevTestLab) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevTestLab) validateGetStringMapAttributeParameters(terraform
 }
 
 func (d *jsiiProxy_DevTestLab) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevTestLab) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

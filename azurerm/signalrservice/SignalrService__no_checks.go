@@ -7,6 +7,10 @@ package signalrservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SignalrService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SignalrService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SignalrService) validateGetStringMapAttributeParameters(terra
 }
 
 func (s *jsiiProxy_SignalrService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SignalrService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

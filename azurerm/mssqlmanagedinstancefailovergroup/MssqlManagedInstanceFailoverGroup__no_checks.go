@@ -7,6 +7,10 @@ package mssqlmanagedinstancefailovergroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlManagedInstanceFailoverGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlManagedInstanceFailoverGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlManagedInstanceFailoverGroup) validateGetStringMapAttrib
 }
 
 func (m *jsiiProxy_MssqlManagedInstanceFailoverGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlManagedInstanceFailoverGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

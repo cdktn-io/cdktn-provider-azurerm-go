@@ -7,6 +7,10 @@ package iothubenrichment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubEnrichmentA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubEnrichmentA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubEnrichmentA) validateGetStringMapAttributeParameters(te
 }
 
 func (i *jsiiProxy_IothubEnrichmentA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubEnrichmentA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package kustoclustercustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoClusterCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoClusterCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoClusterCustomerManagedKey) validateGetStringMapAttribute
 }
 
 func (k *jsiiProxy_KustoClusterCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoClusterCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

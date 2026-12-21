@@ -7,6 +7,10 @@ package iothubendpointservicebustopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubEndpointServicebusTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubEndpointServicebusTopic) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubEndpointServicebusTopic) validateGetStringMapAttributeP
 }
 
 func (i *jsiiProxy_IothubEndpointServicebusTopic) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubEndpointServicebusTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

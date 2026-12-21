@@ -7,6 +7,10 @@ package monitordiagnosticsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorDiagnosticSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorDiagnosticSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorDiagnosticSetting) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MonitorDiagnosticSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorDiagnosticSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

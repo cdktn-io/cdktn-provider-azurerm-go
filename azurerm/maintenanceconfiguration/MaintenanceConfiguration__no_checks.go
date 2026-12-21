@@ -7,6 +7,10 @@ package maintenanceconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MaintenanceConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MaintenanceConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MaintenanceConfiguration) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MaintenanceConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MaintenanceConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

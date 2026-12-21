@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.eventgridDomain.EventgridDomain",
 		reflect.TypeOf((*EventgridDomain)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "autoCreateTopicWithFirstSubscription", GoGetter: "AutoCreateTopicWithFirstSubscription"},
@@ -54,6 +55,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "inputMappingFieldsInput", GoGetter: "InputMappingFieldsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "inputSchema", GoGetter: "InputSchema"},
 			_jsii_.MemberProperty{JsiiProperty: "inputSchemaInput", GoGetter: "InputSchemaInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "localAuthEnabled", GoGetter: "LocalAuthEnabled"},

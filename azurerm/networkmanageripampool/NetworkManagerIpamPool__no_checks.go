@@ -7,6 +7,10 @@ package networkmanageripampool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerIpamPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerIpamPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerIpamPool) validateGetStringMapAttributeParamete
 }
 
 func (n *jsiiProxy_NetworkManagerIpamPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerIpamPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

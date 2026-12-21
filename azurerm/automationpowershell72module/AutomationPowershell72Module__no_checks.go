@@ -7,6 +7,10 @@ package automationpowershell72module
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationPowershell72Module) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationPowershell72Module) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationPowershell72Module) validateGetStringMapAttributePa
 }
 
 func (a *jsiiProxy_AutomationPowershell72Module) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationPowershell72Module) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

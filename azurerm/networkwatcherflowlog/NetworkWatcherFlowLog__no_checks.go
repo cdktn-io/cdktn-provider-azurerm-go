@@ -7,6 +7,10 @@ package networkwatcherflowlog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkWatcherFlowLog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkWatcherFlowLog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkWatcherFlowLog) validateGetStringMapAttributeParameter
 }
 
 func (n *jsiiProxy_NetworkWatcherFlowLog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkWatcherFlowLog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

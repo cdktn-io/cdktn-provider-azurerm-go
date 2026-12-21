@@ -7,6 +7,10 @@ package streamanalyticsoutputtable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsOutputTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsOutputTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsOutputTable) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_StreamAnalyticsOutputTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsOutputTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package containerappenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAppEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAppEnvironment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAppEnvironment) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_ContainerAppEnvironment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAppEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

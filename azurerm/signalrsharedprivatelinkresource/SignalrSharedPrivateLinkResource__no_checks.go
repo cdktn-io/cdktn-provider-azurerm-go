@@ -7,6 +7,10 @@ package signalrsharedprivatelinkresource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SignalrSharedPrivateLinkResource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SignalrSharedPrivateLinkResource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SignalrSharedPrivateLinkResource) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SignalrSharedPrivateLinkResource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SignalrSharedPrivateLinkResource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

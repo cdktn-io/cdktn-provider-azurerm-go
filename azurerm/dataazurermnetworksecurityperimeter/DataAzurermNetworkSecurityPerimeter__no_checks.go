@@ -7,6 +7,10 @@ package dataazurermnetworksecurityperimeter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNetworkSecurityPerimeter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNetworkSecurityPerimeter) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNetworkSecurityPerimeter) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataAzurermNetworkSecurityPerimeter) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNetworkSecurityPerimeter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

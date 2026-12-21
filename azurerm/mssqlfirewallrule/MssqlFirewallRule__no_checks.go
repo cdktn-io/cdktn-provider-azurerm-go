@@ -7,6 +7,10 @@ package mssqlfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlFirewallRule) validateGetStringMapAttributeParameters(te
 }
 
 func (m *jsiiProxy_MssqlFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

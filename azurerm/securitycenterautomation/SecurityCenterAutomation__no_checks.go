@@ -7,6 +7,10 @@ package securitycenterautomation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityCenterAutomation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityCenterAutomation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityCenterAutomation) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SecurityCenterAutomation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityCenterAutomation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

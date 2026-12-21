@@ -7,6 +7,10 @@ package networkmanagermanagementgroupconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerManagementGroupConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerManagementGroupConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerManagementGroupConnection) validateGetStringMap
 }
 
 func (n *jsiiProxy_NetworkManagerManagementGroupConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerManagementGroupConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

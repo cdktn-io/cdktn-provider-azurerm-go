@@ -7,6 +7,10 @@ package relaynamespaceauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RelayNamespaceAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RelayNamespaceAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RelayNamespaceAuthorizationRule) validateGetStringMapAttribut
 }
 
 func (r *jsiiProxy_RelayNamespaceAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RelayNamespaceAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

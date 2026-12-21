@@ -7,6 +7,10 @@ package machinelearningworkspacenetworkoutboundruleservicetag
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRuleServiceTag) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRuleServiceTag) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRuleServiceTag) valida
 }
 
 func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRuleServiceTag) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRuleServiceTag) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

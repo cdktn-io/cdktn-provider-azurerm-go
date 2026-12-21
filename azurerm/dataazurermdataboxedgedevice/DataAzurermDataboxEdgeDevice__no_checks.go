@@ -7,6 +7,10 @@ package dataazurermdataboxedgedevice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDataboxEdgeDevice) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDataboxEdgeDevice) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDataboxEdgeDevice) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataAzurermDataboxEdgeDevice) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDataboxEdgeDevice) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

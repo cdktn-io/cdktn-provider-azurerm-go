@@ -7,6 +7,10 @@ package botchannelfacebook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelFacebook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelFacebook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelFacebook) validateGetStringMapAttributeParameters(t
 }
 
 func (b *jsiiProxy_BotChannelFacebook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelFacebook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

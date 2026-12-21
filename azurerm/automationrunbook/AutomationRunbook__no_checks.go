@@ -7,6 +7,10 @@ package automationrunbook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationRunbook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationRunbook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationRunbook) validateGetStringMapAttributeParameters(te
 }
 
 func (a *jsiiProxy_AutomationRunbook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationRunbook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

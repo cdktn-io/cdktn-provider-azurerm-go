@@ -7,6 +7,10 @@ package streamanalyticsfunctionjavascriptudf
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsFunctionJavascriptUdf) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsFunctionJavascriptUdf) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsFunctionJavascriptUdf) validateGetStringMapAtt
 }
 
 func (s *jsiiProxy_StreamAnalyticsFunctionJavascriptUdf) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsFunctionJavascriptUdf) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

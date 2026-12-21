@@ -7,6 +7,10 @@ package networksecurityperimeterassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityPerimeterAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityPerimeterAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityPerimeterAssociation) validateGetStringMapAttr
 }
 
 func (n *jsiiProxy_NetworkSecurityPerimeterAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityPerimeterAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

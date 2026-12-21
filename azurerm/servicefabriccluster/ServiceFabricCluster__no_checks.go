@@ -7,6 +7,10 @@ package servicefabriccluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceFabricCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceFabricCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceFabricCluster) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_ServiceFabricCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceFabricCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

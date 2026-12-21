@@ -7,6 +7,10 @@ package dataprotectionbackuppolicycosmosdbaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupPolicyCosmosdbAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupPolicyCosmosdbAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupPolicyCosmosdbAccount) validateGetStringM
 }
 
 func (d *jsiiProxy_DataProtectionBackupPolicyCosmosdbAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupPolicyCosmosdbAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package sentineldataconnectorazureactivedirectory
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorAzureActiveDirectory) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorAzureActiveDirectory) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorAzureActiveDirectory) validateGetStringM
 }
 
 func (s *jsiiProxy_SentinelDataConnectorAzureActiveDirectory) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorAzureActiveDirectory) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

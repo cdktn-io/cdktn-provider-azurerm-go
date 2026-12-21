@@ -7,6 +7,10 @@ package servicebustopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicebusTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicebusTopic) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicebusTopic) validateGetStringMapAttributeParameters(terr
 }
 
 func (s *jsiiProxy_ServicebusTopic) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicebusTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

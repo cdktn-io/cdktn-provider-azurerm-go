@@ -7,6 +7,10 @@ package lbbackendaddresspool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LbBackendAddressPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LbBackendAddressPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LbBackendAddressPool) validateGetStringMapAttributeParameters
 }
 
 func (l *jsiiProxy_LbBackendAddressPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LbBackendAddressPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

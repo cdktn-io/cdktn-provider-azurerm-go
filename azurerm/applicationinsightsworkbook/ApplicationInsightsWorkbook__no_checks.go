@@ -7,6 +7,10 @@ package applicationinsightsworkbook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationInsightsWorkbook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationInsightsWorkbook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationInsightsWorkbook) validateGetStringMapAttributePar
 }
 
 func (a *jsiiProxy_ApplicationInsightsWorkbook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationInsightsWorkbook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

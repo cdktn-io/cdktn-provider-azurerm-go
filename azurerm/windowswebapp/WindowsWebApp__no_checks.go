@@ -7,6 +7,10 @@ package windowswebapp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WindowsWebApp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WindowsWebApp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WindowsWebApp) validateGetStringMapAttributeParameters(terraf
 }
 
 func (w *jsiiProxy_WindowsWebApp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WindowsWebApp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

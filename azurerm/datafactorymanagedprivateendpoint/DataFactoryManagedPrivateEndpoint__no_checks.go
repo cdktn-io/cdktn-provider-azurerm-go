@@ -7,6 +7,10 @@ package datafactorymanagedprivateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryManagedPrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryManagedPrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryManagedPrivateEndpoint) validateGetStringMapAttrib
 }
 
 func (d *jsiiProxy_DataFactoryManagedPrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryManagedPrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

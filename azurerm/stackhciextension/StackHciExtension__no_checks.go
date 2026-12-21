@@ -7,6 +7,10 @@ package stackhciextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StackHciExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StackHciExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StackHciExtension) validateGetStringMapAttributeParameters(te
 }
 
 func (s *jsiiProxy_StackHciExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StackHciExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

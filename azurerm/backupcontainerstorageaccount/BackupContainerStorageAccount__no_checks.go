@@ -7,6 +7,10 @@ package backupcontainerstorageaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BackupContainerStorageAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BackupContainerStorageAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BackupContainerStorageAccount) validateGetStringMapAttributeP
 }
 
 func (b *jsiiProxy_BackupContainerStorageAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BackupContainerStorageAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

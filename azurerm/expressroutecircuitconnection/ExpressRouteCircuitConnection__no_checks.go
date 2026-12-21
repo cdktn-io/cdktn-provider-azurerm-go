@@ -7,6 +7,10 @@ package expressroutecircuitconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ExpressRouteCircuitConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ExpressRouteCircuitConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ExpressRouteCircuitConnection) validateGetStringMapAttributeP
 }
 
 func (e *jsiiProxy_ExpressRouteCircuitConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ExpressRouteCircuitConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

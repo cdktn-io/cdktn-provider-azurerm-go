@@ -7,6 +7,10 @@ package dataazurermnetworkddosprotectionplan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNetworkDdosProtectionPlan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNetworkDdosProtectionPlan) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNetworkDdosProtectionPlan) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermNetworkDdosProtectionPlan) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNetworkDdosProtectionPlan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

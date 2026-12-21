@@ -7,6 +7,10 @@ package virtualmachinegalleryapplicationassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineGalleryApplicationAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineGalleryApplicationAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineGalleryApplicationAssignment) validateGetString
 }
 
 func (v *jsiiProxy_VirtualMachineGalleryApplicationAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineGalleryApplicationAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

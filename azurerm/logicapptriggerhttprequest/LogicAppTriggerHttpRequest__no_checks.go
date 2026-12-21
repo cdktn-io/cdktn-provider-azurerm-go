@@ -7,6 +7,10 @@ package logicapptriggerhttprequest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppTriggerHttpRequest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppTriggerHttpRequest) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppTriggerHttpRequest) validateGetStringMapAttributePara
 }
 
 func (l *jsiiProxy_LogicAppTriggerHttpRequest) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppTriggerHttpRequest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

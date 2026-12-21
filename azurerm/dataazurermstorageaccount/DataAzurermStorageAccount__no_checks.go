@@ -7,6 +7,10 @@ package dataazurermstorageaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermStorageAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermStorageAccount) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermStorageAccount) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataAzurermStorageAccount) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermStorageAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

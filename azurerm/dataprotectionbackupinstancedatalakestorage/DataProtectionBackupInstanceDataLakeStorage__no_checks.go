@@ -7,6 +7,10 @@ package dataprotectionbackupinstancedatalakestorage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupInstanceDataLakeStorage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupInstanceDataLakeStorage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupInstanceDataLakeStorage) validateGetStrin
 }
 
 func (d *jsiiProxy_DataProtectionBackupInstanceDataLakeStorage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupInstanceDataLakeStorage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

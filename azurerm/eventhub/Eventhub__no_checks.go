@@ -7,6 +7,10 @@ package eventhub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_Eventhub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_Eventhub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_Eventhub) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (e *jsiiProxy_Eventhub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_Eventhub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

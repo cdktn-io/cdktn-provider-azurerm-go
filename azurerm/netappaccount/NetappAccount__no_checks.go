@@ -7,6 +7,10 @@ package netappaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappAccount) validateGetStringMapAttributeParameters(terraf
 }
 
 func (n *jsiiProxy_NetappAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

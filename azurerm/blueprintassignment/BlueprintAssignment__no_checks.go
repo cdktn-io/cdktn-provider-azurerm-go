@@ -7,6 +7,10 @@ package blueprintassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BlueprintAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BlueprintAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BlueprintAssignment) validateGetStringMapAttributeParameters(
 }
 
 func (b *jsiiProxy_BlueprintAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BlueprintAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package workloadssapdiscoveryvirtualinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkloadsSapDiscoveryVirtualInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkloadsSapDiscoveryVirtualInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkloadsSapDiscoveryVirtualInstance) validateGetStringMapAtt
 }
 
 func (w *jsiiProxy_WorkloadsSapDiscoveryVirtualInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkloadsSapDiscoveryVirtualInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package machinelearningsynapsespark
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningSynapseSpark) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningSynapseSpark) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningSynapseSpark) validateGetStringMapAttributePar
 }
 
 func (m *jsiiProxy_MachineLearningSynapseSpark) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningSynapseSpark) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

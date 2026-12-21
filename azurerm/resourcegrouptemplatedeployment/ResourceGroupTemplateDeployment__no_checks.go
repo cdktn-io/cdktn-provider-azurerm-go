@@ -7,6 +7,10 @@ package resourcegrouptemplatedeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceGroupTemplateDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceGroupTemplateDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceGroupTemplateDeployment) validateGetStringMapAttribut
 }
 
 func (r *jsiiProxy_ResourceGroupTemplateDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceGroupTemplateDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

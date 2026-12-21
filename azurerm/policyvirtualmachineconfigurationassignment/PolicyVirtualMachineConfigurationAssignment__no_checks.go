@@ -7,6 +7,10 @@ package policyvirtualmachineconfigurationassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PolicyVirtualMachineConfigurationAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PolicyVirtualMachineConfigurationAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PolicyVirtualMachineConfigurationAssignment) validateGetStrin
 }
 
 func (p *jsiiProxy_PolicyVirtualMachineConfigurationAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PolicyVirtualMachineConfigurationAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

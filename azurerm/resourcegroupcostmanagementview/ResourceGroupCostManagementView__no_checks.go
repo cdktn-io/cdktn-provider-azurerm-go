@@ -7,6 +7,10 @@ package resourcegroupcostmanagementview
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceGroupCostManagementView) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceGroupCostManagementView) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceGroupCostManagementView) validateGetStringMapAttribut
 }
 
 func (r *jsiiProxy_ResourceGroupCostManagementView) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceGroupCostManagementView) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

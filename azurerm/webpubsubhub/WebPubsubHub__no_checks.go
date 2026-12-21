@@ -7,6 +7,10 @@ package webpubsubhub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebPubsubHub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebPubsubHub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebPubsubHub) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (w *jsiiProxy_WebPubsubHub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebPubsubHub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

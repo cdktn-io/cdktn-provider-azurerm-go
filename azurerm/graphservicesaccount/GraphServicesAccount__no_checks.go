@@ -7,6 +7,10 @@ package graphservicesaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GraphServicesAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GraphServicesAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GraphServicesAccount) validateGetStringMapAttributeParameters
 }
 
 func (g *jsiiProxy_GraphServicesAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GraphServicesAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package functionappactiveslot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FunctionAppActiveSlot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FunctionAppActiveSlot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FunctionAppActiveSlot) validateGetStringMapAttributeParameter
 }
 
 func (f *jsiiProxy_FunctionAppActiveSlot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FunctionAppActiveSlot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

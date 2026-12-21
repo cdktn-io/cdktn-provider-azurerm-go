@@ -7,6 +7,10 @@ package dataazurermelasticcloudelasticsearch
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermElasticCloudElasticsearch) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermElasticCloudElasticsearch) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermElasticCloudElasticsearch) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataAzurermElasticCloudElasticsearch) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermElasticCloudElasticsearch) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

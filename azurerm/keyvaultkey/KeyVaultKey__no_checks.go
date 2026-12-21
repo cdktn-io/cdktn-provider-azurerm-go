@@ -7,6 +7,10 @@ package keyvaultkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultKey) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (k *jsiiProxy_KeyVaultKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

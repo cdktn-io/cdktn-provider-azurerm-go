@@ -7,6 +7,10 @@ package iothubdeviceupdateaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubDeviceUpdateAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubDeviceUpdateAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubDeviceUpdateAccount) validateGetStringMapAttributeParam
 }
 
 func (i *jsiiProxy_IothubDeviceUpdateAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubDeviceUpdateAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

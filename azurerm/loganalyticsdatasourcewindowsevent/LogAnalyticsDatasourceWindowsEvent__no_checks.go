@@ -7,6 +7,10 @@ package loganalyticsdatasourcewindowsevent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsDatasourceWindowsEvent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsDatasourceWindowsEvent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsDatasourceWindowsEvent) validateGetStringMapAttri
 }
 
 func (l *jsiiProxy_LogAnalyticsDatasourceWindowsEvent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsDatasourceWindowsEvent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

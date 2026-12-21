@@ -7,6 +7,10 @@ package applicationinsightsanalyticsitem
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationInsightsAnalyticsItem) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationInsightsAnalyticsItem) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationInsightsAnalyticsItem) validateGetStringMapAttribu
 }
 
 func (a *jsiiProxy_ApplicationInsightsAnalyticsItem) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationInsightsAnalyticsItem) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

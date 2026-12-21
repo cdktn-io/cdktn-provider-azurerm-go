@@ -7,6 +7,10 @@ package playwrightworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PlaywrightWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PlaywrightWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PlaywrightWorkspace) validateGetStringMapAttributeParameters(
 }
 
 func (p *jsiiProxy_PlaywrightWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PlaywrightWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

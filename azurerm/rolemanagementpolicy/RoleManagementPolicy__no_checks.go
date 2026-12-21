@@ -7,6 +7,10 @@ package rolemanagementpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RoleManagementPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RoleManagementPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RoleManagementPolicy) validateGetStringMapAttributeParameters
 }
 
 func (r *jsiiProxy_RoleManagementPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RoleManagementPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

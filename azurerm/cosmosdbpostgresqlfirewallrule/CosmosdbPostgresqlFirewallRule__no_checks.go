@@ -7,6 +7,10 @@ package cosmosdbpostgresqlfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbPostgresqlFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbPostgresqlFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbPostgresqlFirewallRule) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_CosmosdbPostgresqlFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbPostgresqlFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

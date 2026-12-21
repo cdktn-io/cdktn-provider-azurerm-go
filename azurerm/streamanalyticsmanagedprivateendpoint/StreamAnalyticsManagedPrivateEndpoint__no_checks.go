@@ -7,6 +7,10 @@ package streamanalyticsmanagedprivateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsManagedPrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsManagedPrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsManagedPrivateEndpoint) validateGetStringMapAt
 }
 
 func (s *jsiiProxy_StreamAnalyticsManagedPrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsManagedPrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

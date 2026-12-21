@@ -7,6 +7,10 @@ package virtualnetworkpeering
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualNetworkPeering) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualNetworkPeering) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualNetworkPeering) validateGetStringMapAttributeParameter
 }
 
 func (v *jsiiProxy_VirtualNetworkPeering) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualNetworkPeering) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

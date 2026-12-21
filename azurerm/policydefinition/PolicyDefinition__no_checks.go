@@ -7,6 +7,10 @@ package policydefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PolicyDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PolicyDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PolicyDefinition) validateGetStringMapAttributeParameters(ter
 }
 
 func (p *jsiiProxy_PolicyDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PolicyDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package keyvaultmanagedstorageaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultManagedStorageAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultManagedStorageAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultManagedStorageAccount) validateGetStringMapAttributeP
 }
 
 func (k *jsiiProxy_KeyVaultManagedStorageAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultManagedStorageAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

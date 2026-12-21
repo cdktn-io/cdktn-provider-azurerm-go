@@ -7,6 +7,10 @@ package keyvaultmanagedhardwaresecuritymoduleroleassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleRoleAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleRoleAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleRoleAssignment) validate
 }
 
 func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleRoleAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KeyVaultManagedHardwareSecurityModuleRoleAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

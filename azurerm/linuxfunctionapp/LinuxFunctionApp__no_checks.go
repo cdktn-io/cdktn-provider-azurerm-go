@@ -7,6 +7,10 @@ package linuxfunctionapp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LinuxFunctionApp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LinuxFunctionApp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LinuxFunctionApp) validateGetStringMapAttributeParameters(ter
 }
 
 func (l *jsiiProxy_LinuxFunctionApp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LinuxFunctionApp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

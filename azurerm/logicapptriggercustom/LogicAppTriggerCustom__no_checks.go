@@ -7,6 +7,10 @@ package logicapptriggercustom
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppTriggerCustom) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppTriggerCustom) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppTriggerCustom) validateGetStringMapAttributeParameter
 }
 
 func (l *jsiiProxy_LogicAppTriggerCustom) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppTriggerCustom) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package mssqlmanagedinstanceactivedirectoryadministrator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlManagedInstanceActiveDirectoryAdministrator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlManagedInstanceActiveDirectoryAdministrator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlManagedInstanceActiveDirectoryAdministrator) validateGet
 }
 
 func (m *jsiiProxy_MssqlManagedInstanceActiveDirectoryAdministrator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlManagedInstanceActiveDirectoryAdministrator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

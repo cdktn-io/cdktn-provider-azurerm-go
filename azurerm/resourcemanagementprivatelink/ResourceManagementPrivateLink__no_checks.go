@@ -7,6 +7,10 @@ package resourcemanagementprivatelink
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceManagementPrivateLink) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceManagementPrivateLink) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceManagementPrivateLink) validateGetStringMapAttributeP
 }
 
 func (r *jsiiProxy_ResourceManagementPrivateLink) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceManagementPrivateLink) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

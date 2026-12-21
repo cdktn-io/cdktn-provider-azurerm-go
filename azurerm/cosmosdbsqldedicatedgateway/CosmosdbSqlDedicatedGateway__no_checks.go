@@ -7,6 +7,10 @@ package cosmosdbsqldedicatedgateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbSqlDedicatedGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbSqlDedicatedGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbSqlDedicatedGateway) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_CosmosdbSqlDedicatedGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbSqlDedicatedGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package kubernetesfleetupdatestrategy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesFleetUpdateStrategy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesFleetUpdateStrategy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesFleetUpdateStrategy) validateGetStringMapAttributeP
 }
 
 func (k *jsiiProxy_KubernetesFleetUpdateStrategy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesFleetUpdateStrategy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

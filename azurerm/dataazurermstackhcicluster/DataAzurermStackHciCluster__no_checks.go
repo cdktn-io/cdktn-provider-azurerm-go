@@ -7,6 +7,10 @@ package dataazurermstackhcicluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermStackHciCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermStackHciCluster) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermStackHciCluster) validateGetStringAttributeParamet
 }
 
 func (d *jsiiProxy_DataAzurermStackHciCluster) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermStackHciCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

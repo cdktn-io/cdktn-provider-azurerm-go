@@ -7,6 +7,10 @@ package mssqlvirtualmachine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlVirtualMachine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlVirtualMachine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlVirtualMachine) validateGetStringMapAttributeParameters(
 }
 
 func (m *jsiiProxy_MssqlVirtualMachine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlVirtualMachine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

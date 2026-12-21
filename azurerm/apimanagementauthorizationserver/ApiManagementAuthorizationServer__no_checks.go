@@ -7,6 +7,10 @@ package apimanagementauthorizationserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementAuthorizationServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementAuthorizationServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementAuthorizationServer) validateGetStringMapAttribu
 }
 
 func (a *jsiiProxy_ApiManagementAuthorizationServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementAuthorizationServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

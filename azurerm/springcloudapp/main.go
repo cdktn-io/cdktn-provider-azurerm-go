@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.springCloudApp.SpringCloudApp",
 		reflect.TypeOf((*SpringCloudApp)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberProperty{JsiiProperty: "addonJson", GoGetter: "AddonJson"},
 			_jsii_.MemberProperty{JsiiProperty: "addonJsonInput", GoGetter: "AddonJsonInput"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "ingressSettings", GoGetter: "IngressSettings"},
 			_jsii_.MemberProperty{JsiiProperty: "ingressSettingsInput", GoGetter: "IngressSettingsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isPublic", GoGetter: "IsPublic"},
 			_jsii_.MemberProperty{JsiiProperty: "isPublicInput", GoGetter: "IsPublicInput"},

@@ -7,6 +7,10 @@ package hdinsightsparkcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HdinsightSparkCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HdinsightSparkCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HdinsightSparkCluster) validateGetStringMapAttributeParameter
 }
 
 func (h *jsiiProxy_HdinsightSparkCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HdinsightSparkCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package containerregistryagentpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerRegistryAgentPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerRegistryAgentPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerRegistryAgentPool) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ContainerRegistryAgentPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerRegistryAgentPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

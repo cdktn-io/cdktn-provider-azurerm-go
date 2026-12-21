@@ -7,6 +7,10 @@ package cognitiveaccountraiblocklist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CognitiveAccountRaiBlocklist) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CognitiveAccountRaiBlocklist) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CognitiveAccountRaiBlocklist) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_CognitiveAccountRaiBlocklist) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CognitiveAccountRaiBlocklist) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

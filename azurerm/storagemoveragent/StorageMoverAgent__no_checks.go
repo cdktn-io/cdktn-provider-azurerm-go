@@ -7,6 +7,10 @@ package storagemoveragent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageMoverAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageMoverAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageMoverAgent) validateGetStringMapAttributeParameters(te
 }
 
 func (s *jsiiProxy_StorageMoverAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageMoverAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package elasticcloudelasticsearch
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ElasticCloudElasticsearch) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ElasticCloudElasticsearch) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ElasticCloudElasticsearch) validateGetStringMapAttributeParam
 }
 
 func (e *jsiiProxy_ElasticCloudElasticsearch) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ElasticCloudElasticsearch) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package maintenanceassignmentdynamicscope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MaintenanceAssignmentDynamicScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MaintenanceAssignmentDynamicScope) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MaintenanceAssignmentDynamicScope) validateGetStringMapAttrib
 }
 
 func (m *jsiiProxy_MaintenanceAssignmentDynamicScope) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MaintenanceAssignmentDynamicScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

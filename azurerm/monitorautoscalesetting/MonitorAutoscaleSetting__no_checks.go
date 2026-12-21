@@ -7,6 +7,10 @@ package monitorautoscalesetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorAutoscaleSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorAutoscaleSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorAutoscaleSetting) validateGetStringMapAttributeParamet
 }
 
 func (m *jsiiProxy_MonitorAutoscaleSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorAutoscaleSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

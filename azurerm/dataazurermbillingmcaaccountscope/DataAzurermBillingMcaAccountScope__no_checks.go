@@ -7,6 +7,10 @@ package dataazurermbillingmcaaccountscope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermBillingMcaAccountScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermBillingMcaAccountScope) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermBillingMcaAccountScope) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermBillingMcaAccountScope) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermBillingMcaAccountScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

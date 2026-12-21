@@ -7,6 +7,10 @@ package monitordatacollectionendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorDataCollectionEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorDataCollectionEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorDataCollectionEndpoint) validateGetStringMapAttributeP
 }
 
 func (m *jsiiProxy_MonitorDataCollectionEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorDataCollectionEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

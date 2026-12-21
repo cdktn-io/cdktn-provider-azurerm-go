@@ -7,6 +7,10 @@ package databricksworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabricksWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabricksWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabricksWorkspace) validateGetStringMapAttributeParameters(
 }
 
 func (d *jsiiProxy_DatabricksWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabricksWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

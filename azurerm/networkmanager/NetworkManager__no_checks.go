@@ -7,6 +7,10 @@ package networkmanager
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManager) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManager) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManager) validateGetStringMapAttributeParameters(terra
 }
 
 func (n *jsiiProxy_NetworkManager) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManager) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

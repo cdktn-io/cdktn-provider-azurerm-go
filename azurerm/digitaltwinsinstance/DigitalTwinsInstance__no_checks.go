@@ -7,6 +7,10 @@ package digitaltwinsinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DigitalTwinsInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DigitalTwinsInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DigitalTwinsInstance) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DigitalTwinsInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DigitalTwinsInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

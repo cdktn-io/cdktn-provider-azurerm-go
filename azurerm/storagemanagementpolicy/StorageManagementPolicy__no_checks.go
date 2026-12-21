@@ -7,6 +7,10 @@ package storagemanagementpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageManagementPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageManagementPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageManagementPolicy) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_StorageManagementPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageManagementPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

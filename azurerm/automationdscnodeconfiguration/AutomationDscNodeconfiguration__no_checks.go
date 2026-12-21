@@ -7,6 +7,10 @@ package automationdscnodeconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationDscNodeconfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationDscNodeconfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationDscNodeconfiguration) validateGetStringMapAttribute
 }
 
 func (a *jsiiProxy_AutomationDscNodeconfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationDscNodeconfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

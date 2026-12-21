@@ -7,6 +7,10 @@ package loganalyticsstorageinsights
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsStorageInsights) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsStorageInsights) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsStorageInsights) validateGetStringMapAttributePar
 }
 
 func (l *jsiiProxy_LogAnalyticsStorageInsights) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsStorageInsights) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

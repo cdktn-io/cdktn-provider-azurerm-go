@@ -7,6 +7,10 @@ package streamanalyticsoutputeventhub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsOutputEventhub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsOutputEventhub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsOutputEventhub) validateGetStringMapAttributeP
 }
 
 func (s *jsiiProxy_StreamAnalyticsOutputEventhub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsOutputEventhub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

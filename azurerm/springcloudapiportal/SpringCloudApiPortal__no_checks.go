@@ -7,6 +7,10 @@ package springcloudapiportal
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudApiPortal) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudApiPortal) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudApiPortal) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_SpringCloudApiPortal) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudApiPortal) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

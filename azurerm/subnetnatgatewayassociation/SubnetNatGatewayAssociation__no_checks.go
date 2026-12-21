@@ -7,6 +7,10 @@ package subnetnatgatewayassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SubnetNatGatewayAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SubnetNatGatewayAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SubnetNatGatewayAssociation) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SubnetNatGatewayAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SubnetNatGatewayAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

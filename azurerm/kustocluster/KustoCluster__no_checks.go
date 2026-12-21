@@ -7,6 +7,10 @@ package kustocluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoCluster) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (k *jsiiProxy_KustoCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

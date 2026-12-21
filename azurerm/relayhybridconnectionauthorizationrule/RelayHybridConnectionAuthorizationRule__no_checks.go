@@ -7,6 +7,10 @@ package relayhybridconnectionauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RelayHybridConnectionAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RelayHybridConnectionAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RelayHybridConnectionAuthorizationRule) validateGetStringMapA
 }
 
 func (r *jsiiProxy_RelayHybridConnectionAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RelayHybridConnectionAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

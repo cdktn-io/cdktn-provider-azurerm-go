@@ -7,6 +7,10 @@ package eventhubnamespacecustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventhubNamespaceCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventhubNamespaceCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventhubNamespaceCustomerManagedKey) validateGetStringMapAttr
 }
 
 func (e *jsiiProxy_EventhubNamespaceCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventhubNamespaceCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

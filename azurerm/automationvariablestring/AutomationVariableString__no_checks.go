@@ -7,6 +7,10 @@ package automationvariablestring
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationVariableString) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationVariableString) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationVariableString) validateGetStringMapAttributeParame
 }
 
 func (a *jsiiProxy_AutomationVariableString) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationVariableString) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

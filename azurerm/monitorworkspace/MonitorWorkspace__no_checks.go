@@ -7,6 +7,10 @@ package monitorworkspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorWorkspace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorWorkspace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorWorkspace) validateGetStringMapAttributeParameters(ter
 }
 
 func (m *jsiiProxy_MonitorWorkspace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorWorkspace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

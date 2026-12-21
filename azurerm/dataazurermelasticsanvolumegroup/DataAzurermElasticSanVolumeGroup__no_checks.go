@@ -7,6 +7,10 @@ package dataazurermelasticsanvolumegroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermElasticSanVolumeGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermElasticSanVolumeGroup) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermElasticSanVolumeGroup) validateGetStringAttributeP
 }
 
 func (d *jsiiProxy_DataAzurermElasticSanVolumeGroup) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermElasticSanVolumeGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

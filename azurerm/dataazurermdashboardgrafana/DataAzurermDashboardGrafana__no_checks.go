@@ -7,6 +7,10 @@ package dataazurermdashboardgrafana
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDashboardGrafana) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDashboardGrafana) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDashboardGrafana) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataAzurermDashboardGrafana) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDashboardGrafana) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

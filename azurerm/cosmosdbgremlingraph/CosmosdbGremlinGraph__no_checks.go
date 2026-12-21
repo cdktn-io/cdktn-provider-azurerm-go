@@ -7,6 +7,10 @@ package cosmosdbgremlingraph
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbGremlinGraph) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbGremlinGraph) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbGremlinGraph) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_CosmosdbGremlinGraph) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbGremlinGraph) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

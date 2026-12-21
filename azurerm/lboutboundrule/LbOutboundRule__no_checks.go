@@ -7,6 +7,10 @@ package lboutboundrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LbOutboundRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LbOutboundRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LbOutboundRule) validateGetStringMapAttributeParameters(terra
 }
 
 func (l *jsiiProxy_LbOutboundRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LbOutboundRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

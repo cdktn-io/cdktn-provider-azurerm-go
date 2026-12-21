@@ -7,6 +7,10 @@ package datafactorytriggertumblingwindow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryTriggerTumblingWindow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryTriggerTumblingWindow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryTriggerTumblingWindow) validateGetStringMapAttribu
 }
 
 func (d *jsiiProxy_DataFactoryTriggerTumblingWindow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryTriggerTumblingWindow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

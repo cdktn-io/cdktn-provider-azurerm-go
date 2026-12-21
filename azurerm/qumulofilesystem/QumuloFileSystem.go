@@ -102,6 +102,9 @@ type QumuloFileSystem interface {
 	Zone() *string
 	SetZone(val *string)
 	ZoneInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -129,6 +132,9 @@ type QumuloFileSystem interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -1015,6 +1021,17 @@ func QumuloFileSystem_TfResourceType() *string {
 	return returns
 }
 
+func (q *jsiiProxy_QumuloFileSystem) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := q.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		q,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (q *jsiiProxy_QumuloFileSystem) AddMoveTarget(moveTarget *string) {
 	if err := q.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1203,6 +1220,22 @@ func (q *jsiiProxy_QumuloFileSystem) ImportFrom(id *string, provider cdktn.Terra
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (q *jsiiProxy_QumuloFileSystem) InstanceFqn(key interface{}) *string {
+	if err := q.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		q,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (q *jsiiProxy_QumuloFileSystem) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

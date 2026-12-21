@@ -7,6 +7,10 @@ package searchservicedatasourceblob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SearchServiceDatasourceBlob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SearchServiceDatasourceBlob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SearchServiceDatasourceBlob) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SearchServiceDatasourceBlob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SearchServiceDatasourceBlob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

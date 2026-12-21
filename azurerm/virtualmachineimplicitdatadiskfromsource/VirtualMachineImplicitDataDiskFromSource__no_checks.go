@@ -7,6 +7,10 @@ package virtualmachineimplicitdatadiskfromsource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineImplicitDataDiskFromSource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineImplicitDataDiskFromSource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineImplicitDataDiskFromSource) validateGetStringMa
 }
 
 func (v *jsiiProxy_VirtualMachineImplicitDataDiskFromSource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineImplicitDataDiskFromSource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

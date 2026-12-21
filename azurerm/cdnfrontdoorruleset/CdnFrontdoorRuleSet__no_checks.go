@@ -7,6 +7,10 @@ package cdnfrontdoorruleset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CdnFrontdoorRuleSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CdnFrontdoorRuleSet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CdnFrontdoorRuleSet) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_CdnFrontdoorRuleSet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CdnFrontdoorRuleSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

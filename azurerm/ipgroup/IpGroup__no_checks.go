@@ -7,6 +7,10 @@ package ipgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IpGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IpGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IpGroup) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (i *jsiiProxy_IpGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IpGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

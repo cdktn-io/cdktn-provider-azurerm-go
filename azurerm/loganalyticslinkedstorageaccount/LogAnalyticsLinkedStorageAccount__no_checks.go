@@ -7,6 +7,10 @@ package loganalyticslinkedstorageaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsLinkedStorageAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsLinkedStorageAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsLinkedStorageAccount) validateGetStringMapAttribu
 }
 
 func (l *jsiiProxy_LogAnalyticsLinkedStorageAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsLinkedStorageAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datafactorylinkedservicesnowflake
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceSnowflake) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceSnowflake) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceSnowflake) validateGetStringMapAttrib
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceSnowflake) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceSnowflake) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

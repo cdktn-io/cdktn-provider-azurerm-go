@@ -7,6 +7,10 @@ package botchannelline
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelLine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelLine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelLine) validateGetStringMapAttributeParameters(terra
 }
 
 func (b *jsiiProxy_BotChannelLine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelLine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

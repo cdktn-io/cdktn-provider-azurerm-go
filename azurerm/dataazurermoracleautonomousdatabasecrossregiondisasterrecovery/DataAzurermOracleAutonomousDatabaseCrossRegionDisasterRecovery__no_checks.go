@@ -7,6 +7,10 @@ package dataazurermoracleautonomousdatabasecrossregiondisasterrecovery
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseCrossRegionDisasterRecovery) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseCrossRegionDisasterRecovery) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseCrossRegionDisasterRecover
 }
 
 func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseCrossRegionDisasterRecovery) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseCrossRegionDisasterRecovery) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

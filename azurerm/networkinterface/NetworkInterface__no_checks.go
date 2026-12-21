@@ -7,6 +7,10 @@ package networkinterface
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkInterface) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkInterface) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkInterface) validateGetStringMapAttributeParameters(ter
 }
 
 func (n *jsiiProxy_NetworkInterface) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkInterface) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -97,6 +97,9 @@ type DataFactoryLinkedServiceSqlServer interface {
 	UserName() *string
 	SetUserName(val *string)
 	UserNameInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -124,6 +127,9 @@ type DataFactoryLinkedServiceSqlServer interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -964,6 +970,17 @@ func DataFactoryLinkedServiceSqlServer_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) AddMoveTarget(moveTarget *string) {
 	if err := d.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1152,6 +1169,22 @@ func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) ImportFrom(id *string, pro
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceSqlServer) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

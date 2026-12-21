@@ -7,6 +7,10 @@ package datafactoryintegrationruntimeselfhosted
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeSelfHosted) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeSelfHosted) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryIntegrationRuntimeSelfHosted) validateGetStringMap
 }
 
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeSelfHosted) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeSelfHosted) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

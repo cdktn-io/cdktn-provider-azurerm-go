@@ -7,6 +7,10 @@ package marketplaceroleassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MarketplaceRoleAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MarketplaceRoleAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MarketplaceRoleAssignment) validateGetStringMapAttributeParam
 }
 
 func (m *jsiiProxy_MarketplaceRoleAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MarketplaceRoleAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

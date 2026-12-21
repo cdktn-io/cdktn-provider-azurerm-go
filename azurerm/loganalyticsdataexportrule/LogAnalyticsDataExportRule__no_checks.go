@@ -7,6 +7,10 @@ package loganalyticsdataexportrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsDataExportRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsDataExportRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsDataExportRule) validateGetStringMapAttributePara
 }
 
 func (l *jsiiProxy_LogAnalyticsDataExportRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsDataExportRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

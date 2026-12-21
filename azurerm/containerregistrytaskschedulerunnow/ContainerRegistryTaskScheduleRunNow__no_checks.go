@@ -7,6 +7,10 @@ package containerregistrytaskschedulerunnow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerRegistryTaskScheduleRunNow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerRegistryTaskScheduleRunNow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerRegistryTaskScheduleRunNow) validateGetStringMapAttr
 }
 
 func (c *jsiiProxy_ContainerRegistryTaskScheduleRunNow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerRegistryTaskScheduleRunNow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

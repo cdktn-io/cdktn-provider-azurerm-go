@@ -7,6 +7,10 @@ package springcloudstorage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudStorage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudStorage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudStorage) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_SpringCloudStorage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudStorage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

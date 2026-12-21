@@ -7,6 +7,10 @@ package netappvolumegroupsaphana
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappVolumeGroupSapHana) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappVolumeGroupSapHana) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappVolumeGroupSapHana) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NetappVolumeGroupSapHana) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappVolumeGroupSapHana) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

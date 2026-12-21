@@ -7,6 +7,10 @@ package resourceproviderregistration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceProviderRegistration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceProviderRegistration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceProviderRegistration) validateGetStringMapAttributePa
 }
 
 func (r *jsiiProxy_ResourceProviderRegistration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceProviderRegistration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

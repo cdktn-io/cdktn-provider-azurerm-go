@@ -7,6 +7,10 @@ package netappsnapshotpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappSnapshotPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappSnapshotPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappSnapshotPolicy) validateGetStringMapAttributeParameters
 }
 
 func (n *jsiiProxy_NetappSnapshotPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappSnapshotPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

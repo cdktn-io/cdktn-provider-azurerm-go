@@ -7,6 +7,10 @@ package managementgrouppolicysetdefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagementGroupPolicySetDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagementGroupPolicySetDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagementGroupPolicySetDefinition) validateGetStringMapAttri
 }
 
 func (m *jsiiProxy_ManagementGroupPolicySetDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagementGroupPolicySetDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

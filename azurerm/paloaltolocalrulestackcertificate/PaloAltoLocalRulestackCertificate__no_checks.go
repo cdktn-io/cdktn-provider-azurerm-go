@@ -7,6 +7,10 @@ package paloaltolocalrulestackcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoLocalRulestackCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoLocalRulestackCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoLocalRulestackCertificate) validateGetStringMapAttrib
 }
 
 func (p *jsiiProxy_PaloAltoLocalRulestackCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoLocalRulestackCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

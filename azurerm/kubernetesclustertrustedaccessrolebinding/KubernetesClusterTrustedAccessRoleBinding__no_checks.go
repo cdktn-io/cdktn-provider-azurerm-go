@@ -7,6 +7,10 @@ package kubernetesclustertrustedaccessrolebinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesClusterTrustedAccessRoleBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesClusterTrustedAccessRoleBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesClusterTrustedAccessRoleBinding) validateGetStringM
 }
 
 func (k *jsiiProxy_KubernetesClusterTrustedAccessRoleBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesClusterTrustedAccessRoleBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

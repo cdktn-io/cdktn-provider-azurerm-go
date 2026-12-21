@@ -7,6 +7,10 @@ package qumulofilesystem
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (q *jsiiProxy_QumuloFileSystem) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (q *jsiiProxy_QumuloFileSystem) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (q *jsiiProxy_QumuloFileSystem) validateGetStringMapAttributeParameters(ter
 }
 
 func (q *jsiiProxy_QumuloFileSystem) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (q *jsiiProxy_QumuloFileSystem) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

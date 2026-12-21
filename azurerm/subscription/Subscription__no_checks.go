@@ -7,6 +7,10 @@ package subscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_Subscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_Subscription) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_Subscription) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (s *jsiiProxy_Subscription) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_Subscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

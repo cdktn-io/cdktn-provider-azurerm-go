@@ -7,6 +7,10 @@ package streamanalyticsstreaminputiothub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StreamAnalyticsStreamInputIothub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StreamAnalyticsStreamInputIothub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StreamAnalyticsStreamInputIothub) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_StreamAnalyticsStreamInputIothub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StreamAnalyticsStreamInputIothub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

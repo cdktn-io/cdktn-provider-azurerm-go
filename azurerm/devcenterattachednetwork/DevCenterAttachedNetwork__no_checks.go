@@ -7,6 +7,10 @@ package devcenterattachednetwork
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevCenterAttachedNetwork) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevCenterAttachedNetwork) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevCenterAttachedNetwork) validateGetStringMapAttributeParame
 }
 
 func (d *jsiiProxy_DevCenterAttachedNetwork) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevCenterAttachedNetwork) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

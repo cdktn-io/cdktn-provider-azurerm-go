@@ -7,6 +7,10 @@ package springcloudcustomizedaccelerator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudCustomizedAccelerator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudCustomizedAccelerator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudCustomizedAccelerator) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SpringCloudCustomizedAccelerator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudCustomizedAccelerator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

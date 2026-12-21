@@ -7,6 +7,10 @@ package networkinterfacebackendaddresspoolassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkInterfaceBackendAddressPoolAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkInterfaceBackendAddressPoolAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkInterfaceBackendAddressPoolAssociation) validateGetStr
 }
 
 func (n *jsiiProxy_NetworkInterfaceBackendAddressPoolAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkInterfaceBackendAddressPoolAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package logicapptriggerrecurrence
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogicAppTriggerRecurrence) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogicAppTriggerRecurrence) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogicAppTriggerRecurrence) validateGetStringMapAttributeParam
 }
 
 func (l *jsiiProxy_LogicAppTriggerRecurrence) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogicAppTriggerRecurrence) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

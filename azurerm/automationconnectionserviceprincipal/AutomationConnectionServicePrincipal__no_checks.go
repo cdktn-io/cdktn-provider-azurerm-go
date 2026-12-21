@@ -7,6 +7,10 @@ package automationconnectionserviceprincipal
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationConnectionServicePrincipal) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationConnectionServicePrincipal) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationConnectionServicePrincipal) validateGetStringMapAtt
 }
 
 func (a *jsiiProxy_AutomationConnectionServicePrincipal) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationConnectionServicePrincipal) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

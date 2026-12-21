@@ -7,6 +7,10 @@ package dynatracemonitor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DynatraceMonitor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DynatraceMonitor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DynatraceMonitor) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DynatraceMonitor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DynatraceMonitor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

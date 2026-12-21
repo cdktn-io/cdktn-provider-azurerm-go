@@ -7,6 +7,10 @@ package monitorscheduledqueryrulesalertv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorScheduledQueryRulesAlertV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorScheduledQueryRulesAlertV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorScheduledQueryRulesAlertV2) validateGetStringMapAttrib
 }
 
 func (m *jsiiProxy_MonitorScheduledQueryRulesAlertV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorScheduledQueryRulesAlertV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

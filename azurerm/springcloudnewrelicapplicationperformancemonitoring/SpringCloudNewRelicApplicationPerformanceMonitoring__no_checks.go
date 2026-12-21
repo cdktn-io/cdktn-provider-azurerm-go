@@ -7,6 +7,10 @@ package springcloudnewrelicapplicationperformancemonitoring
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudNewRelicApplicationPerformanceMonitoring) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudNewRelicApplicationPerformanceMonitoring) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudNewRelicApplicationPerformanceMonitoring) validate
 }
 
 func (s *jsiiProxy_SpringCloudNewRelicApplicationPerformanceMonitoring) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudNewRelicApplicationPerformanceMonitoring) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

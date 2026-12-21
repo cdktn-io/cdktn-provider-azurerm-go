@@ -7,6 +7,10 @@ package storagedatalakegen2path
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageDataLakeGen2Path) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageDataLakeGen2Path) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageDataLakeGen2Path) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_StorageDataLakeGen2Path) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageDataLakeGen2Path) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

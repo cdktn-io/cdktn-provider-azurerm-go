@@ -7,6 +7,10 @@ package communicationserviceemaildomainassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CommunicationServiceEmailDomainAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CommunicationServiceEmailDomainAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CommunicationServiceEmailDomainAssociation) validateGetString
 }
 
 func (c *jsiiProxy_CommunicationServiceEmailDomainAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CommunicationServiceEmailDomainAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

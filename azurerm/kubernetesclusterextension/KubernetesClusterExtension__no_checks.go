@@ -7,6 +7,10 @@ package kubernetesclusterextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesClusterExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesClusterExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesClusterExtension) validateGetStringMapAttributePara
 }
 
 func (k *jsiiProxy_KubernetesClusterExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesClusterExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

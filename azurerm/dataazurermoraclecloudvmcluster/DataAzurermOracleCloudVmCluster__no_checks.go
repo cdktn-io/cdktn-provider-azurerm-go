@@ -7,6 +7,10 @@ package dataazurermoraclecloudvmcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermOracleCloudVmCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermOracleCloudVmCluster) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermOracleCloudVmCluster) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataAzurermOracleCloudVmCluster) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermOracleCloudVmCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

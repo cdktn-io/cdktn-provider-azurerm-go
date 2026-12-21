@@ -7,6 +7,10 @@ package siterecoveryvmwarereplicationpolicyassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SiteRecoveryVmwareReplicationPolicyAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SiteRecoveryVmwareReplicationPolicyAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SiteRecoveryVmwareReplicationPolicyAssociation) validateGetSt
 }
 
 func (s *jsiiProxy_SiteRecoveryVmwareReplicationPolicyAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SiteRecoveryVmwareReplicationPolicyAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

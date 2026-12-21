@@ -7,6 +7,10 @@ package monitorprivatelinkscopedservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorPrivateLinkScopedService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorPrivateLinkScopedService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitorPrivateLinkScopedService) validateGetStringMapAttribut
 }
 
 func (m *jsiiProxy_MonitorPrivateLinkScopedService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorPrivateLinkScopedService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

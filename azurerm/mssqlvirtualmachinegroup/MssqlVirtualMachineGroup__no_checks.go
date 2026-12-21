@@ -7,6 +7,10 @@ package mssqlvirtualmachinegroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlVirtualMachineGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlVirtualMachineGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlVirtualMachineGroup) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MssqlVirtualMachineGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlVirtualMachineGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

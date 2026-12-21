@@ -7,6 +7,10 @@ package arcmachineextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ArcMachineExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ArcMachineExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ArcMachineExtension) validateGetStringMapAttributeParameters(
 }
 
 func (a *jsiiProxy_ArcMachineExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ArcMachineExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

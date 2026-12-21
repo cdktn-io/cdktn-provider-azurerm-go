@@ -7,6 +7,10 @@ package pimeligibleroleassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PimEligibleRoleAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PimEligibleRoleAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PimEligibleRoleAssignment) validateGetStringMapAttributeParam
 }
 
 func (p *jsiiProxy_PimEligibleRoleAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PimEligibleRoleAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

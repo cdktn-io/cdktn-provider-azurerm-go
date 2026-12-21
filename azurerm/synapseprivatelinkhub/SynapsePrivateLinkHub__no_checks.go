@@ -7,6 +7,10 @@ package synapseprivatelinkhub
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapsePrivateLinkHub) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapsePrivateLinkHub) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapsePrivateLinkHub) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_SynapsePrivateLinkHub) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapsePrivateLinkHub) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

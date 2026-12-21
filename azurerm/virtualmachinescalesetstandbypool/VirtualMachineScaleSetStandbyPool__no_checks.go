@@ -7,6 +7,10 @@ package virtualmachinescalesetstandbypool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineScaleSetStandbyPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineScaleSetStandbyPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineScaleSetStandbyPool) validateGetStringMapAttrib
 }
 
 func (v *jsiiProxy_VirtualMachineScaleSetStandbyPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineScaleSetStandbyPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

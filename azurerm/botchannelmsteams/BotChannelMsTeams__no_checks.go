@@ -7,6 +7,10 @@ package botchannelmsteams
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelMsTeams) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelMsTeams) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelMsTeams) validateGetStringMapAttributeParameters(te
 }
 
 func (b *jsiiProxy_BotChannelMsTeams) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelMsTeams) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

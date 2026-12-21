@@ -7,6 +7,10 @@ package synapseintegrationruntimeselfhosted
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseIntegrationRuntimeSelfHosted) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseIntegrationRuntimeSelfHosted) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseIntegrationRuntimeSelfHosted) validateGetStringMapAttr
 }
 
 func (s *jsiiProxy_SynapseIntegrationRuntimeSelfHosted) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseIntegrationRuntimeSelfHosted) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

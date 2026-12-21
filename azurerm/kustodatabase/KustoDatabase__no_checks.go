@@ -7,6 +7,10 @@ package kustodatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoDatabase) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoDatabase) validateGetStringMapAttributeParameters(terraf
 }
 
 func (k *jsiiProxy_KustoDatabase) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

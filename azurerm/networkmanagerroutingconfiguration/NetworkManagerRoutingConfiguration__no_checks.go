@@ -7,6 +7,10 @@ package networkmanagerroutingconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerRoutingConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerRoutingConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerRoutingConfiguration) validateGetStringMapAttri
 }
 
 func (n *jsiiProxy_NetworkManagerRoutingConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerRoutingConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

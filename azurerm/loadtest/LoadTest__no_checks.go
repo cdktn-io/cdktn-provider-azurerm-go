@@ -7,6 +7,10 @@ package loadtest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoadTest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoadTest) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoadTest) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (l *jsiiProxy_LoadTest) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoadTest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

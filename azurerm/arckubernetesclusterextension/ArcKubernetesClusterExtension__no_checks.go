@@ -7,6 +7,10 @@ package arckubernetesclusterextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ArcKubernetesClusterExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ArcKubernetesClusterExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ArcKubernetesClusterExtension) validateGetStringMapAttributeP
 }
 
 func (a *jsiiProxy_ArcKubernetesClusterExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ArcKubernetesClusterExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

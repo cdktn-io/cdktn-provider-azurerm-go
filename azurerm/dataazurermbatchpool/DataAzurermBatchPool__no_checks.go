@@ -7,6 +7,10 @@ package dataazurermbatchpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermBatchPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermBatchPool) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermBatchPool) validateGetStringAttributeParameters(te
 }
 
 func (d *jsiiProxy_DataAzurermBatchPool) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermBatchPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

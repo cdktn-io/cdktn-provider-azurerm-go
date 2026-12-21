@@ -7,6 +7,10 @@ package portaltenantconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PortalTenantConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PortalTenantConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PortalTenantConfiguration) validateGetStringMapAttributeParam
 }
 
 func (p *jsiiProxy_PortalTenantConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PortalTenantConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

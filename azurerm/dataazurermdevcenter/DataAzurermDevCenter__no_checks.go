@@ -7,6 +7,10 @@ package dataazurermdevcenter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDevCenter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDevCenter) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDevCenter) validateGetStringAttributeParameters(te
 }
 
 func (d *jsiiProxy_DataAzurermDevCenter) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDevCenter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

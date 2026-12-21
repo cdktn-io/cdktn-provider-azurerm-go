@@ -7,6 +7,10 @@ package resourcedeploymentscriptazurepowershell
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceDeploymentScriptAzurePowerShell) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceDeploymentScriptAzurePowerShell) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceDeploymentScriptAzurePowerShell) validateGetStringMap
 }
 
 func (r *jsiiProxy_ResourceDeploymentScriptAzurePowerShell) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceDeploymentScriptAzurePowerShell) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

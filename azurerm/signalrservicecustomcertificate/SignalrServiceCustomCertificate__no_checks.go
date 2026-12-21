@@ -7,6 +7,10 @@ package signalrservicecustomcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SignalrServiceCustomCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SignalrServiceCustomCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SignalrServiceCustomCertificate) validateGetStringMapAttribut
 }
 
 func (s *jsiiProxy_SignalrServiceCustomCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SignalrServiceCustomCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

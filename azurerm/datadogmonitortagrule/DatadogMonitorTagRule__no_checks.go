@@ -7,6 +7,10 @@ package datadogmonitortagrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatadogMonitorTagRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatadogMonitorTagRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatadogMonitorTagRule) validateGetStringMapAttributeParameter
 }
 
 func (d *jsiiProxy_DatadogMonitorTagRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatadogMonitorTagRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

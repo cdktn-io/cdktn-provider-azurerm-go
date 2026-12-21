@@ -7,6 +7,10 @@ package loganalyticscluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsCluster) validateGetStringMapAttributeParameters(
 }
 
 func (l *jsiiProxy_LogAnalyticsCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

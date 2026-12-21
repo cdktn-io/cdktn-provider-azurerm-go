@@ -7,6 +7,10 @@ package databricksworkspacerootdbfscustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabricksWorkspaceRootDbfsCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabricksWorkspaceRootDbfsCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabricksWorkspaceRootDbfsCustomerManagedKey) validateGetStr
 }
 
 func (d *jsiiProxy_DatabricksWorkspaceRootDbfsCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabricksWorkspaceRootDbfsCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

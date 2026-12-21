@@ -7,6 +7,10 @@ package lbnatpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LbNatPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LbNatPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LbNatPool) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (l *jsiiProxy_LbNatPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LbNatPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

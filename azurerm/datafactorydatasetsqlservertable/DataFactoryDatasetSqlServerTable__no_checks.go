@@ -7,6 +7,10 @@ package datafactorydatasetsqlservertable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryDatasetSqlServerTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryDatasetSqlServerTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryDatasetSqlServerTable) validateGetStringMapAttribu
 }
 
 func (d *jsiiProxy_DataFactoryDatasetSqlServerTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryDatasetSqlServerTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

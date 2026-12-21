@@ -7,6 +7,10 @@ package dataazurermoracleautonomousdatabasebackup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseBackup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseBackup) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseBackup) validateGetStringA
 }
 
 func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseBackup) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermOracleAutonomousDatabaseBackup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

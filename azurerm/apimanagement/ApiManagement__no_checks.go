@@ -7,6 +7,10 @@ package apimanagement
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagement) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagement) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagement) validateGetStringMapAttributeParameters(terraf
 }
 
 func (a *jsiiProxy_ApiManagement) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagement) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

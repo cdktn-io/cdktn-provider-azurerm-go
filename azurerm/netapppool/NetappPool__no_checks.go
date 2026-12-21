@@ -7,6 +7,10 @@ package netapppool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappPool) validateGetStringMapAttributeParameters(terraform
 }
 
 func (n *jsiiProxy_NetappPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

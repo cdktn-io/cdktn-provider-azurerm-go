@@ -7,6 +7,10 @@ package networkddosprotectionplan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkDdosProtectionPlan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkDdosProtectionPlan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkDdosProtectionPlan) validateGetStringMapAttributeParam
 }
 
 func (n *jsiiProxy_NetworkDdosProtectionPlan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkDdosProtectionPlan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

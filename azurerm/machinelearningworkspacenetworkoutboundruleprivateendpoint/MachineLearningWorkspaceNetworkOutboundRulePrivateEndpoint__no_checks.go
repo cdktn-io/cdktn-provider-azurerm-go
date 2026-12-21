@@ -7,6 +7,10 @@ package machinelearningworkspacenetworkoutboundruleprivateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRulePrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRulePrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRulePrivateEndpoint) v
 }
 
 func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRulePrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningWorkspaceNetworkOutboundRulePrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package sentinelautomationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelAutomationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelAutomationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelAutomationRule) validateGetStringMapAttributeParamete
 }
 
 func (s *jsiiProxy_SentinelAutomationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelAutomationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

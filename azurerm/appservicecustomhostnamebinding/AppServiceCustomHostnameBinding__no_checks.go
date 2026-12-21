@@ -7,6 +7,10 @@ package appservicecustomhostnamebinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppServiceCustomHostnameBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppServiceCustomHostnameBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppServiceCustomHostnameBinding) validateGetStringMapAttribut
 }
 
 func (a *jsiiProxy_AppServiceCustomHostnameBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppServiceCustomHostnameBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

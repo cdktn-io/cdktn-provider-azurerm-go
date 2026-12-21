@@ -7,6 +7,10 @@ package backuppolicyvmworkload
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BackupPolicyVmWorkload) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BackupPolicyVmWorkload) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BackupPolicyVmWorkload) validateGetStringMapAttributeParamete
 }
 
 func (b *jsiiProxy_BackupPolicyVmWorkload) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BackupPolicyVmWorkload) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

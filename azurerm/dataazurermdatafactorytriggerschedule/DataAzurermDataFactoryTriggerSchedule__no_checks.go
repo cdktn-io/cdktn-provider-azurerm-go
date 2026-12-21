@@ -7,6 +7,10 @@ package dataazurermdatafactorytriggerschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDataFactoryTriggerSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDataFactoryTriggerSchedule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDataFactoryTriggerSchedule) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataAzurermDataFactoryTriggerSchedule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDataFactoryTriggerSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

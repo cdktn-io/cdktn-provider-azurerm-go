@@ -7,6 +7,10 @@ package devcentergallery
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevCenterGallery) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevCenterGallery) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevCenterGallery) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DevCenterGallery) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevCenterGallery) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

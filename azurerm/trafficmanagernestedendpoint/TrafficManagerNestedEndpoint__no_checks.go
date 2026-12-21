@@ -7,6 +7,10 @@ package trafficmanagernestedendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TrafficManagerNestedEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TrafficManagerNestedEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TrafficManagerNestedEndpoint) validateGetStringMapAttributePa
 }
 
 func (t *jsiiProxy_TrafficManagerNestedEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TrafficManagerNestedEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

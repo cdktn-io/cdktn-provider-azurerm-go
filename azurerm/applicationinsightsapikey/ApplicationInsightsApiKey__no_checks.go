@@ -7,6 +7,10 @@ package applicationinsightsapikey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationInsightsApiKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationInsightsApiKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationInsightsApiKey) validateGetStringMapAttributeParam
 }
 
 func (a *jsiiProxy_ApplicationInsightsApiKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationInsightsApiKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

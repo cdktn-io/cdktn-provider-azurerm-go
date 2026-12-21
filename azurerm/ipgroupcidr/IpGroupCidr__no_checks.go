@@ -7,6 +7,10 @@ package ipgroupcidr
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IpGroupCidr) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IpGroupCidr) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IpGroupCidr) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (i *jsiiProxy_IpGroupCidr) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IpGroupCidr) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

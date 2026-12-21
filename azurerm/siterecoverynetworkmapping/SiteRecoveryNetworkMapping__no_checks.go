@@ -7,6 +7,10 @@ package siterecoverynetworkmapping
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SiteRecoveryNetworkMapping) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SiteRecoveryNetworkMapping) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SiteRecoveryNetworkMapping) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_SiteRecoveryNetworkMapping) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SiteRecoveryNetworkMapping) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

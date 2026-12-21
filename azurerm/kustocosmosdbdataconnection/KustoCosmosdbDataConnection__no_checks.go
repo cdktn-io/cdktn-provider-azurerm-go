@@ -7,6 +7,10 @@ package kustocosmosdbdataconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KustoCosmosdbDataConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KustoCosmosdbDataConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KustoCosmosdbDataConnection) validateGetStringMapAttributePar
 }
 
 func (k *jsiiProxy_KustoCosmosdbDataConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KustoCosmosdbDataConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

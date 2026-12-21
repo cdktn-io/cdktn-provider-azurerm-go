@@ -7,6 +7,10 @@ package ephemeralazurermkeyvaultsecret
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EphemeralAzurermKeyVaultSecret) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EphemeralAzurermKeyVaultSecret) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }

@@ -7,6 +7,10 @@ package mssqljobagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlJobAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlJobAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlJobAgent) validateGetStringMapAttributeParameters(terraf
 }
 
 func (m *jsiiProxy_MssqlJobAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlJobAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

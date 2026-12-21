@@ -7,6 +7,10 @@ package redhatopenshiftcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RedhatOpenshiftCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RedhatOpenshiftCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RedhatOpenshiftCluster) validateGetStringMapAttributeParamete
 }
 
 func (r *jsiiProxy_RedhatOpenshiftCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RedhatOpenshiftCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package sentineldataconnectoriot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorIot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorIot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorIot) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SentinelDataConnectorIot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorIot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

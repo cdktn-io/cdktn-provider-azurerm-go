@@ -7,6 +7,10 @@ package natgateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NatGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NatGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NatGateway) validateGetStringMapAttributeParameters(terraform
 }
 
 func (n *jsiiProxy_NatGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NatGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataazurermlogicappintegrationaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermLogicAppIntegrationAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermLogicAppIntegrationAccount) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermLogicAppIntegrationAccount) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataAzurermLogicAppIntegrationAccount) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermLogicAppIntegrationAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

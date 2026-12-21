@@ -7,6 +7,10 @@ package oracleexadatainfrastructure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleExadataInfrastructure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleExadataInfrastructure) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleExadataInfrastructure) validateGetStringMapAttributePar
 }
 
 func (o *jsiiProxy_OracleExadataInfrastructure) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleExadataInfrastructure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

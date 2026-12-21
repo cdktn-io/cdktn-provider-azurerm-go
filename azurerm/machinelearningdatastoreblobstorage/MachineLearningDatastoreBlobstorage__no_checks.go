@@ -7,6 +7,10 @@ package machinelearningdatastoreblobstorage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningDatastoreBlobstorage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningDatastoreBlobstorage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningDatastoreBlobstorage) validateGetStringMapAttr
 }
 
 func (m *jsiiProxy_MachineLearningDatastoreBlobstorage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningDatastoreBlobstorage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

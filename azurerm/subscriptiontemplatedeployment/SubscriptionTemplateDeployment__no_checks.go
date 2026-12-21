@@ -7,6 +7,10 @@ package subscriptiontemplatedeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SubscriptionTemplateDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SubscriptionTemplateDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SubscriptionTemplateDeployment) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SubscriptionTemplateDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SubscriptionTemplateDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

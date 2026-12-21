@@ -7,6 +7,10 @@ package cognitiveaccountconnectioncustomkeys
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CognitiveAccountConnectionCustomKeys) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CognitiveAccountConnectionCustomKeys) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CognitiveAccountConnectionCustomKeys) validateGetStringMapAtt
 }
 
 func (c *jsiiProxy_CognitiveAccountConnectionCustomKeys) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CognitiveAccountConnectionCustomKeys) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

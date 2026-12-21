@@ -7,6 +7,10 @@ package datafactoryintegrationruntimeazure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzure) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzure) validateGetStringMapAttri
 }
 
 func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzure) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryIntegrationRuntimeAzure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

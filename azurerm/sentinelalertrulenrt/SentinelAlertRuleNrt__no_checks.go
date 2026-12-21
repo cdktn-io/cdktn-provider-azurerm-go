@@ -7,6 +7,10 @@ package sentinelalertrulenrt
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelAlertRuleNrt) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelAlertRuleNrt) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelAlertRuleNrt) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_SentinelAlertRuleNrt) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelAlertRuleNrt) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

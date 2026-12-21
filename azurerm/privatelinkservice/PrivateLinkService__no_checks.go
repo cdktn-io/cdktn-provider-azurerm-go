@@ -7,6 +7,10 @@ package privatelinkservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateLinkService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateLinkService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateLinkService) validateGetStringMapAttributeParameters(t
 }
 
 func (p *jsiiProxy_PrivateLinkService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateLinkService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

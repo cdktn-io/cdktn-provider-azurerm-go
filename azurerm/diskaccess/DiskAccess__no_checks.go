@@ -7,6 +7,10 @@ package diskaccess
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiskAccess) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiskAccess) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiskAccess) validateGetStringMapAttributeParameters(terraform
 }
 
 func (d *jsiiProxy_DiskAccess) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiskAccess) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

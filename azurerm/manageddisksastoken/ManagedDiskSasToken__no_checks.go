@@ -7,6 +7,10 @@ package manageddisksastoken
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedDiskSasToken) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedDiskSasToken) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedDiskSasToken) validateGetStringMapAttributeParameters(
 }
 
 func (m *jsiiProxy_ManagedDiskSasToken) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedDiskSasToken) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

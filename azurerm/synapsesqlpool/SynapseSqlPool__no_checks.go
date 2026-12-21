@@ -7,6 +7,10 @@ package synapsesqlpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseSqlPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseSqlPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseSqlPool) validateGetStringMapAttributeParameters(terra
 }
 
 func (s *jsiiProxy_SynapseSqlPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseSqlPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package availabilityset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AvailabilitySet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AvailabilitySet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AvailabilitySet) validateGetStringMapAttributeParameters(terr
 }
 
 func (a *jsiiProxy_AvailabilitySet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AvailabilitySet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

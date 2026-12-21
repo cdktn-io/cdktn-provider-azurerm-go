@@ -7,6 +7,10 @@ package mssqlservertransparentdataencryption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlServerTransparentDataEncryption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlServerTransparentDataEncryption) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlServerTransparentDataEncryption) validateGetStringMapAtt
 }
 
 func (m *jsiiProxy_MssqlServerTransparentDataEncryption) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlServerTransparentDataEncryption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

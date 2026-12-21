@@ -7,6 +7,10 @@ package dataazurermsharedimageversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermSharedImageVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermSharedImageVersion) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermSharedImageVersion) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataAzurermSharedImageVersion) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermSharedImageVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

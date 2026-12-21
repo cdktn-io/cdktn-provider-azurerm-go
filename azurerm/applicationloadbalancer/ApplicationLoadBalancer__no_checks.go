@@ -7,6 +7,10 @@ package applicationloadbalancer
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationLoadBalancer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationLoadBalancer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationLoadBalancer) validateGetStringMapAttributeParamet
 }
 
 func (a *jsiiProxy_ApplicationLoadBalancer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationLoadBalancer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

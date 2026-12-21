@@ -7,6 +7,10 @@ package routefilter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RouteFilter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RouteFilter) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RouteFilter) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (r *jsiiProxy_RouteFilter) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RouteFilter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

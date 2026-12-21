@@ -7,6 +7,10 @@ package mssqlservermicrosoftsupportauditingpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlServerMicrosoftSupportAuditingPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlServerMicrosoftSupportAuditingPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlServerMicrosoftSupportAuditingPolicy) validateGetStringM
 }
 
 func (m *jsiiProxy_MssqlServerMicrosoftSupportAuditingPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlServerMicrosoftSupportAuditingPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

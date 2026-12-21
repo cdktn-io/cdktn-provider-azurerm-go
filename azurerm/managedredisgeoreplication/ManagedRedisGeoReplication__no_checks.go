@@ -7,6 +7,10 @@ package managedredisgeoreplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedRedisGeoReplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedRedisGeoReplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedRedisGeoReplication) validateGetStringMapAttributePara
 }
 
 func (m *jsiiProxy_ManagedRedisGeoReplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedRedisGeoReplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

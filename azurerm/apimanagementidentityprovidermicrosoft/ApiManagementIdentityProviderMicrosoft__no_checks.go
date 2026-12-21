@@ -7,6 +7,10 @@ package apimanagementidentityprovidermicrosoft
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementIdentityProviderMicrosoft) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementIdentityProviderMicrosoft) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementIdentityProviderMicrosoft) validateGetStringMapA
 }
 
 func (a *jsiiProxy_ApiManagementIdentityProviderMicrosoft) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementIdentityProviderMicrosoft) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

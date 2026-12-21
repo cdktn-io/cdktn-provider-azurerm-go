@@ -7,6 +7,10 @@ package expressrouteport
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ExpressRoutePort) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ExpressRoutePort) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ExpressRoutePort) validateGetStringMapAttributeParameters(ter
 }
 
 func (e *jsiiProxy_ExpressRoutePort) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ExpressRoutePort) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

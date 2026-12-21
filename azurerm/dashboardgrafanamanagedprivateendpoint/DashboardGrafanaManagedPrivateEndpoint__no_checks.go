@@ -7,6 +7,10 @@ package dashboardgrafanamanagedprivateendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DashboardGrafanaManagedPrivateEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardGrafanaManagedPrivateEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DashboardGrafanaManagedPrivateEndpoint) validateGetStringMapA
 }
 
 func (d *jsiiProxy_DashboardGrafanaManagedPrivateEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardGrafanaManagedPrivateEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

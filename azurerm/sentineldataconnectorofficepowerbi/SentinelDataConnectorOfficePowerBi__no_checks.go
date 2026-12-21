@@ -7,6 +7,10 @@ package sentineldataconnectorofficepowerbi
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorOfficePowerBi) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorOfficePowerBi) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorOfficePowerBi) validateGetStringMapAttri
 }
 
 func (s *jsiiProxy_SentinelDataConnectorOfficePowerBi) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorOfficePowerBi) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataazurermnetappvolume
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermNetappVolume) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermNetappVolume) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermNetappVolume) validateGetStringAttributeParameters
 }
 
 func (d *jsiiProxy_DataAzurermNetappVolume) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermNetappVolume) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

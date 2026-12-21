@@ -7,6 +7,10 @@ package frontdoor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_Frontdoor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_Frontdoor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_Frontdoor) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (f *jsiiProxy_Frontdoor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_Frontdoor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

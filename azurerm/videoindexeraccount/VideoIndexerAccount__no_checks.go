@@ -7,6 +7,10 @@ package videoindexeraccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VideoIndexerAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VideoIndexerAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VideoIndexerAccount) validateGetStringMapAttributeParameters(
 }
 
 func (v *jsiiProxy_VideoIndexerAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VideoIndexerAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

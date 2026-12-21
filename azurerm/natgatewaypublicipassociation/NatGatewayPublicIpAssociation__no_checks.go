@@ -7,6 +7,10 @@ package natgatewaypublicipassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NatGatewayPublicIpAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NatGatewayPublicIpAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NatGatewayPublicIpAssociation) validateGetStringMapAttributeP
 }
 
 func (n *jsiiProxy_NatGatewayPublicIpAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NatGatewayPublicIpAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package rediscacheaccesspolicyassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RedisCacheAccessPolicyAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RedisCacheAccessPolicyAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RedisCacheAccessPolicyAssignment) validateGetStringMapAttribu
 }
 
 func (r *jsiiProxy_RedisCacheAccessPolicyAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RedisCacheAccessPolicyAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

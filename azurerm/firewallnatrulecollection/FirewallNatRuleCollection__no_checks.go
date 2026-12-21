@@ -7,6 +7,10 @@ package firewallnatrulecollection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirewallNatRuleCollection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirewallNatRuleCollection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirewallNatRuleCollection) validateGetStringMapAttributeParam
 }
 
 func (f *jsiiProxy_FirewallNatRuleCollection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirewallNatRuleCollection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package synapsesqlpoolsecurityalertpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseSqlPoolSecurityAlertPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseSqlPoolSecurityAlertPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseSqlPoolSecurityAlertPolicy) validateGetStringMapAttrib
 }
 
 func (s *jsiiProxy_SynapseSqlPoolSecurityAlertPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseSqlPoolSecurityAlertPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

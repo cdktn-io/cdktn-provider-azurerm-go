@@ -7,6 +7,10 @@ package devtestschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevTestSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevTestSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevTestSchedule) validateGetStringMapAttributeParameters(terr
 }
 
 func (d *jsiiProxy_DevTestSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevTestSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

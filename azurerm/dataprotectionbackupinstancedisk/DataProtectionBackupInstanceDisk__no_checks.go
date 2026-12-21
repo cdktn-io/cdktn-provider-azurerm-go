@@ -7,6 +7,10 @@ package dataprotectionbackupinstancedisk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupInstanceDisk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupInstanceDisk) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupInstanceDisk) validateGetStringMapAttribu
 }
 
 func (d *jsiiProxy_DataProtectionBackupInstanceDisk) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupInstanceDisk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

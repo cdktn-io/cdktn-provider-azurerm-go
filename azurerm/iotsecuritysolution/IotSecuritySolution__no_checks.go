@@ -7,6 +7,10 @@ package iotsecuritysolution
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IotSecuritySolution) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IotSecuritySolution) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IotSecuritySolution) validateGetStringMapAttributeParameters(
 }
 
 func (i *jsiiProxy_IotSecuritySolution) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IotSecuritySolution) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

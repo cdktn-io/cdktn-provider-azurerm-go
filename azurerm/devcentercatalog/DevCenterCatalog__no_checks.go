@@ -7,6 +7,10 @@ package devcentercatalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevCenterCatalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevCenterCatalog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevCenterCatalog) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DevCenterCatalog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevCenterCatalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

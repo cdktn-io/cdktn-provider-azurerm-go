@@ -7,6 +7,10 @@ package recoveryservicesvault
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RecoveryServicesVault) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RecoveryServicesVault) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RecoveryServicesVault) validateGetStringMapAttributeParameter
 }
 
 func (r *jsiiProxy_RecoveryServicesVault) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RecoveryServicesVault) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

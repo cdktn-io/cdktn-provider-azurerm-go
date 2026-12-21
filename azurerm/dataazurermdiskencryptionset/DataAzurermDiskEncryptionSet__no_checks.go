@@ -7,6 +7,10 @@ package dataazurermdiskencryptionset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermDiskEncryptionSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermDiskEncryptionSet) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermDiskEncryptionSet) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataAzurermDiskEncryptionSet) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermDiskEncryptionSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

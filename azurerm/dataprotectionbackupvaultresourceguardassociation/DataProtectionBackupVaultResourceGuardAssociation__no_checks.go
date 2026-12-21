@@ -7,6 +7,10 @@ package dataprotectionbackupvaultresourceguardassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) validateGe
 }
 
 func (d *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupVaultResourceGuardAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

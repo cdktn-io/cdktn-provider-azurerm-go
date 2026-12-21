@@ -7,6 +7,10 @@ package privatednsresolverdnsforwardingruleset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateDnsResolverDnsForwardingRuleset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateDnsResolverDnsForwardingRuleset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateDnsResolverDnsForwardingRuleset) validateGetStringMapA
 }
 
 func (p *jsiiProxy_PrivateDnsResolverDnsForwardingRuleset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateDnsResolverDnsForwardingRuleset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package apimanagementworkspaceapiversionset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementWorkspaceApiVersionSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementWorkspaceApiVersionSet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementWorkspaceApiVersionSet) validateGetStringMapAttr
 }
 
 func (a *jsiiProxy_ApiManagementWorkspaceApiVersionSet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementWorkspaceApiVersionSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

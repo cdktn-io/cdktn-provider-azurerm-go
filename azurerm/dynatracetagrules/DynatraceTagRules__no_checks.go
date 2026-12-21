@@ -7,6 +7,10 @@ package dynatracetagrules
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DynatraceTagRules) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DynatraceTagRules) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DynatraceTagRules) validateGetStringMapAttributeParameters(te
 }
 
 func (d *jsiiProxy_DynatraceTagRules) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DynatraceTagRules) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

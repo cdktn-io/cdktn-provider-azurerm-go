@@ -7,6 +7,10 @@ package dataazurermconsumptionbudgetsubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermConsumptionBudgetSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermConsumptionBudgetSubscription) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermConsumptionBudgetSubscription) validateGetStringAt
 }
 
 func (d *jsiiProxy_DataAzurermConsumptionBudgetSubscription) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermConsumptionBudgetSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

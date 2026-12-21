@@ -7,6 +7,10 @@ package healthbot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_Healthbot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_Healthbot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_Healthbot) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (h *jsiiProxy_Healthbot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_Healthbot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

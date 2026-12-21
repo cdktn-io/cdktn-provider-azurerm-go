@@ -7,6 +7,10 @@ package datasharedatasetdatalakegen2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataShareDatasetDataLakeGen2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataShareDatasetDataLakeGen2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataShareDatasetDataLakeGen2) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataShareDatasetDataLakeGen2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataShareDatasetDataLakeGen2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

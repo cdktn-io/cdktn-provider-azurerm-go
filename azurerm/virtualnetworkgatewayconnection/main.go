@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.virtualNetworkGatewayConnection.VirtualNetworkGatewayConnection",
 		reflect.TypeOf((*VirtualNetworkGatewayConnection)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "authorizationKey", GoGetter: "AuthorizationKey"},
@@ -57,6 +58,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "ingressNatRuleIds", GoGetter: "IngressNatRuleIds"},
 			_jsii_.MemberProperty{JsiiProperty: "ingressNatRuleIdsInput", GoGetter: "IngressNatRuleIdsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "ipsecPolicy", GoGetter: "IpsecPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "ipsecPolicyInput", GoGetter: "IpsecPolicyInput"},

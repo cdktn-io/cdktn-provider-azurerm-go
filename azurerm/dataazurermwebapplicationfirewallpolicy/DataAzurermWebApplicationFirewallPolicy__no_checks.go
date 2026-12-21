@@ -7,6 +7,10 @@ package dataazurermwebapplicationfirewallpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermWebApplicationFirewallPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermWebApplicationFirewallPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermWebApplicationFirewallPolicy) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataAzurermWebApplicationFirewallPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermWebApplicationFirewallPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

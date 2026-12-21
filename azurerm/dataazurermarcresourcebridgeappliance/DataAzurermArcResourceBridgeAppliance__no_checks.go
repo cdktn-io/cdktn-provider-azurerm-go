@@ -7,6 +7,10 @@ package dataazurermarcresourcebridgeappliance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermArcResourceBridgeAppliance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermArcResourceBridgeAppliance) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermArcResourceBridgeAppliance) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataAzurermArcResourceBridgeAppliance) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermArcResourceBridgeAppliance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

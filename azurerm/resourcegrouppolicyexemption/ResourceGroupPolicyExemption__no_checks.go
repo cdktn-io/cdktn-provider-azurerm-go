@@ -7,6 +7,10 @@ package resourcegrouppolicyexemption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceGroupPolicyExemption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceGroupPolicyExemption) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceGroupPolicyExemption) validateGetStringMapAttributePa
 }
 
 func (r *jsiiProxy_ResourceGroupPolicyExemption) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceGroupPolicyExemption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

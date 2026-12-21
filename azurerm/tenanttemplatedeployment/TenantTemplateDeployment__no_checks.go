@@ -7,6 +7,10 @@ package tenanttemplatedeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TenantTemplateDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TenantTemplateDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TenantTemplateDeployment) validateGetStringMapAttributeParame
 }
 
 func (t *jsiiProxy_TenantTemplateDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TenantTemplateDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

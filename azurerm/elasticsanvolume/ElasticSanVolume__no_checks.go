@@ -7,6 +7,10 @@ package elasticsanvolume
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ElasticSanVolume) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ElasticSanVolume) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ElasticSanVolume) validateGetStringMapAttributeParameters(ter
 }
 
 func (e *jsiiProxy_ElasticSanVolume) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ElasticSanVolume) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

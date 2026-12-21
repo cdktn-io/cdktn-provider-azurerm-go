@@ -7,6 +7,10 @@ package relayhybridconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RelayHybridConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RelayHybridConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RelayHybridConnection) validateGetStringMapAttributeParameter
 }
 
 func (r *jsiiProxy_RelayHybridConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RelayHybridConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

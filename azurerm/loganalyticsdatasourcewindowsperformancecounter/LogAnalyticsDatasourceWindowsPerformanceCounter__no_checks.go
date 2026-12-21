@@ -7,6 +7,10 @@ package loganalyticsdatasourcewindowsperformancecounter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsDatasourceWindowsPerformanceCounter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsDatasourceWindowsPerformanceCounter) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsDatasourceWindowsPerformanceCounter) validateGetS
 }
 
 func (l *jsiiProxy_LogAnalyticsDatasourceWindowsPerformanceCounter) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsDatasourceWindowsPerformanceCounter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

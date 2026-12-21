@@ -7,6 +7,10 @@ package datashareaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataShareAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataShareAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataShareAccount) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DataShareAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataShareAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

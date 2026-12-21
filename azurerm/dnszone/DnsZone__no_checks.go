@@ -7,6 +7,10 @@ package dnszone
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DnsZone) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DnsZone) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DnsZone) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (d *jsiiProxy_DnsZone) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DnsZone) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

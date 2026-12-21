@@ -7,6 +7,10 @@ package botchanneldirectlinespeech
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelDirectLineSpeech) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelDirectLineSpeech) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelDirectLineSpeech) validateGetStringMapAttributePara
 }
 
 func (b *jsiiProxy_BotChannelDirectLineSpeech) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelDirectLineSpeech) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

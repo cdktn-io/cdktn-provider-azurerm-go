@@ -7,6 +7,10 @@ package stackhcicluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StackHciCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StackHciCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StackHciCluster) validateGetStringMapAttributeParameters(terr
 }
 
 func (s *jsiiProxy_StackHciCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StackHciCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

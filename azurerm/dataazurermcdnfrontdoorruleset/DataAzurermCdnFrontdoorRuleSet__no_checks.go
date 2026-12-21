@@ -7,6 +7,10 @@ package dataazurermcdnfrontdoorruleset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermCdnFrontdoorRuleSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermCdnFrontdoorRuleSet) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermCdnFrontdoorRuleSet) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataAzurermCdnFrontdoorRuleSet) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermCdnFrontdoorRuleSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

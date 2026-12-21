@@ -7,6 +7,10 @@ package devtestpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DevTestPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DevTestPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DevTestPolicy) validateGetStringMapAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DevTestPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DevTestPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

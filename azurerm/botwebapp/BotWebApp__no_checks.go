@@ -7,6 +7,10 @@ package botwebapp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotWebApp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotWebApp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotWebApp) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (b *jsiiProxy_BotWebApp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotWebApp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

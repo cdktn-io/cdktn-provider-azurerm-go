@@ -7,6 +7,10 @@ package botconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotConnection) validateGetStringMapAttributeParameters(terraf
 }
 
 func (b *jsiiProxy_BotConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

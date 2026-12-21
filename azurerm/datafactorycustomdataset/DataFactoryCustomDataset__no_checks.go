@@ -7,6 +7,10 @@ package datafactorycustomdataset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryCustomDataset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryCustomDataset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryCustomDataset) validateGetStringMapAttributeParame
 }
 
 func (d *jsiiProxy_DataFactoryCustomDataset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryCustomDataset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

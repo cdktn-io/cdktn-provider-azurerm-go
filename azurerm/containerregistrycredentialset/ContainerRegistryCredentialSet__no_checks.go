@@ -7,6 +7,10 @@ package containerregistrycredentialset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerRegistryCredentialSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerRegistryCredentialSet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerRegistryCredentialSet) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_ContainerRegistryCredentialSet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerRegistryCredentialSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

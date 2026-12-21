@@ -7,6 +7,10 @@ package appservicecertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppServiceCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppServiceCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppServiceCertificate) validateGetStringMapAttributeParameter
 }
 
 func (a *jsiiProxy_AppServiceCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppServiceCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package oracleautonomousdatabasebackup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleAutonomousDatabaseBackup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleAutonomousDatabaseBackup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleAutonomousDatabaseBackup) validateGetStringMapAttribute
 }
 
 func (o *jsiiProxy_OracleAutonomousDatabaseBackup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleAutonomousDatabaseBackup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

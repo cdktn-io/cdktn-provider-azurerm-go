@@ -7,6 +7,10 @@ package cdnprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CdnProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CdnProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CdnProfile) validateGetStringMapAttributeParameters(terraform
 }
 
 func (c *jsiiProxy_CdnProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CdnProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

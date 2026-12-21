@@ -7,6 +7,10 @@ package galleryapplicationversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GalleryApplicationVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GalleryApplicationVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GalleryApplicationVersion) validateGetStringMapAttributeParam
 }
 
 func (g *jsiiProxy_GalleryApplicationVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GalleryApplicationVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

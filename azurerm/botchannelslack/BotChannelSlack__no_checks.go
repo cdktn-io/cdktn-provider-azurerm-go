@@ -7,6 +7,10 @@ package botchannelslack
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotChannelSlack) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotChannelSlack) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotChannelSlack) validateGetStringMapAttributeParameters(terr
 }
 
 func (b *jsiiProxy_BotChannelSlack) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotChannelSlack) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

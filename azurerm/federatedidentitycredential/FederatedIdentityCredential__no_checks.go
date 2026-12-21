@@ -7,6 +7,10 @@ package federatedidentitycredential
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FederatedIdentityCredential) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FederatedIdentityCredential) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FederatedIdentityCredential) validateGetStringMapAttributePar
 }
 
 func (f *jsiiProxy_FederatedIdentityCredential) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FederatedIdentityCredential) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

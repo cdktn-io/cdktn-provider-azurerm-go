@@ -7,6 +7,10 @@ package networkmanageripampoolstaticcidr
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerIpamPoolStaticCidr) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerIpamPoolStaticCidr) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerIpamPoolStaticCidr) validateGetStringMapAttribu
 }
 
 func (n *jsiiProxy_NetworkManagerIpamPoolStaticCidr) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerIpamPoolStaticCidr) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

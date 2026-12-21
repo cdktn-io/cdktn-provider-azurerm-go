@@ -7,6 +7,10 @@ package virtualmachinedatadiskattachment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineDataDiskAttachment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineDataDiskAttachment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineDataDiskAttachment) validateGetStringMapAttribu
 }
 
 func (v *jsiiProxy_VirtualMachineDataDiskAttachment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineDataDiskAttachment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

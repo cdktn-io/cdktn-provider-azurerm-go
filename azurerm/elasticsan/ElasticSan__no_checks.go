@@ -7,6 +7,10 @@ package elasticsan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ElasticSan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ElasticSan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ElasticSan) validateGetStringMapAttributeParameters(terraform
 }
 
 func (e *jsiiProxy_ElasticSan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ElasticSan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

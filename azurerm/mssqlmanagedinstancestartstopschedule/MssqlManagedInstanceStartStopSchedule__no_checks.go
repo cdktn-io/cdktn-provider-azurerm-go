@@ -7,6 +7,10 @@ package mssqlmanagedinstancestartstopschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlManagedInstanceStartStopSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlManagedInstanceStartStopSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlManagedInstanceStartStopSchedule) validateGetStringMapAt
 }
 
 func (m *jsiiProxy_MssqlManagedInstanceStartStopSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlManagedInstanceStartStopSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

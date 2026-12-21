@@ -7,6 +7,10 @@ package roleassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RoleAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RoleAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RoleAssignment) validateGetStringMapAttributeParameters(terra
 }
 
 func (r *jsiiProxy_RoleAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RoleAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

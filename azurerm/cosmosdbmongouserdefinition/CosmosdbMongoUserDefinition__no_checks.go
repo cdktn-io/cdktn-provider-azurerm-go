@@ -7,6 +7,10 @@ package cosmosdbmongouserdefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbMongoUserDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbMongoUserDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbMongoUserDefinition) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_CosmosdbMongoUserDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbMongoUserDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

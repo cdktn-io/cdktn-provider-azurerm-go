@@ -7,6 +7,10 @@ package applicationloadbalancersubnetassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationLoadBalancerSubnetAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationLoadBalancerSubnetAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationLoadBalancerSubnetAssociation) validateGetStringMa
 }
 
 func (a *jsiiProxy_ApplicationLoadBalancerSubnetAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationLoadBalancerSubnetAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

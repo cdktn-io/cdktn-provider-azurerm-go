@@ -7,6 +7,10 @@ package bastionhost
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BastionHost) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BastionHost) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BastionHost) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (b *jsiiProxy_BastionHost) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BastionHost) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

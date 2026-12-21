@@ -7,6 +7,10 @@ package networkmanageradminrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerAdminRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerAdminRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerAdminRule) validateGetStringMapAttributeParamet
 }
 
 func (n *jsiiProxy_NetworkManagerAdminRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerAdminRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

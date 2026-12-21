@@ -7,6 +7,10 @@ package eventhubauthorizationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventhubAuthorizationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventhubAuthorizationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventhubAuthorizationRule) validateGetStringMapAttributeParam
 }
 
 func (e *jsiiProxy_EventhubAuthorizationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventhubAuthorizationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

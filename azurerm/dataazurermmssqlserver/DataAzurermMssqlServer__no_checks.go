@@ -7,6 +7,10 @@ package dataazurermmssqlserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermMssqlServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermMssqlServer) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermMssqlServer) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataAzurermMssqlServer) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermMssqlServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package securitycenterstoragedefender
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityCenterStorageDefender) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityCenterStorageDefender) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityCenterStorageDefender) validateGetStringMapAttributeP
 }
 
 func (s *jsiiProxy_SecurityCenterStorageDefender) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityCenterStorageDefender) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

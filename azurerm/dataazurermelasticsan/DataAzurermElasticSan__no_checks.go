@@ -7,6 +7,10 @@ package dataazurermelasticsan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermElasticSan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermElasticSan) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermElasticSan) validateGetStringAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataAzurermElasticSan) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermElasticSan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

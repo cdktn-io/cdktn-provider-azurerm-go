@@ -7,6 +7,10 @@ package vpnserverconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VpnServerConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VpnServerConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VpnServerConfiguration) validateGetStringMapAttributeParamete
 }
 
 func (v *jsiiProxy_VpnServerConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VpnServerConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

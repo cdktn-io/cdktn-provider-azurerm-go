@@ -7,6 +7,10 @@ package dataazurermapimanagementapiversionset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermApiManagementApiVersionSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermApiManagementApiVersionSet) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermApiManagementApiVersionSet) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataAzurermApiManagementApiVersionSet) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermApiManagementApiVersionSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

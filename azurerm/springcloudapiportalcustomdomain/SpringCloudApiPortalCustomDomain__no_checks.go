@@ -7,6 +7,10 @@ package springcloudapiportalcustomdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpringCloudApiPortalCustomDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpringCloudApiPortalCustomDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpringCloudApiPortalCustomDomain) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SpringCloudApiPortalCustomDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpringCloudApiPortalCustomDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

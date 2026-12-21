@@ -7,6 +7,10 @@ package servicebussubscriptionrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicebusSubscriptionRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicebusSubscriptionRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicebusSubscriptionRule) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_ServicebusSubscriptionRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicebusSubscriptionRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package image
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_Image) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_Image) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_Image) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (i *jsiiProxy_Image) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_Image) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

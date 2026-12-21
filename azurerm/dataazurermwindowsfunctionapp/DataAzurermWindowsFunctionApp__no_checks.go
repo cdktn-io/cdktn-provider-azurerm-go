@@ -7,6 +7,10 @@ package dataazurermwindowsfunctionapp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermWindowsFunctionApp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermWindowsFunctionApp) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermWindowsFunctionApp) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataAzurermWindowsFunctionApp) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermWindowsFunctionApp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

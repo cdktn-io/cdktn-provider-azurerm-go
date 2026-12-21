@@ -7,6 +7,10 @@ package containerregistrycacherule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerRegistryCacheRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerRegistryCacheRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerRegistryCacheRule) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ContainerRegistryCacheRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerRegistryCacheRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

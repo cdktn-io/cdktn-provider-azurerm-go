@@ -7,6 +7,10 @@ package dataazurermkeyvaultencryptedvalue
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermKeyVaultEncryptedValue) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermKeyVaultEncryptedValue) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermKeyVaultEncryptedValue) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataAzurermKeyVaultEncryptedValue) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermKeyVaultEncryptedValue) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

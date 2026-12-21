@@ -7,6 +7,10 @@ package machinelearninginferencecluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MachineLearningInferenceCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MachineLearningInferenceCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MachineLearningInferenceCluster) validateGetStringMapAttribut
 }
 
 func (m *jsiiProxy_MachineLearningInferenceCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MachineLearningInferenceCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

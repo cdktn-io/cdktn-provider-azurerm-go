@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.firewallPolicy.FirewallPolicy",
 		reflect.TypeOf((*FirewallPolicy)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "autoLearnPrivateRangesEnabled", GoGetter: "AutoLearnPrivateRangesEnabled"},
@@ -51,6 +52,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "insights", GoGetter: "Insights"},
 			_jsii_.MemberProperty{JsiiProperty: "insightsInput", GoGetter: "InsightsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "intrusionDetection", GoGetter: "IntrusionDetection"},
 			_jsii_.MemberProperty{JsiiProperty: "intrusionDetectionInput", GoGetter: "IntrusionDetectionInput"},

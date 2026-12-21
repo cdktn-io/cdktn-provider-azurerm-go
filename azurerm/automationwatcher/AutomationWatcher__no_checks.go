@@ -7,6 +7,10 @@ package automationwatcher
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationWatcher) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationWatcher) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationWatcher) validateGetStringMapAttributeParameters(te
 }
 
 func (a *jsiiProxy_AutomationWatcher) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationWatcher) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

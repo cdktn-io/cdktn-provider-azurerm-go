@@ -7,6 +7,10 @@ package eventhubnamespacedisasterrecoveryconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventhubNamespaceDisasterRecoveryConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventhubNamespaceDisasterRecoveryConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventhubNamespaceDisasterRecoveryConfig) validateGetStringMap
 }
 
 func (e *jsiiProxy_EventhubNamespaceDisasterRecoveryConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventhubNamespaceDisasterRecoveryConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

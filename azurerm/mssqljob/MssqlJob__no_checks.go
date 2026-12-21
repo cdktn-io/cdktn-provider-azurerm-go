@@ -7,6 +7,10 @@ package mssqljob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MssqlJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MssqlJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MssqlJob) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (m *jsiiProxy_MssqlJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MssqlJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataazurermcosmosdbrestorabledatabaseaccounts
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermCosmosdbRestorableDatabaseAccounts) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermCosmosdbRestorableDatabaseAccounts) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermCosmosdbRestorableDatabaseAccounts) validateGetStr
 }
 
 func (d *jsiiProxy_DataAzurermCosmosdbRestorableDatabaseAccounts) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermCosmosdbRestorableDatabaseAccounts) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

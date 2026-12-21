@@ -7,6 +7,10 @@ package privatednsresolvervirtualnetworklink
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivateDnsResolverVirtualNetworkLink) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivateDnsResolverVirtualNetworkLink) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivateDnsResolverVirtualNetworkLink) validateGetStringMapAtt
 }
 
 func (p *jsiiProxy_PrivateDnsResolverVirtualNetworkLink) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivateDnsResolverVirtualNetworkLink) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

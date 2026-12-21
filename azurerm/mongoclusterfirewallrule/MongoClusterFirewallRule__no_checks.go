@@ -7,6 +7,10 @@ package mongoclusterfirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MongoClusterFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MongoClusterFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MongoClusterFirewallRule) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MongoClusterFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MongoClusterFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

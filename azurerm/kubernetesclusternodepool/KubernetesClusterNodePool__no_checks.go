@@ -7,6 +7,10 @@ package kubernetesclusternodepool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KubernetesClusterNodePool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KubernetesClusterNodePool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KubernetesClusterNodePool) validateGetStringMapAttributeParam
 }
 
 func (k *jsiiProxy_KubernetesClusterNodePool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KubernetesClusterNodePool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

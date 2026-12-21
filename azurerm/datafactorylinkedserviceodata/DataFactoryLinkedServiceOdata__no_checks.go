@@ -7,6 +7,10 @@ package datafactorylinkedserviceodata
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceOdata) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceOdata) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceOdata) validateGetStringMapAttributeP
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceOdata) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceOdata) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

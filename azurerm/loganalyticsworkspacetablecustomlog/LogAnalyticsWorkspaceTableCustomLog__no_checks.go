@@ -7,6 +7,10 @@ package loganalyticsworkspacetablecustomlog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsWorkspaceTableCustomLog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsWorkspaceTableCustomLog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsWorkspaceTableCustomLog) validateGetStringMapAttr
 }
 
 func (l *jsiiProxy_LogAnalyticsWorkspaceTableCustomLog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsWorkspaceTableCustomLog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

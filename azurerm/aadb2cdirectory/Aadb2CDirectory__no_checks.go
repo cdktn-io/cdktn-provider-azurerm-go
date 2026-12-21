@@ -7,6 +7,10 @@ package aadb2cdirectory
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_Aadb2CDirectory) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_Aadb2CDirectory) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_Aadb2CDirectory) validateGetStringMapAttributeParameters(terr
 }
 
 func (a *jsiiProxy_Aadb2CDirectory) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_Aadb2CDirectory) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

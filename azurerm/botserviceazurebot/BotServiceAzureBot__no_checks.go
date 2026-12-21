@@ -7,6 +7,10 @@ package botserviceazurebot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BotServiceAzureBot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BotServiceAzureBot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BotServiceAzureBot) validateGetStringMapAttributeParameters(t
 }
 
 func (b *jsiiProxy_BotServiceAzureBot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BotServiceAzureBot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

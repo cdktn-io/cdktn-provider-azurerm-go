@@ -7,6 +7,10 @@ package hdinsightinteractivequerycluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HdinsightInteractiveQueryCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HdinsightInteractiveQueryCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HdinsightInteractiveQueryCluster) validateGetStringMapAttribu
 }
 
 func (h *jsiiProxy_HdinsightInteractiveQueryCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HdinsightInteractiveQueryCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

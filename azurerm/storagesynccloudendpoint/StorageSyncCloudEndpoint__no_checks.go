@@ -7,6 +7,10 @@ package storagesynccloudendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageSyncCloudEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageSyncCloudEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageSyncCloudEndpoint) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_StorageSyncCloudEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageSyncCloudEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

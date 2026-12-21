@@ -7,6 +7,10 @@ package storageaccountcustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageAccountCustomerManagedKeyA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageAccountCustomerManagedKeyA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageAccountCustomerManagedKeyA) validateGetStringMapAttrib
 }
 
 func (s *jsiiProxy_StorageAccountCustomerManagedKeyA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageAccountCustomerManagedKeyA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

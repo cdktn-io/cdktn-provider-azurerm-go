@@ -7,6 +7,10 @@ package functionappflexconsumption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FunctionAppFlexConsumption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FunctionAppFlexConsumption) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FunctionAppFlexConsumption) validateGetStringMapAttributePara
 }
 
 func (f *jsiiProxy_FunctionAppFlexConsumption) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FunctionAppFlexConsumption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

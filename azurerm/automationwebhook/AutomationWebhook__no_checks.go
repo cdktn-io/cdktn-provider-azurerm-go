@@ -7,6 +7,10 @@ package automationwebhook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationWebhook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationWebhook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationWebhook) validateGetStringMapAttributeParameters(te
 }
 
 func (a *jsiiProxy_AutomationWebhook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationWebhook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

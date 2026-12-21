@@ -7,6 +7,10 @@ package diskencryptionset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiskEncryptionSet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiskEncryptionSet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiskEncryptionSet) validateGetStringMapAttributeParameters(te
 }
 
 func (d *jsiiProxy_DiskEncryptionSet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiskEncryptionSet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

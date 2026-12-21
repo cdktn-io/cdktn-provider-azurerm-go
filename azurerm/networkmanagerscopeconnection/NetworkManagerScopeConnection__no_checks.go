@@ -7,6 +7,10 @@ package networkmanagerscopeconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagerScopeConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagerScopeConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagerScopeConnection) validateGetStringMapAttributeP
 }
 
 func (n *jsiiProxy_NetworkManagerScopeConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagerScopeConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package nginxconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NginxConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NginxConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NginxConfiguration) validateGetStringMapAttributeParameters(t
 }
 
 func (n *jsiiProxy_NginxConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NginxConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

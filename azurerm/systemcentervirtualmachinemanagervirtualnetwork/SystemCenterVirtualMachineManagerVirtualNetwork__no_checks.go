@@ -7,6 +7,10 @@ package systemcentervirtualmachinemanagervirtualnetwork
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SystemCenterVirtualMachineManagerVirtualNetwork) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SystemCenterVirtualMachineManagerVirtualNetwork) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SystemCenterVirtualMachineManagerVirtualNetwork) validateGetS
 }
 
 func (s *jsiiProxy_SystemCenterVirtualMachineManagerVirtualNetwork) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SystemCenterVirtualMachineManagerVirtualNetwork) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

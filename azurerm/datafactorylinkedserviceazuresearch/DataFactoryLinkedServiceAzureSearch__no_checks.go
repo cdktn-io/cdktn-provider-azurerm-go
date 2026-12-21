@@ -7,6 +7,10 @@ package datafactorylinkedserviceazuresearch
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceAzureSearch) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceAzureSearch) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceAzureSearch) validateGetStringMapAttr
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceAzureSearch) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceAzureSearch) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package automationaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationAccount) validateGetStringMapAttributeParameters(te
 }
 
 func (a *jsiiProxy_AutomationAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package iothubcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IothubCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IothubCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IothubCertificate) validateGetStringMapAttributeParameters(te
 }
 
 func (i *jsiiProxy_IothubCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IothubCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.containerAppEnvironment.ContainerAppEnvironment",
 		reflect.TypeOf((*ContainerAppEnvironment)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "infrastructureResourceGroupNameInput", GoGetter: "InfrastructureResourceGroupNameInput"},
 			_jsii_.MemberProperty{JsiiProperty: "infrastructureSubnetId", GoGetter: "InfrastructureSubnetId"},
 			_jsii_.MemberProperty{JsiiProperty: "infrastructureSubnetIdInput", GoGetter: "InfrastructureSubnetIdInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "internalLoadBalancerEnabled", GoGetter: "InternalLoadBalancerEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "internalLoadBalancerEnabledInput", GoGetter: "InternalLoadBalancerEnabledInput"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},

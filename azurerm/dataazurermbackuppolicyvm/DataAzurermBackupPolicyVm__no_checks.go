@@ -7,6 +7,10 @@ package dataazurermbackuppolicyvm
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermBackupPolicyVm) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermBackupPolicyVm) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermBackupPolicyVm) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataAzurermBackupPolicyVm) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermBackupPolicyVm) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

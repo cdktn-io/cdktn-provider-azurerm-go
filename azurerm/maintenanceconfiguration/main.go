@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-azurerm.maintenanceConfiguration.MaintenanceConfiguration",
 		reflect.TypeOf((*MaintenanceConfiguration)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -41,6 +42,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "inGuestUserPatchModeInput", GoGetter: "InGuestUserPatchModeInput"},
 			_jsii_.MemberProperty{JsiiProperty: "installPatches", GoGetter: "InstallPatches"},
 			_jsii_.MemberProperty{JsiiProperty: "installPatchesInput", GoGetter: "InstallPatchesInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "location", GoGetter: "Location"},

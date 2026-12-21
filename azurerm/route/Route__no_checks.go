@@ -7,6 +7,10 @@ package route
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_Route) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_Route) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_Route) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (r *jsiiProxy_Route) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_Route) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

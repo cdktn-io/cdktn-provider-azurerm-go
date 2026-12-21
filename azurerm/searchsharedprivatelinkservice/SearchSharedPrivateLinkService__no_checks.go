@@ -7,6 +7,10 @@ package searchsharedprivatelinkservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SearchSharedPrivateLinkService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SearchSharedPrivateLinkService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SearchSharedPrivateLinkService) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SearchSharedPrivateLinkService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SearchSharedPrivateLinkService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

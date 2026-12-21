@@ -7,6 +7,10 @@ package dataazurermoracleexascaledatabasestoragevault
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermOracleExascaleDatabaseStorageVault) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermOracleExascaleDatabaseStorageVault) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermOracleExascaleDatabaseStorageVault) validateGetStr
 }
 
 func (d *jsiiProxy_DataAzurermOracleExascaleDatabaseStorageVault) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermOracleExascaleDatabaseStorageVault) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

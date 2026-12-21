@@ -7,6 +7,10 @@ package virtualmachinerestorepoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineRestorePoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineRestorePoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineRestorePoint) validateGetStringMapAttributePara
 }
 
 func (v *jsiiProxy_VirtualMachineRestorePoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineRestorePoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

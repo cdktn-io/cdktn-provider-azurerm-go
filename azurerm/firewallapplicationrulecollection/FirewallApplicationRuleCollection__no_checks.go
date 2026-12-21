@@ -7,6 +7,10 @@ package firewallapplicationrulecollection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirewallApplicationRuleCollection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirewallApplicationRuleCollection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirewallApplicationRuleCollection) validateGetStringMapAttrib
 }
 
 func (f *jsiiProxy_FirewallApplicationRuleCollection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirewallApplicationRuleCollection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package functionappfunction
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FunctionAppFunction) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FunctionAppFunction) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FunctionAppFunction) validateGetStringMapAttributeParameters(
 }
 
 func (f *jsiiProxy_FunctionAppFunction) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FunctionAppFunction) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

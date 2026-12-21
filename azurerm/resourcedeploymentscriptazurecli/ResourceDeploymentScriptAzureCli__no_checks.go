@@ -7,6 +7,10 @@ package resourcedeploymentscriptazurecli
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceDeploymentScriptAzureCli) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceDeploymentScriptAzureCli) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceDeploymentScriptAzureCli) validateGetStringMapAttribu
 }
 
 func (r *jsiiProxy_ResourceDeploymentScriptAzureCli) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceDeploymentScriptAzureCli) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

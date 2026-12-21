@@ -7,6 +7,10 @@ package batchjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BatchJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BatchJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BatchJob) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (b *jsiiProxy_BatchJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BatchJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

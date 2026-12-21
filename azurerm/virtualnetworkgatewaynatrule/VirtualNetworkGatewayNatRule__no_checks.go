@@ -7,6 +7,10 @@ package virtualnetworkgatewaynatrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualNetworkGatewayNatRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualNetworkGatewayNatRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualNetworkGatewayNatRule) validateGetStringMapAttributePa
 }
 
 func (v *jsiiProxy_VirtualNetworkGatewayNatRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualNetworkGatewayNatRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

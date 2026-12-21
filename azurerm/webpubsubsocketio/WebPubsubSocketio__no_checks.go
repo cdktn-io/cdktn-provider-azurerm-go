@@ -7,6 +7,10 @@ package webpubsubsocketio
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebPubsubSocketio) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebPubsubSocketio) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebPubsubSocketio) validateGetStringMapAttributeParameters(te
 }
 
 func (w *jsiiProxy_WebPubsubSocketio) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebPubsubSocketio) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

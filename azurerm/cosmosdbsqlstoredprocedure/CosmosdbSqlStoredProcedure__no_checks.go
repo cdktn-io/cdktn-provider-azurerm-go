@@ -7,6 +7,10 @@ package cosmosdbsqlstoredprocedure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CosmosdbSqlStoredProcedure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CosmosdbSqlStoredProcedure) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CosmosdbSqlStoredProcedure) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_CosmosdbSqlStoredProcedure) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CosmosdbSqlStoredProcedure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

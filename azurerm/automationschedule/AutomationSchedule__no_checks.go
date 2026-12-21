@@ -7,6 +7,10 @@ package automationschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationSchedule) validateGetStringMapAttributeParameters(t
 }
 
 func (a *jsiiProxy_AutomationSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

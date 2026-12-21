@@ -7,6 +7,10 @@ package sentinelmetadata
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelMetadata) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelMetadata) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelMetadata) validateGetStringMapAttributeParameters(ter
 }
 
 func (s *jsiiProxy_SentinelMetadata) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelMetadata) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dataprotectionbackupvaultcustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataProtectionBackupVaultCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataProtectionBackupVaultCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataProtectionBackupVaultCustomerManagedKey) validateGetStrin
 }
 
 func (d *jsiiProxy_DataProtectionBackupVaultCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataProtectionBackupVaultCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package networkprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkProfile) validateGetStringMapAttributeParameters(terra
 }
 
 func (n *jsiiProxy_NetworkProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

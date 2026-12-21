@@ -7,6 +7,10 @@ package lbrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LbRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LbRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LbRule) validateGetStringMapAttributeParameters(terraformAttr
 }
 
 func (l *jsiiProxy_LbRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LbRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

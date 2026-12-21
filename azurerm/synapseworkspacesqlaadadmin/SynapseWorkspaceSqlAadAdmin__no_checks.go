@@ -7,6 +7,10 @@ package synapseworkspacesqlaadadmin
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseWorkspaceSqlAadAdmin) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseWorkspaceSqlAadAdmin) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseWorkspaceSqlAadAdmin) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SynapseWorkspaceSqlAadAdmin) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseWorkspaceSqlAadAdmin) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

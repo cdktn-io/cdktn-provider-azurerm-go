@@ -7,6 +7,10 @@ package datafactorytriggerblobevent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryTriggerBlobEvent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryTriggerBlobEvent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryTriggerBlobEvent) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DataFactoryTriggerBlobEvent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryTriggerBlobEvent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

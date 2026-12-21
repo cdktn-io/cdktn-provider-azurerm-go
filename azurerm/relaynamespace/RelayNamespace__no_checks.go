@@ -7,6 +7,10 @@ package relaynamespace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RelayNamespace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RelayNamespace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RelayNamespace) validateGetStringMapAttributeParameters(terra
 }
 
 func (r *jsiiProxy_RelayNamespace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RelayNamespace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

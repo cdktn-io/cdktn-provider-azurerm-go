@@ -7,6 +7,10 @@ package netappvolumebucketwithserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappVolumeBucketWithServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappVolumeBucketWithServer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappVolumeBucketWithServer) validateGetStringMapAttributePa
 }
 
 func (n *jsiiProxy_NetappVolumeBucketWithServer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappVolumeBucketWithServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

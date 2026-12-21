@@ -7,6 +7,10 @@ package publicip
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PublicIp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PublicIp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PublicIp) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (p *jsiiProxy_PublicIp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PublicIp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

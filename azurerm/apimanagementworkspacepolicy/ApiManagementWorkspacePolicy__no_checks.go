@@ -7,6 +7,10 @@ package apimanagementworkspacepolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApiManagementWorkspacePolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApiManagementWorkspacePolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApiManagementWorkspacePolicy) validateGetStringMapAttributePa
 }
 
 func (a *jsiiProxy_ApiManagementWorkspacePolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApiManagementWorkspacePolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

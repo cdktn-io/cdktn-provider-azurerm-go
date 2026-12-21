@@ -7,6 +7,10 @@ package windowsvirtualmachine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WindowsVirtualMachine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WindowsVirtualMachine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WindowsVirtualMachine) validateGetStringMapAttributeParameter
 }
 
 func (w *jsiiProxy_WindowsVirtualMachine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WindowsVirtualMachine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

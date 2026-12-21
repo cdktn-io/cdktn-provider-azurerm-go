@@ -7,6 +7,10 @@ package datafactorylinkedservicecosmosdbmongoapi
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceCosmosdbMongoapi) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceCosmosdbMongoapi) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceCosmosdbMongoapi) validateGetStringMa
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceCosmosdbMongoapi) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceCosmosdbMongoapi) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

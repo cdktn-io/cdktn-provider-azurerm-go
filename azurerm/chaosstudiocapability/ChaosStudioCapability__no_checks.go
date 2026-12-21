@@ -7,6 +7,10 @@ package chaosstudiocapability
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChaosStudioCapability) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChaosStudioCapability) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChaosStudioCapability) validateGetStringMapAttributeParameter
 }
 
 func (c *jsiiProxy_ChaosStudioCapability) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChaosStudioCapability) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

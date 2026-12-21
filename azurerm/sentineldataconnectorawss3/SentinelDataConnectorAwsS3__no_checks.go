@@ -7,6 +7,10 @@ package sentineldataconnectorawss3
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SentinelDataConnectorAwsS3) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SentinelDataConnectorAwsS3) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SentinelDataConnectorAwsS3) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_SentinelDataConnectorAwsS3) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SentinelDataConnectorAwsS3) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

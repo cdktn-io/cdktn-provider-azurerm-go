@@ -7,6 +7,10 @@ package applicationgateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationGateway) validateGetStringMapAttributeParameters(t
 }
 
 func (a *jsiiProxy_ApplicationGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

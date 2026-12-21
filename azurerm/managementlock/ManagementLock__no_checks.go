@@ -7,6 +7,10 @@ package managementlock
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagementLock) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagementLock) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagementLock) validateGetStringMapAttributeParameters(terra
 }
 
 func (m *jsiiProxy_ManagementLock) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagementLock) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

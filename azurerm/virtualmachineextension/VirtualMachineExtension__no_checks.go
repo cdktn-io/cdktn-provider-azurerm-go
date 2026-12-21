@@ -7,6 +7,10 @@ package virtualmachineextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VirtualMachineExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VirtualMachineExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VirtualMachineExtension) validateGetStringMapAttributeParamet
 }
 
 func (v *jsiiProxy_VirtualMachineExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VirtualMachineExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

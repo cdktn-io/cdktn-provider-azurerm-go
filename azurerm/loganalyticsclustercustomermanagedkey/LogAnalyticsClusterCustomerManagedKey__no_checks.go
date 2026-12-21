@@ -7,6 +7,10 @@ package loganalyticsclustercustomermanagedkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogAnalyticsClusterCustomerManagedKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogAnalyticsClusterCustomerManagedKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogAnalyticsClusterCustomerManagedKey) validateGetStringMapAt
 }
 
 func (l *jsiiProxy_LogAnalyticsClusterCustomerManagedKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogAnalyticsClusterCustomerManagedKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

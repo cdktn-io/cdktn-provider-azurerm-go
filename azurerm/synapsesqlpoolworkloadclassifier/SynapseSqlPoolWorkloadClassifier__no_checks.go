@@ -7,6 +7,10 @@ package synapsesqlpoolworkloadclassifier
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseSqlPoolWorkloadClassifier) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseSqlPoolWorkloadClassifier) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseSqlPoolWorkloadClassifier) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SynapseSqlPoolWorkloadClassifier) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseSqlPoolWorkloadClassifier) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

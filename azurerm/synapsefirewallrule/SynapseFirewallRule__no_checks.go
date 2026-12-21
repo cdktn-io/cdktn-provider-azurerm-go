@@ -7,6 +7,10 @@ package synapsefirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SynapseFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SynapseFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SynapseFirewallRule) validateGetStringMapAttributeParameters(
 }
 
 func (s *jsiiProxy_SynapseFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SynapseFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

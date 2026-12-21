@@ -7,6 +7,10 @@ package paloaltolocalrulestackprefixlist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PaloAltoLocalRulestackPrefixList) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PaloAltoLocalRulestackPrefixList) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PaloAltoLocalRulestackPrefixList) validateGetStringMapAttribu
 }
 
 func (p *jsiiProxy_PaloAltoLocalRulestackPrefixList) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PaloAltoLocalRulestackPrefixList) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

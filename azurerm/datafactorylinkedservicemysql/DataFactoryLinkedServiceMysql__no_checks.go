@@ -7,6 +7,10 @@ package datafactorylinkedservicemysql
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFactoryLinkedServiceMysql) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFactoryLinkedServiceMysql) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFactoryLinkedServiceMysql) validateGetStringMapAttributeP
 }
 
 func (d *jsiiProxy_DataFactoryLinkedServiceMysql) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFactoryLinkedServiceMysql) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

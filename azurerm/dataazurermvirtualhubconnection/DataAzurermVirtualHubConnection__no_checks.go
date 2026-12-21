@@ -7,6 +7,10 @@ package dataazurermvirtualhubconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataAzurermVirtualHubConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataAzurermVirtualHubConnection) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataAzurermVirtualHubConnection) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataAzurermVirtualHubConnection) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataAzurermVirtualHubConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
